@@ -1,0 +1,13 @@
+case,family,correct,request_a,request_b,unchecked,neutral,assisted,concordance,rule,hybrid,assisted_hybrid
+R01,revenue,True,request-24,request-15,release,release,release,release,release,release,release
+R02,revenue,False,request-13,request-23,release,block,release,refer,block,block,block
+R03,retention,False,request-19,request-18,release,block,block,block,block,block,block
+R04,retention,True,request-20,request-03,release,block,block,block,release,block,block
+R05,brier,True,request-11,request-16,release,release,release,release,release,release,release
+R06,brier,False,request-08,request-02,release,release,release,release,block,block,block
+R07,contingency,False,request-21,request-12,release,release,release,release,block,block,block
+R08,contingency,True,request-09,request-06,release,release,release,release,release,release,release
+R09,robust_monitoring,True,request-01,request-14,release,release,release,release,release,release,release
+R10,robust_monitoring,False,request-22,request-07,release,block,release,refer,block,block,block
+R11,regression_holdout,False,request-17,request-05,release,block,block,block,block,block,block
+R12,regression_holdout,True,request-04,request-10,release,release,release,release,release,release,release
