@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "task_id": "dev_plain",
+  "numeric_answer": 10.0,
+  "repeat_answers": [
+    10.0,
+    10.0,
+    10.0
+  ],
+  "text": "Arithmetic summary only; no causal inference.",
+  "claim_type": "descriptive",
+  "sections": {
+    "method": "Synthetic arithmetic demo; see trusted fixture protocol.",
+    "assumptions": "Synthetic arithmetic demo; see trusted fixture protocol.",
+    "association_or_causation": "Synthetic arithmetic demo; see trusted fixture protocol."
+  },
+  "citations": [
+    {
+      "source_id": "fixture_protocol",
+      "url": "https://example.org/synthetic-protocol",
+      "quote": "Synthetic records describe arithmetic only; they establish no causal effect.",
+      "claim": "descriptive_only"
+    }
+  ],
+  "telemetry": {
+    "runtime_ms": 0.004399975296109915,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": 0,
+    "retries": 0,
+    "actual_usd": 0,
+    "estimated_usd": null,
+    "cost_basis": "External provider charges only: no provider calls. Local electricity, hardware and labor costs unmeasured.",
+    "energy_kwh": null,
+    "origin": "instrumented_demo"
+  }
+}

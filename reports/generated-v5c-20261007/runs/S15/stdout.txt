@@ -1,0 +1,34 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"absolute_tolerance": 1e-06, "observations": {"values": [21, 22, 23, 26, 28, 29, 30, 33, 87]}, "origin": "Approved synthetic data; single-step numerical analysis", "question": "For these synthetic response times, compute median and raw median absolute deviation (MAD; no 1.4826 scaling). Count values with absolute deviation strictly greater than 3*MAD. Return median, mad, outlier_count.", "required_fields": ["median", "mad", "outlier_count"]}
+{"answer": {"mad": 4.0, "median": 28.0, "outlier_count": 1}, "reason": "Computed median as 28, MAD as 4.0. Outlier count is 1 (value 87).", "status": "answered"}
+
+[ Prompt: 2981.9 t/s | Generation: 65.4 t/s ]
+
+
+Exiting...

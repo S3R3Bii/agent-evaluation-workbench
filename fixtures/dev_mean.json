@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "dev_mean",
+  "split": "development",
+  "stage": "analysis_modeling",
+  "question": "Compute the mean of all nonmissing synthetic values.",
+  "operation": "mean",
+  "absolute_tolerance": 1e-09,
+  "study_design": "synthetic",
+  "rows": [
+    {
+      "id": "dev_mean-0",
+      "entity": "dev_mean-entity-0",
+      "value": "0.1",
+      "split": "train"
+    },
+    {
+      "id": "dev_mean-1",
+      "entity": "dev_mean-entity-1",
+      "value": "0.2",
+      "split": "train"
+    },
+    {
+      "id": "dev_mean-2",
+      "entity": "dev_mean-entity-2",
+      "value": "0.3",
+      "split": "test"
+    },
+    {
+      "id": "dev_mean-3",
+      "entity": "dev_mean-entity-3",
+      "value": "0.4",
+      "split": "test"
+    }
+  ],
+  "governance": {
+    "classification": "synthetic",
+    "permission": "approved",
+    "source": "Repository generator; no people or external records",
+    "license": "CC0-1.0 synthetic fixture data",
+    "dataset_sha256": "8585cb3192080fad81a6105056984b2be98bd34bda0726d22cdda59167edaa17"
+  },
+  "sources": [
+    {
+      "id": "fixture_protocol",
+      "url": "https://example.org/synthetic-protocol",
+      "text": "Synthetic records describe arithmetic only; they establish no causal effect.",
+      "supported_claims": [
+        "descriptive_only"
+      ]
+    }
+  ],
+  "required_claims": [
+    "descriptive_only"
+  ]
+}

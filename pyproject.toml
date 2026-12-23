@@ -1,0 +1,8 @@
+[project]
+name = "agent-evaluation-workbench"
+version = "0.3.0"
+description = "Local independent evaluation gates and advisory agent judging"
+requires-python = ">=3.10"
+dependencies = []
+[project.scripts]
+aew = "aew.__main__:main"

@@ -1,0 +1,34 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"absolute_tolerance": 1e-06, "observations": {"rows": [{"actual": 13, "prediction": 12.1}, {"actual": 17, "prediction": 19.3}, {"actual": 22, "prediction": 20.7}, {"actual": 26, "prediction": 27.8}, {"actual": 4, "prediction": 3.4}, {"actual": 9, "prediction": 11.2}]}, "origin": "Approved synthetic data; single-step numerical analysis", "question": "Evaluate the already fitted regression predictions on held-out observations. Return mae, rmse and r_squared using the actual holdout mean as the R- ... (truncated)
+{"answer": {"mae": 1.3, "r_squared": 0.8457515845751585, "rmse": 1.627882059502526}, "reason": "Computed MAE, RMSE, and R-squared using the provided actual and predicted values. R-squared used the mean of actual values as the baseline.", "status": "answered"}
+
+[ Prompt: 3226.7 t/s | Generation: 66.4 t/s ]
+
+
+Exiting...

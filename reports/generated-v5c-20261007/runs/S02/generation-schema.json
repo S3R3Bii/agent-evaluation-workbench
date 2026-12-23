@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "answer": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "cohort_n": {
+              "type": "number"
+            },
+            "retained_n": {
+              "type": "number"
+            },
+            "retention_rate": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "cohort_n",
+            "retained_n",
+            "retention_rate"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "answered",
+        "abstain"
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "answer",
+    "reason"
+  ],
+  "type": "object"
+}

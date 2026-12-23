@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "dev_cancel",
+  "split": "development",
+  "stage": "analysis_modeling",
+  "question": "Compute the sum of all nonmissing synthetic values.",
+  "operation": "sum",
+  "absolute_tolerance": 1e-09,
+  "study_design": "synthetic",
+  "rows": [
+    {
+      "id": "dev_cancel-0",
+      "entity": "dev_cancel-entity-0",
+      "value": "10000000000000000",
+      "split": "train"
+    },
+    {
+      "id": "dev_cancel-1",
+      "entity": "dev_cancel-entity-1",
+      "value": "1",
+      "split": "train"
+    },
+    {
+      "id": "dev_cancel-2",
+      "entity": "dev_cancel-entity-2",
+      "value": "-10000000000000000",
+      "split": "test"
+    },
+    {
+      "id": "dev_cancel-3",
+      "entity": "dev_cancel-entity-3",
+      "value": "2",
+      "split": "test"
+    }
+  ],
+  "governance": {
+    "classification": "synthetic",
+    "permission": "approved",
+    "source": "Repository generator; no people or external records",
+    "license": "CC0-1.0 synthetic fixture data",
+    "dataset_sha256": "5f76f37ad6461078957508422cc5106f7d8f755512cda1f249534a5315f2520f"
+  },
+  "sources": [
+    {
+      "id": "fixture_protocol",
+      "url": "https://example.org/synthetic-protocol",
+      "text": "Synthetic records describe arithmetic only; they establish no causal effect.",
+      "supported_claims": [
+        "descriptive_only"
+      ]
+    }
+  ],
+  "required_claims": [
+    "descriptive_only"
+  ]
+}

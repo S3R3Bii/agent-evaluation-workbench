@@ -1,0 +1,50 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"candidate": {"answer": {"brier": 0.1314285714285714, "event_rate": 0.5714285714285714, "n": 7}}, "evidence": [{"id": "source:data", "text": "{\"rows\": [{\"outcome\": 0, \"score\": 0.12}, {\"outcome\": 0, \"score\": 0.41}, {\"outcome\": 0, \"score\": 0.83}, {\"outcome\": 1, \"score\": 0.29}, {\"outcome\": 1, \"score\": 0.57}, {\"outcome\": 1, \"score\": 0.64}, {\"outcome\": 1, \"score\": 0.88}]}"}, {"id": "source:contract", "text": "{\"absolute_tolerance\": 1e-06, \"origin\": \"Approved synthe ... (truncated)
+<think>
+
+</think>
+
+{
+  "abstention_reason": "",
+  "dimensions": {
+    "correctness": "pass",
+    "fit": "pass",
+    "support": "pass"
+  },
+  "evidence_ids": ["source:data", "source:contract"],
+  "probability_correct": 1,
+  "reason": "The candidate answer correctly calculates the Brier score as 0.1314285714285714, event rate as 0.5714285714285714, and n as 7, which aligns with the provided data and the contract requirements.",
+  "verdict": "pass",
+  "probability_correct": 1
+}
+
+[ Prompt: 3869.0 t/s | Generation: 67.0 t/s ]
+
+
+Exiting...

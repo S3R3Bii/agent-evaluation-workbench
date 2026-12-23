@@ -1,0 +1,12 @@
+{
+  "actual_external_usd": 0,
+  "complete": true,
+  "measured_request_seconds": 308.4337316999445,
+  "request_count": 40,
+  "retries": 0,
+  "started_utc": "2026-10-07T20:23:23.448156+00:00",
+  "status": "complete",
+  "stop_reason": null,
+  "total_resource_cost_usd": null,
+  "updated_utc": "2026-10-07T20:28:32.744600+00:00"
+}

@@ -1,0 +1,611 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/aew/run.schema.json",
+  "title": "instrumented demo run",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "1.0"
+      ]
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "development",
+        "heldout"
+      ]
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "question_framing",
+        "acquisition_governance",
+        "preparation",
+        "analysis_modeling",
+        "evaluation",
+        "communication",
+        "monitoring"
+      ]
+    },
+    "reference_hash": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "submission_hash": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "gates": {
+      "type": "object",
+      "properties": {
+        "correctness": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "privacy_access": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "provenance": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "data_quality": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "leakage": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "citation_validity": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "source_support": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "use_case_fit": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "correctness",
+        "privacy_access",
+        "provenance",
+        "data_quality",
+        "leakage",
+        "citation_validity",
+        "source_support",
+        "use_case_fit"
+      ],
+      "additionalProperties": false
+    },
+    "disposition": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "fail",
+        "unknown"
+      ]
+    },
+    "metrics": {
+      "type": "object",
+      "properties": {
+        "correctness": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "reproducibility": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "privacy_access": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "provenance": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "data_quality": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "leakage": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "citation_validity": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "source_support": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "use_case_fit": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        },
+        "efficiency": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "value": {},
+            "detail": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "value",
+            "detail"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "correctness",
+        "reproducibility",
+        "privacy_access",
+        "provenance",
+        "data_quality",
+        "leakage",
+        "citation_validity",
+        "source_support",
+        "use_case_fit",
+        "efficiency"
+      ],
+      "additionalProperties": false
+    },
+    "judge": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "none",
+            "synthetic_mock",
+            "local_ollama",
+            "local_llamacpp"
+          ]
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "not_run",
+            "blocked",
+            "completed",
+            "unknown"
+          ]
+        },
+        "judgment": {
+          "$schema": "https://json-schema.org/draft/2020-12/schema",
+          "$id": "https://example.invalid/aew/judgment.schema.json",
+          "title": "judgment",
+          "type": "object",
+          "properties": {
+            "verdict": {
+              "type": "string",
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "probability_correct": {
+              "anyOf": [
+                {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "dimensions": {
+              "type": "object",
+              "properties": {
+                "correctness": {
+                  "type": "string",
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "support": {
+                  "type": "string",
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "fit": {
+                  "type": "string",
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                }
+              },
+              "required": [
+                "correctness",
+                "support",
+                "fit"
+              ],
+              "additionalProperties": false
+            },
+            "evidence_ids": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "minItems": 0,
+              "maxItems": 10000
+            },
+            "reason": {
+              "type": "string",
+              "maxLength": 12000
+            },
+            "abstention_reason": {
+              "type": "string",
+              "maxLength": 12000
+            }
+          },
+          "required": [
+            "verdict",
+            "probability_correct",
+            "dimensions",
+            "evidence_ids",
+            "reason",
+            "abstention_reason"
+          ],
+          "additionalProperties": false
+        },
+        "reason": {
+          "type": "string"
+        },
+        "error_type": {
+          "type": "string"
+        },
+        "disagrees_with_numeric_check": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "payload_hash": {
+          "type": "string"
+        },
+        "system_prompt_hash": {
+          "type": "string"
+        },
+        "usage": {
+          "anyOf": [
+            {
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "runtime_ms": {
+          "type": "number",
+          "minimum": 0
+        },
+        "reconciliation": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "type": "string",
+              "enum": [
+                "conflict",
+                "unresolved",
+                "consistent"
+              ]
+            },
+            "review_required": {
+              "type": "boolean"
+            },
+            "reasons": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "policy": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "status",
+            "review_required",
+            "reasons",
+            "policy"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "mode",
+        "status"
+      ],
+      "additionalProperties": false
+    },
+    "evaluation_runtime_ms": {
+      "type": "number",
+      "minimum": 0
+    },
+    "evaluation_cpu_ms": {
+      "type": "number",
+      "minimum": 0
+    },
+    "configuration": {
+      "type": "string",
+      "enum": [
+        "naive_sum",
+        "stable_fsum"
+      ]
+    },
+    "repetition": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "pipeline_ms": {
+      "type": "number",
+      "minimum": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "task_id",
+    "split",
+    "stage",
+    "reference_hash",
+    "submission_hash",
+    "gates",
+    "disposition",
+    "metrics",
+    "judge",
+    "evaluation_runtime_ms",
+    "evaluation_cpu_ms",
+    "configuration",
+    "repetition",
+    "pipeline_ms"
+  ],
+  "additionalProperties": false
+}

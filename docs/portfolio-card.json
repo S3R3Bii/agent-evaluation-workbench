@@ -1,0 +1,20 @@
+{
+  "id": "agent-evaluation",
+  "title": "Can AI catch another agent’s errors?",
+  "category": "AI evaluation and applied research",
+  "description": "A reviewer approved a $31 field even though a $35 sale minus a $2 refund leaves $33. Explore how independent checks can stop the same error before it reaches a report.",
+  "evidence": [
+    "On 12 controlled outputs, Qwen approved two wrong answers without arithmetic help and four with it.",
+    "In a separate study, all 24 reviewer replies were invalid. Reviewer accuracy is unavailable.",
+    "Replay captured decisions and test 11 synthetic workflows without an API key."
+  ],
+  "tools": [
+    "Python",
+    "SQLite",
+    "llama.cpp",
+    "Qwen3",
+    "GPT-OSS",
+    "Jupyter"
+  ],
+  "status": "Local research prototype · synthetic data"
+}

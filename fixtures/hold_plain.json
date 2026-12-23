@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "id": "hold_plain",
+  "split": "heldout",
+  "stage": "analysis_modeling",
+  "question": "Compute the mean of all nonmissing synthetic values.",
+  "operation": "mean",
+  "absolute_tolerance": 1e-09,
+  "study_design": "synthetic",
+  "rows": [
+    {
+      "id": "hold_plain-0",
+      "entity": "hold_plain-entity-0",
+      "value": "11",
+      "split": "train"
+    },
+    {
+      "id": "hold_plain-1",
+      "entity": "hold_plain-entity-1",
+      "value": "12",
+      "split": "train"
+    },
+    {
+      "id": "hold_plain-2",
+      "entity": "hold_plain-entity-2",
+      "value": "13",
+      "split": "test"
+    },
+    {
+      "id": "hold_plain-3",
+      "entity": "hold_plain-entity-3",
+      "value": "14",
+      "split": "test"
+    }
+  ],
+  "governance": {
+    "classification": "synthetic",
+    "permission": "approved",
+    "source": "Repository generator; no people or external records",
+    "license": "CC0-1.0 synthetic fixture data",
+    "dataset_sha256": "019a015a886ae6d23647153a2c693fb0dd448e1278f8775412385cf259fdcc28"
+  },
+  "sources": [
+    {
+      "id": "fixture_protocol",
+      "url": "https://example.org/synthetic-protocol",
+      "text": "Synthetic records describe arithmetic only; they establish no causal effect.",
+      "supported_claims": [
+        "descriptive_only"
+      ]
+    }
+  ],
+  "required_claims": [
+    "descriptive_only"
+  ]
+}

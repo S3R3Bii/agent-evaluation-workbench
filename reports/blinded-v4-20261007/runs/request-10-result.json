@@ -1,0 +1,46 @@
+{
+  "request_key": "request-10",
+  "case_id": "ef754efc-1544-5020-841e-631976200806",
+  "condition": "arithmetic_assisted",
+  "wire_sha256": "a6656b078221872839b288c26a4beaa74c84bb440e7e3944de532d90a47c8ecc",
+  "kind": "regression_holdout",
+  "label": "pass",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "Computed metrics match expected values using provided evidence.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "pass",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "Computed metrics match expected values using provided evidence.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6943.579700018745
+}

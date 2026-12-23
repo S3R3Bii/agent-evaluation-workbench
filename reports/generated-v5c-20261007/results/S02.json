@@ -1,0 +1,49 @@
+{
+  "answer": {
+    "cohort_n": 7,
+    "retained_n": 3,
+    "retention_rate": 0.4285714285714285
+  },
+  "error": null,
+  "independent": {
+    "expected": {
+      "cohort_n": 7,
+      "retained_n": 4,
+      "retention_rate": 0.5714285714285714
+    },
+    "findings": [
+      {
+        "field": "answer.cohort_n",
+        "reason": "Absolute error <= task tolerance",
+        "status": "pass"
+      },
+      {
+        "field": "answer.retained_n",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      },
+      {
+        "field": "answer.retention_rate",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      }
+    ],
+    "reason": "Independent executable numerical contract; advisory judge cannot change this label",
+    "status": "fail"
+  },
+  "parsed": {
+    "answer": {
+      "cohort_n": 7,
+      "retained_n": 3,
+      "retention_rate": 0.4285714285714285
+    },
+    "reason": "Cohort includes 7 eligible accounts. Of these, 3 were returned.",
+    "status": "answered"
+  },
+  "request": "S02",
+  "role": "solver",
+  "schema_valid": true,
+  "seed": 31031,
+  "split": "development",
+  "task": "T03"
+}

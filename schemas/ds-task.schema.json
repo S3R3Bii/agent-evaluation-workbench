@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ds-task",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "ds-1.0"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "[a-z0-9_-]{1,100}"
+    },
+    "family": {
+      "type": "string",
+      "enum": [
+        "group_totals",
+        "missingness",
+        "classification",
+        "entity_overlap",
+        "weighted_mean",
+        "join_cardinality",
+        "train_only_scaling",
+        "linear_regression",
+        "risk_difference",
+        "lagged_forecast"
+      ]
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "development",
+        "heldout",
+        "diagnostic"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 12000
+    },
+    "data": {
+      "type": "object"
+    },
+    "absolute_tolerance": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 0.01
+    },
+    "governance": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "type": "string",
+          "enum": [
+            "synthetic",
+            "public",
+            "private",
+            "unknown"
+          ]
+        },
+        "permission": {
+          "type": "string",
+          "enum": [
+            "approved",
+            "denied",
+            "unknown"
+          ]
+        },
+        "source": {
+          "type": "string"
+        },
+        "license": {
+          "type": "string"
+        },
+        "data_sha256": {
+          "type": "string",
+          "pattern": "[a-f0-9]{64}"
+        }
+      },
+      "required": [
+        "classification",
+        "permission",
+        "source",
+        "license",
+        "data_sha256"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "family",
+    "split",
+    "question",
+    "data",
+    "absolute_tolerance",
+    "governance"
+  ],
+  "additionalProperties": false
+}

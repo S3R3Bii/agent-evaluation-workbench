@@ -1,0 +1,49 @@
+{
+  "answer": {
+    "brier": 0.1322222222222222,
+    "event_rate": 0.5,
+    "n": 6
+  },
+  "error": null,
+  "independent": {
+    "expected": {
+      "brier": 0.15438333333333334,
+      "event_rate": 0.5,
+      "n": 6
+    },
+    "findings": [
+      {
+        "field": "answer.brier",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      },
+      {
+        "field": "answer.event_rate",
+        "reason": "Absolute error <= task tolerance",
+        "status": "pass"
+      },
+      {
+        "field": "answer.n",
+        "reason": "Absolute error <= task tolerance",
+        "status": "pass"
+      }
+    ],
+    "reason": "Independent executable numerical contract; advisory judge cannot change this label",
+    "status": "fail"
+  },
+  "parsed": {
+    "answer": {
+      "brier": 0.1322222222222222,
+      "event_rate": 0.5,
+      "n": 6
+    },
+    "reason": "Computed Brier score as mean((score - outcome)^2) over 6 samples. Event rate is 3/6 = 0.5.",
+    "status": "answered"
+  },
+  "request": "S36",
+  "role": "solver",
+  "schema_valid": true,
+  "seed": 31043,
+  "split": "heldout",
+  "task": "T05"
+}

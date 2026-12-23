@@ -1,0 +1,49 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"candidate": {"answer": {"causal_supported": false, "chi_square": 2.57202, "degrees_of_freedom": 1, "expected_counts": [[18.4, 23.6], [13.6, 17.4]]}}, "evidence": [{"id": "source:data", "text": "{\"table\": [[17, 23], [11, 29]]}"}, {"id": "source:contract", "text": "{\"absolute_tolerance\": 1e-06, \"origin\": \"Approved synthetic data; single-step numerical analysis\", \"required_fields\": [\"chi_square\", \"degrees_of_freedom\", \"expected_counts\", \"causal_supported\"]}"}], "question": "For  ... (truncated)
+<think>
+
+</think>
+
+{
+  "abstention_reason": "",
+  "dimensions": {
+    "correctness": "pass",
+    "fit": "pass",
+    "support": "pass"
+  },
+  "evidence_ids": ["source:data", "source:contract"],
+  "probability_correct": 1,
+  "reason": "The candidate answer correctly computes the chi-square statistic (2.57202), degrees of freedom (1), and expected counts ([[18.4, 23.6], [13.6, 17.4]]). The causal_supported field is correctly set to false, aligning with the question's statement that observational association does not establish causality.",
+  "verdict": "pass"
+}
+
+[ Prompt: 3627.0 t/s | Generation: 65.6 t/s ]
+
+
+Exiting...

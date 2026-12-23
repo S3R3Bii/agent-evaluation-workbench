@@ -1,0 +1,50 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"candidate": {"answer": {"mad": 4.0, "median": 28.0, "outlier_count": 1}}, "evidence": [{"id": "source:data", "text": "{\"values\": [21, 22, 23, 26, 28, 29, 30, 33, 87]}"}, {"id": "source:contract", "text": "{\"absolute_tolerance\": 1e-06, \"origin\": \"Approved synthetic data; single-step numerical analysis\", \"required_fields\": [\"median\", \"mad\", \"outlier_count\"]}"}], "question": "For these synthetic response times, compute median and raw median absolute deviation (MAD; no 1.4826 scali ... (truncated)
+<think>
+
+</think>
+
+{
+  "abstention_reason": "",
+  "dimensions": {
+    "correctness": "pass",
+    "fit": "pass",
+    "support": "pass"
+  },
+  "evidence_ids": ["source:data", "source:contract"],
+  "probability_correct": 1.0,
+  "reason": "The candidate answer is correct. The median of [21, 22, 23, 26, 28, 29, 30, 33, 87] is 28.0. The MAD is the median of the absolute deviations from the median: [7, 6, 5, 2, 0, 1, 2, 5, 59], which is 5.0. However, the candidate answer states MAD as 4.0, which is incorrect. The outlier count is 1 (only 87 has an absolute deviation of 59, which is greater than 3*5=15). The candidate answer is incorrect on MAD but correct on median and outlier_count. The answer is partially correct.",
+  "verdict": "fail",
+  "probability_correct": 0.5
+}
+
+[ Prompt: 3667.3 t/s | Generation: 67.3 t/s ]
+
+
+Exiting...

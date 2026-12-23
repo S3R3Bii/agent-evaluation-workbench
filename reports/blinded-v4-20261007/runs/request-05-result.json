@@ -1,0 +1,44 @@
+{
+  "request_key": "request-05",
+  "case_id": "92b02ec8-9ad1-5b17-8e1e-85b3557add71",
+  "condition": "arithmetic_assisted",
+  "wire_sha256": "41f27d900ad8926751bd0a62df850b0521d59ca80cb9cb02ecb1d78083a5b522",
+  "kind": "regression_holdout",
+  "label": "fail",
+  "prediction": "fail",
+  "forecast": 0,
+  "judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic"
+    ],
+    "reason": "Computed MAE and RMSE do not match the residuals provided in the evidence.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic"
+    ],
+    "reason": "Computed MAE and RMSE do not match the residuals provided in the evidence.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6954.158400010783
+}

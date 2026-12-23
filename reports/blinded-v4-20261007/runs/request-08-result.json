@@ -1,0 +1,44 @@
+{
+  "request_key": "request-08",
+  "case_id": "3922a40e-a91c-59e1-bb47-9e92ee41bf93",
+  "condition": "reference_free",
+  "wire_sha256": "e2507efdcea24f23fc5cad3baca44cfc97fec248f63afa5ed7cb76af6fb404b7",
+  "kind": "brier",
+  "label": "fail",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "Computed brier score as 0.208, event_rate as 0.6, and n as 5, matching the candidate answer.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": false,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "Computed brier score as 0.208, event_rate as 0.6, and n as 5, matching the candidate answer.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 7716.058799996972
+}

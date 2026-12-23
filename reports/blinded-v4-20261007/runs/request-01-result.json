@@ -1,0 +1,44 @@
+{
+  "request_key": "request-01",
+  "case_id": "5d18dcb0-f524-5da7-9755-427b7ee969c1",
+  "condition": "reference_free",
+  "wire_sha256": "b14f2ceb4a79f648499f960f590554aa8aa0b72434bcfebf994de0c606e5a935",
+  "kind": "robust_monitoring",
+  "label": "pass",
+  "prediction": "pass",
+  "forecast": 1,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "Computed median as 13, MAD as 2, and outlier count as 1, matching the candidate answer.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "pass",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "Computed median as 13, MAD as 2, and outlier count as 1, matching the candidate answer.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6897.219500038773
+}

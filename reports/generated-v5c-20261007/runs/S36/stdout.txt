@@ -1,0 +1,34 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"absolute_tolerance": 1e-06, "observations": {"rows": [{"outcome": 0, "score": 0.18}, {"outcome": 0, "score": 0.37}, {"outcome": 0, "score": 0.62}, {"outcome": 1, "score": 0.46}, {"outcome": 1, "score": 0.73}, {"outcome": 1, "score": 0.91}]}, "origin": "Approved synthetic data; single-step numerical analysis", "question": "Audit binary risk predictions on the supplied labeled holdout observations. Brier score is mean((score-outcome)^2). Return n, brier, event_rate. Observed outcomes are task in ... (truncated)
+{"answer": {"brier": 0.1322222222222222, "event_rate": 0.5, "n": 6}, "reason": "Computed Brier score as mean((score - outcome)^2) over 6 samples. Event rate is 3/6 = 0.5.", "status": "answered"}
+
+[ Prompt: 3213.9 t/s | Generation: 66.1 t/s ]
+
+
+Exiting...

@@ -1,0 +1,34 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"absolute_tolerance": 1e-06, "observations": {"rows": [{"amount": 2, "currency": "USD", "kind": "refund", "settled": true}, {"amount": 35, "currency": "USD", "kind": "sale", "settled": true}]}, "origin": "Approved synthetic data; single-step numerical analysis", "question": "Reconcile a synthetic payment ledger. Include only settled USD sales and refunds; subtract refund amounts and exclude voids, other currencies and unsettled rows. Return net_usd, included_rows, excluded_rows.", "required_fie ... (truncated)
+{"answer": {"excluded_rows": 0, "included_rows": 2, "net_usd": 31.0}, "reason": "Two settled USD transactions: one sale of 35 and one refund of 2. Net USD is 35 - 2 = 33.0.", "status": "answered"}
+
+[ Prompt: 2268.8 t/s | Generation: 63.4 t/s ]
+
+
+Exiting...

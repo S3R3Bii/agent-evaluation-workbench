@@ -1,0 +1,49 @@
+{
+  "answer": {
+    "mae": 1.3,
+    "r_squared": 0.8457515845751585,
+    "rmse": 1.627882059502526
+  },
+  "error": null,
+  "independent": {
+    "expected": {
+      "mae": 1.5166666666666666,
+      "r_squared": 0.9515281234444998,
+      "rmse": 1.6446884203398526
+    },
+    "findings": [
+      {
+        "field": "answer.mae",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      },
+      {
+        "field": "answer.r_squared",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      },
+      {
+        "field": "answer.rmse",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      }
+    ],
+    "reason": "Independent executable numerical contract; advisory judge cannot change this label",
+    "status": "fail"
+  },
+  "parsed": {
+    "answer": {
+      "mae": 1.3,
+      "r_squared": 0.8457515845751585,
+      "rmse": 1.627882059502526
+    },
+    "reason": "Computed MAE, RMSE, and R-squared using the provided actual and predicted values. R-squared used the mean of actual values as the baseline.",
+    "status": "answered"
+  },
+  "request": "S24",
+  "role": "solver",
+  "schema_valid": true,
+  "seed": 31031,
+  "split": "heldout",
+  "task": "T12"
+}

@@ -1,0 +1,99 @@
+{
+  "answer": {
+    "causal_supported": false,
+    "chi_square": 10.916666666666666,
+    "degrees_of_freedom": 1,
+    "expected_counts": [
+      [
+        16.6,
+        20.4
+      ],
+      [
+        16.4,
+        20.6
+      ]
+    ]
+  },
+  "error": null,
+  "independent": {
+    "expected": {
+      "causal_supported": false,
+      "chi_square": 12.3059866962306,
+      "degrees_of_freedom": 1,
+      "expected_counts": [
+        [
+          16.5,
+          20.5
+        ],
+        [
+          16.5,
+          20.5
+        ]
+      ]
+    },
+    "findings": [
+      {
+        "field": "answer.causal_supported",
+        "reason": "Exact categorical/null comparison",
+        "status": "pass"
+      },
+      {
+        "field": "answer.chi_square",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      },
+      {
+        "field": "answer.degrees_of_freedom",
+        "reason": "Absolute error <= task tolerance",
+        "status": "pass"
+      },
+      {
+        "field": "answer.expected_counts[0][0]",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      },
+      {
+        "field": "answer.expected_counts[0][1]",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      },
+      {
+        "field": "answer.expected_counts[1][0]",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      },
+      {
+        "field": "answer.expected_counts[1][1]",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      }
+    ],
+    "reason": "Independent executable numerical contract; advisory judge cannot change this label",
+    "status": "fail"
+  },
+  "parsed": {
+    "answer": {
+      "causal_supported": false,
+      "chi_square": 10.916666666666666,
+      "degrees_of_freedom": 1,
+      "expected_counts": [
+        [
+          16.6,
+          20.4
+        ],
+        [
+          16.4,
+          20.6
+        ]
+      ]
+    },
+    "reason": "Pearson chi-square calculated from observed counts and expected counts derived from marginals. Causality not supported by observational data.",
+    "status": "answered"
+  },
+  "request": "S21",
+  "role": "solver",
+  "schema_valid": true,
+  "seed": 31031,
+  "split": "heldout",
+  "task": "T08"
+}

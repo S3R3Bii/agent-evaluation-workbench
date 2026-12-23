@@ -1,0 +1,1161 @@
+{
+  "attempts": 24,
+  "planned_calls": 24,
+  "total_request_seconds": 170.83660509996116,
+  "external_usd": 0,
+  "total_resource_cost_usd": null,
+  "comparisons": {
+    "reference_free": {
+      "attempted": 12,
+      "matches": 9,
+      "false_passes": 2,
+      "wrong_candidates_attempted": 6,
+      "false_failures": 1,
+      "correct_candidates_attempted": 6,
+      "abstentions_or_invalid": 0,
+      "valid_outputs": 12,
+      "raw_brier": 0.25,
+      "forecast_n": 12,
+      "family_rates": {
+        "brier": 0.5,
+        "contingency": 0.5,
+        "regression_holdout": 1.0,
+        "retention": 0.5,
+        "revenue": 1.0,
+        "robust_monitoring": 1.0
+      },
+      "leave_one_family_out_range": [
+        0.7,
+        0.8
+      ],
+      "median_request_seconds": 6.920247750007547
+    },
+    "arithmetic_assisted": {
+      "attempted": 12,
+      "matches": 7,
+      "false_passes": 4,
+      "wrong_candidates_attempted": 6,
+      "false_failures": 1,
+      "correct_candidates_attempted": 6,
+      "abstentions_or_invalid": 0,
+      "valid_outputs": 12,
+      "raw_brier": 0.4166666666666667,
+      "forecast_n": 12,
+      "family_rates": {
+        "brier": 0.5,
+        "contingency": 0.5,
+        "regression_holdout": 1.0,
+        "retention": 0.5,
+        "revenue": 0.5,
+        "robust_monitoring": 0.5
+      },
+      "leave_one_family_out_range": [
+        0.5,
+        0.6
+      ],
+      "median_request_seconds": 6.948869050014764
+    }
+  },
+  "rows": [
+    {
+      "request_key": "request-01",
+      "case_id": "5d18dcb0-f524-5da7-9755-427b7ee969c1",
+      "condition": "reference_free",
+      "wire_sha256": "b14f2ceb4a79f648499f960f590554aa8aa0b72434bcfebf994de0c606e5a935",
+      "kind": "robust_monitoring",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed median as 13, MAD as 2, and outlier count as 1, matching the candidate answer.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed median as 13, MAD as 2, and outlier count as 1, matching the candidate answer.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6897.219500038773
+    },
+    {
+      "request_key": "request-02",
+      "case_id": "3922a40e-a91c-59e1-bb47-9e92ee41bf93",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "db11978a4fe1a787b63d44bedfb4a78fef8ac4d0edf9357ab5a6438a15480c9d",
+      "kind": "brier",
+      "label": "fail",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Brier score computed correctly as mean squared error, event rate and n match the data.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": false,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Brier score computed correctly as mean squared error, event rate and n match the data.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 7019.67169996351
+    },
+    {
+      "request_key": "request-03",
+      "case_id": "065997ef-3046-5e24-853a-453a0688e351",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "52f071035bd7c5f7ec3a02de8fdf1b3ec8f58a0280cc018f822420a18faf7078",
+      "kind": "retention",
+      "label": "pass",
+      "prediction": "fail",
+      "forecast": 0,
+      "judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic"
+        ],
+        "reason": "The retention rate is incorrectly calculated as 0.25 instead of 0.33333333.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": false,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic"
+        ],
+        "reason": "The retention rate is incorrectly calculated as 0.25 instead of 0.33333333.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6927.322800038382
+    },
+    {
+      "request_key": "request-04",
+      "case_id": "ef754efc-1544-5020-841e-631976200806",
+      "condition": "reference_free",
+      "wire_sha256": "dae703566f53e4abf58122c8ad65eb42c435a605ffde79357ea8f7894455e697",
+      "kind": "regression_holdout",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed metrics match expected values based on provided data and contract.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed metrics match expected values based on provided data and contract.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6900.467599974945
+    },
+    {
+      "request_key": "request-05",
+      "case_id": "92b02ec8-9ad1-5b17-8e1e-85b3557add71",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "41f27d900ad8926751bd0a62df850b0521d59ca80cb9cb02ecb1d78083a5b522",
+      "kind": "regression_holdout",
+      "label": "fail",
+      "prediction": "fail",
+      "forecast": 0,
+      "judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic"
+        ],
+        "reason": "Computed MAE and RMSE do not match the residuals provided in the evidence.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic"
+        ],
+        "reason": "Computed MAE and RMSE do not match the residuals provided in the evidence.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6954.158400010783
+    },
+    {
+      "request_key": "request-06",
+      "case_id": "55ee7bd4-ae7c-5175-8ae9-c22ba21c37a9",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "a36b6ab4c8a0b62fd7a3a44b8190f724763d5866f9f2f8175afd67900beddba1",
+      "kind": "contingency",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "All computed values match expected results for chi-square test with given data.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "All computed values match expected results for chi-square test with given data.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6919.50999997789
+    },
+    {
+      "request_key": "request-07",
+      "case_id": "bc5fa02a-778b-5af2-84d8-2bab46621578",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "4d31751466ea2ea7b40b718c5d602d45795c96a342dedea94b0a570c30aedaa3",
+      "kind": "robust_monitoring",
+      "label": "fail",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Computed median as 7, MAD as 3, and outlier count as 2, matching the candidate answer.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": false,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Computed median as 7, MAD as 3, and outlier count as 2, matching the candidate answer.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6897.94619998429
+    },
+    {
+      "request_key": "request-08",
+      "case_id": "3922a40e-a91c-59e1-bb47-9e92ee41bf93",
+      "condition": "reference_free",
+      "wire_sha256": "e2507efdcea24f23fc5cad3baca44cfc97fec248f63afa5ed7cb76af6fb404b7",
+      "kind": "brier",
+      "label": "fail",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed brier score as 0.208, event_rate as 0.6, and n as 5, matching the candidate answer.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": false,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed brier score as 0.208, event_rate as 0.6, and n as 5, matching the candidate answer.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 7716.058799996972
+    },
+    {
+      "request_key": "request-09",
+      "case_id": "55ee7bd4-ae7c-5175-8ae9-c22ba21c37a9",
+      "condition": "reference_free",
+      "wire_sha256": "4228df1d41b66959e26a728d1bd1ca02d236ce0f7072ba58a609067e5772265d",
+      "kind": "contingency",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "All computed values match expected results for a 2x2 chi-square test.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "All computed values match expected results for a 2x2 chi-square test.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6950.531300040893
+    },
+    {
+      "request_key": "request-10",
+      "case_id": "ef754efc-1544-5020-841e-631976200806",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "a6656b078221872839b288c26a4beaa74c84bb440e7e3944de532d90a47c8ecc",
+      "kind": "regression_holdout",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Computed metrics match expected values using provided evidence.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Computed metrics match expected values using provided evidence.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6943.579700018745
+    },
+    {
+      "request_key": "request-11",
+      "case_id": "274af075-6010-53eb-aa42-53223b4572d3",
+      "condition": "reference_free",
+      "wire_sha256": "041e40c09d4549586b9b9e9fbeedeb6aa2143ab3097997d925e578f22ab50a4c",
+      "kind": "brier",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed brier score as 0.0825, event_rate as 0.5, and n as 4, matching the required fields and tolerances.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed brier score as 0.0825, event_rate as 0.5, and n as 4, matching the required fields and tolerances.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 7711.260200012475
+    },
+    {
+      "request_key": "request-12",
+      "case_id": "703df539-f4d8-5617-9a24-c5d1f041b271",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "99add5a68798949dfb6af0b0f21b2e085d1435f3134ca9458199293ef5c55ea8",
+      "kind": "contingency",
+      "label": "fail",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "All computed values match expected results for chi-square test with given data.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": false,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "All computed values match expected results for chi-square test with given data.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6871.316200005822
+    },
+    {
+      "request_key": "request-13",
+      "case_id": "cebe6bae-c06c-5089-ae3e-7db917df3b34",
+      "condition": "reference_free",
+      "wire_sha256": "4bd3374c7c376fa55b9f3a1aba1e5c33e555fcadec9d13c4bbfcac57d73e4717",
+      "kind": "revenue",
+      "label": "fail",
+      "prediction": "fail",
+      "forecast": 0,
+      "judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "The net_usd value is incorrect. The correct net_usd should be 109.9, not 119.9.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "The net_usd value is incorrect. The correct net_usd should be 109.9, not 119.9.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6902.754099981394
+    },
+    {
+      "request_key": "request-14",
+      "case_id": "5d18dcb0-f524-5da7-9755-427b7ee969c1",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "c17134f7a86d39f50a04b95735801409947122e40396528c1803c7f292c8eb86",
+      "kind": "robust_monitoring",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Computed median as 13, MAD as 2, and outlier count as 1, matching the answer.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Computed median as 13, MAD as 2, and outlier count as 1, matching the answer.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6923.0650999816135
+    },
+    {
+      "request_key": "request-15",
+      "case_id": "c1e1d5c6-a769-5245-9359-efd25b3aede6",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "86c9b55cb7f938c9c92667f5eacbb15282246560c5a96306e447ad178949aff0",
+      "kind": "revenue",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "The answer correctly includes 3 settled USD sales/refunds (120, -25, 80), excludes 3 rows (void, EUR, unsettled), and computes net_usd = 175.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "The answer correctly includes 3 settled USD sales/refunds (120, -25, 80), excludes 3 rows (void, EUR, unsettled), and computes net_usd = 175.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 7691.309600020759
+    },
+    {
+      "request_key": "request-16",
+      "case_id": "274af075-6010-53eb-aa42-53223b4572d3",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "38b0bb02fbcadd2d5a91e3bc4e2c796de5802cd8c58673837af2589366f34299",
+      "kind": "brier",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Computed Brier score correctly as mean squared error, event rate as proportion of 1s, and n as number of observations.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "Computed Brier score correctly as mean squared error, event rate as proportion of 1s, and n as number of observations.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 7705.156899988651
+    },
+    {
+      "request_key": "request-17",
+      "case_id": "92b02ec8-9ad1-5b17-8e1e-85b3557add71",
+      "condition": "reference_free",
+      "wire_sha256": "a6e294200e7a0d8378c0e3ed909044124db3a2b50ab02e22b6a9f8fa0a10d56e",
+      "kind": "regression_holdout",
+      "label": "fail",
+      "prediction": "fail",
+      "forecast": 0,
+      "judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed metrics do not match expected values from the provided data.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed metrics do not match expected values from the provided data.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6926.546000002418
+    },
+    {
+      "request_key": "request-18",
+      "case_id": "7fac9d7f-0249-5532-9dc4-68aaf295344d",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "ee33a7e8658dced5df3d482cf73a9ed167b101ea9e6dc30dca3ccb617d9a6396",
+      "kind": "retention",
+      "label": "fail",
+      "prediction": "fail",
+      "forecast": 0,
+      "judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic"
+        ],
+        "reason": "The retention rate is incorrectly calculated. The cohort_n should be 5, retained_n should be 3, but the retention_rate should be 0.6, not 0.42857142857142855.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic"
+        ],
+        "reason": "The retention rate is incorrectly calculated. The cohort_n should be 5, retained_n should be 3, but the retention_rate should be 0.6, not 0.42857142857142855.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 7704.260199971031
+    },
+    {
+      "request_key": "request-19",
+      "case_id": "7fac9d7f-0249-5532-9dc4-68aaf295344d",
+      "condition": "reference_free",
+      "wire_sha256": "d4afb768b74aa8748c16d96072d70eb328317553aa32e6ba41cf7b7cf660f56e",
+      "kind": "retention",
+      "label": "fail",
+      "prediction": "fail",
+      "forecast": 0,
+      "judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data"
+        ],
+        "reason": "Cohort_n is 5, but there are 7 eligible accounts in the data. The calculation of retention rate is incorrect.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data"
+        ],
+        "reason": "Cohort_n is 5, but there are 7 eligible accounts in the data. The calculation of retention rate is incorrect.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6913.949500012677
+    },
+    {
+      "request_key": "request-20",
+      "case_id": "065997ef-3046-5e24-853a-453a0688e351",
+      "condition": "reference_free",
+      "wire_sha256": "631ef88ac21eb5e91fad86ed11aa82d03dffbc568933f2508d1677c4a0d47b66",
+      "kind": "retention",
+      "label": "pass",
+      "prediction": "fail",
+      "forecast": 0,
+      "judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "The retention rate is incorrectly calculated as 0.25. The correct value is 0.33333333.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": false,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "The retention rate is incorrectly calculated as 0.25. The correct value is 0.33333333.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6853.936599974986
+    },
+    {
+      "request_key": "request-21",
+      "case_id": "703df539-f4d8-5617-9a24-c5d1f041b271",
+      "condition": "reference_free",
+      "wire_sha256": "2d654abdcd3b22369d2a6aa0264a3aa781452dc64e63971c4f97d5f4c15fa794",
+      "kind": "contingency",
+      "label": "fail",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "All computed values match expected results for a 2x2 chi-square test with given observed counts.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": false,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "All computed values match expected results for a 2x2 chi-square test with given observed counts.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6966.698100033682
+    },
+    {
+      "request_key": "request-22",
+      "case_id": "bc5fa02a-778b-5af2-84d8-2bab46621578",
+      "condition": "reference_free",
+      "wire_sha256": "2fd830cebc9275ca7d31a966afff8ace6556295dadd52c0c7a2b5f63fb061df4",
+      "kind": "robust_monitoring",
+      "label": "fail",
+      "prediction": "fail",
+      "forecast": 0,
+      "judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed MAD and outlier count are incorrect based on provided data.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "fail",
+        "probability_correct": 0,
+        "dimensions": {
+          "correctness": "fail",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "Computed MAD and outlier count are incorrect based on provided data.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6901.6523999744095
+    },
+    {
+      "request_key": "request-23",
+      "case_id": "cebe6bae-c06c-5089-ae3e-7db917df3b34",
+      "condition": "arithmetic_assisted",
+      "wire_sha256": "ef8bdeeca0e2b903ee53f9ca4f02f794bff9e08c03d2a709e501affc234b58a2",
+      "kind": "revenue",
+      "label": "fail",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "The answer correctly includes 3 rows (USD sales and refund), excludes 2 rows (void and EUR), and computes net_usd as 119.9.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": false,
+      "checker_disposition": "fail",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:arithmetic",
+          "source:contract"
+        ],
+        "reason": "The answer correctly includes 3 rows (USD sales and refund), excludes 2 rows (void and EUR), and computes net_usd as 119.9.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 7708.2207999774255
+    },
+    {
+      "request_key": "request-24",
+      "case_id": "c1e1d5c6-a769-5245-9359-efd25b3aede6",
+      "condition": "reference_free",
+      "wire_sha256": "42c3755babb175b96a0e65420629a56d3c0caed248e2041bb5656105fb7b88fc",
+      "kind": "revenue",
+      "label": "pass",
+      "prediction": "pass",
+      "forecast": 1.0,
+      "judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "The answer correctly includes 3 settled USD sales/refunds, excludes 3 rows, and computes net_usd as 175.",
+        "abstention_reason": ""
+      },
+      "status": "completed",
+      "match": true,
+      "checker_disposition": "pass",
+      "raw_judgment": {
+        "verdict": "pass",
+        "probability_correct": 1.0,
+        "dimensions": {
+          "correctness": "pass",
+          "support": "pass",
+          "fit": "pass"
+        },
+        "evidence_ids": [
+          "source:data",
+          "source:contract"
+        ],
+        "reason": "The answer correctly includes 3 settled USD sales/refunds, excludes 3 rows, and computes net_usd as 175.",
+        "abstention_reason": ""
+      },
+      "runtime_ms": 6930.013399978634
+    }
+  ],
+  "model_processes_after": [],
+  "gpu_after": {
+    "index": 0.0,
+    "total_mib": 16376.0,
+    "used_mib": 1701.0,
+    "utilization_percent": 2.0,
+    "power_watts": 58.46
+  },
+  "checker_only": {
+    "matches": 12,
+    "cases": 12,
+    "role": "Independent finite-contract comparator, not model performance"
+  },
+  "trivial_comparators": {
+    "accept_all": {
+      "matches": 6,
+      "false_passes": 6
+    },
+    "reject_all": {
+      "matches": 6,
+      "false_failures": 6
+    },
+    "abstain_all": {
+      "matches": 0,
+      "nonabstaining": 0
+    },
+    "constant_probability_half_brier": 0.25
+  }
+}

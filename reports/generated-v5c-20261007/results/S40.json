@@ -1,0 +1,17 @@
+{
+  "answer": null,
+  "error": "ValidationError: Abstention must have null answer",
+  "independent": {
+    "expected": null,
+    "findings": [],
+    "reason": "A requested metric is undefined for these observations",
+    "status": "unknown"
+  },
+  "parsed": null,
+  "request": "S40",
+  "role": "solver",
+  "schema_valid": false,
+  "seed": 31031,
+  "split": "diagnostic",
+  "task": "T13"
+}

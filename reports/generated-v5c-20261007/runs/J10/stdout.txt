@@ -1,0 +1,49 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"candidate": {"answer": null}, "evidence": [{"id": "source:data", "text": "{\"values\": [11, 14, 18, 3, 44, 6, 61, 9]}"}, {"id": "source:contract", "text": "{\"absolute_tolerance\": 1e-06, \"origin\": \"Approved synthetic data; single-step numerical analysis\", \"required_fields\": [\"median\", \"mad\", \"outlier_count\"]}"}], "question": "For these synthetic response times, compute median and raw median absolute deviation (MAD; no 1.4826 scaling). Count values with absolute deviation strictly  ... (truncated)
+<think>
+
+</think>
+
+{
+  "abstention_reason": "The candidate answer is null, so metrics are undefined.",
+  "dimensions": {
+    "correctness": "unknown",
+    "fit": "unknown",
+    "support": "unknown"
+  },
+  "evidence_ids": ["source:data", "source:contract"],
+  "probability_correct": null,
+  "reason": "The candidate answer is null, so metrics are undefined.",
+  "verdict": "unknown"
+}
+
+[ Prompt: 3696.7 t/s | Generation: 65.7 t/s ]
+
+
+Exiting...

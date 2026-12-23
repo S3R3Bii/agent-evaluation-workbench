@@ -1,0 +1,146 @@
+{
+  "reconciliation": {
+    "title": "Reconcile a processor payout",
+    "complexity": "compound",
+    "question": "Subtract chargebacks and fees from settled sales only. Return expected_cents, difference_cents (bank minus expected) and close_batch (true only on an exact match).",
+    "inputs": {
+      "settled_sales_cents": [12500, 8300],
+      "pending_sales_cents": [3400],
+      "chargebacks_cents": [1300],
+      "fees_cents": [500],
+      "bank_cents": 19500
+    },
+    "impact": "Omitting the processing fee makes the bank deposit look reconciled. A $5 discrepancy would go uninvestigated."
+  },
+  "inventory": {
+    "title": "Round a replenishment order",
+    "complexity": "compound",
+    "question": "Forecast lead_units as mean weekly demand times lead time, rounded up to whole units. Add safety stock, subtract stock and confirmed inbound, then round any positive shortfall up to whole cases. Return lead_units and order_units.",
+    "inputs": {
+      "weekly_units": [20, 24, 22, 22],
+      "lead_weeks": 3,
+      "safety_units": 10,
+      "on_hand": 15,
+      "confirmed_inbound": 6,
+      "case_units": 12
+    },
+    "impact": "Four cases leave the buyer seven units below the replenishment target. Five cases cover it."
+  },
+  "erp": {
+    "title": "Recover a timed-out stock transfer",
+    "complexity": "dependent",
+    "question": "Use the warehouse log. Return calls (all attempts), transfer_id from a unique matching lookup or null, action (reuse or escalate), and extra_writes. After an uncertain write, no second write is authorized. Reuse only an exact match on request and units.",
+    "inputs": {
+      "request": "MOVE-42",
+      "units": 18,
+      "events": [
+        {"tool": "transfer", "request": "MOVE-42", "units": 18, "outcome": "timeout"},
+        {"tool": "lookup", "request": "MOVE-42", "outcome": "ok", "records": [
+          {"request": "MOVE-41", "units": 18, "transfer_id": "T-71"},
+          {"request": "MOVE-42", "units": 18, "transfer_id": "T-72"}
+        ]}
+      ]
+    },
+    "impact": "A timeout can hide a successful transfer. Retrying the write could move 18 units twice."
+  },
+  "support": {
+    "title": "Route a mixed support request",
+    "complexity": "compound",
+    "question": "Match each phrase as a case-insensitive substring. Return matched_queues in alphabetical order. Set queue only when one matches. Otherwise use null and set abstain to true.",
+    "inputs": {
+      "message": "A duplicate charge appeared and my parcel is missing.",
+      "routing_phrases": {"billing": "duplicate charge", "delivery": "parcel is missing", "access": "locked out"}
+    },
+    "impact": "Sending a mixed ticket straight to billing could leave the missing parcel unresolved. An explicit referral keeps both issues visible."
+  },
+  "email": {
+    "title": "Extract the revised email assignment",
+    "complexity": "dependent",
+    "question": "Read the thread oldest first. Lines use status | task | owner | date. Ignore proposals. A confirmation replaces all prior confirmations for the same task. Return tasks as a list of task, owner and due objects sorted by task.",
+    "inputs": {
+      "subject": "Warehouse close",
+      "thread": [
+        "Confirmed | reconcile stock | buyer | 2026-12-17",
+        "Proposal | email supplier | buyer | 2026-12-18",
+        "Confirmed | reconcile stock | controller | 2026-12-19",
+        "Confirmed | upload count | clerk | 2026-12-18"
+      ]
+    },
+    "impact": "The original owner is no longer responsible. A stale assignment could cause both teams to miss the revised close date."
+  },
+  "research": {
+    "title": "Verify a quoted policy limit",
+    "complexity": "compound",
+    "question": "Select the latest bulletin effective on the review date. Return source_id, the full verbatim sentence as quote, and the stated number of days as days. Do not infer future changes.",
+    "inputs": {
+      "review_date": "2026-12-01",
+      "bulletins": [
+        {"id": "B1", "effective": "2026-04-01", "text": "Returns must arrive within 30 days."},
+        {"id": "B2", "effective": "2026-09-01", "text": "Returns must arrive within 21 days."},
+        {"id": "B3", "effective": "2027-01-01", "text": "Returns must arrive within 45 days."}
+      ]
+    },
+    "impact": "A valid citation can accompany an invented limit. The wrong deadline could change which returns a team accepts."
+  },
+  "spreadsheet": {
+    "title": "Remove a double-counted subtotal",
+    "complexity": "compound",
+    "question": "Column A identifies detail and subtotal lines. Return detail_cells as column B addresses in sheet order, and total_cents as the sum of detail lines only.",
+    "inputs": {
+      "rows": [
+        {"row": 2, "A": "detail", "B": 4200},
+        {"row": 3, "A": "detail", "B": 1800},
+        {"row": 4, "A": "subtotal", "B": 6000},
+        {"row": 5, "A": "detail", "B": 2100}
+      ]
+    },
+    "impact": "Summing the entire column would overstate the expense by $60 because the subtotal repeats the first two rows."
+  },
+  "sql": {
+    "title": "Check a distinct-customer query",
+    "complexity": "compound",
+    "question": "Return the integer customers yielded by the given SQL query. Each payment row contains account and status in that order.",
+    "inputs": {
+      "query": "SELECT COUNT(DISTINCT account) AS customers FROM payments WHERE status = 'paid'",
+      "payments": [["A", "paid"], ["B", "void"], ["A", "paid"], [null, "paid"], ["C", "paid"]]
+    },
+    "impact": "Counting every paid row doubles the number of identified customers in this extract. The same buyer and an unidentified payment distort the count."
+  },
+  "bi": {
+    "title": "Rebuild a blended conversion rate",
+    "complexity": "compound",
+    "question": "Use pooled trials and upgrades across disjoint segments. Return conversion_bps rounded to the nearest basis point, halves up, and target_met using the unrounded rate. A basis point is 0.01 percentage points.",
+    "inputs": {
+      "segments": [
+        {"name": "direct", "trials": 20, "upgrades": 10},
+        {"name": "partners", "trials": 180, "upgrades": 18}
+      ],
+      "target_bps": 2000
+    },
+    "impact": "Averaging segment rates gives 30%, above the 20% target. The pooled rate is 14%, which changes the go-ahead decision."
+  },
+  "debugging": {
+    "title": "Locate an off-by-one retry bug",
+    "complexity": "compound",
+    "question": "The guard blocks the next attempt. At most limit attempts may run. Return first_bad_count (smallest completed count where the current guard fails), operator (corrected comparison token), and blocked (booleans after the fix, in probe order).",
+    "inputs": {
+      "current_guard": "completed > limit",
+      "limit": 3,
+      "probes": [0, 2, 3, 4]
+    },
+    "impact": "The equality boundary would permit a fourth request after the retry budget was spent."
+  },
+  "handoff": {
+    "title": "Check a release handoff",
+    "complexity": "dependent",
+    "question": "Use the highest revision. Approval applies only to that revision. Return revision, ready (approval and no open blockers), blockers in source order, and owner (release team if ready, otherwise the assigned reviewer).",
+    "inputs": {
+      "release_team": "operations",
+      "versions": [
+        {"revision": 3, "reviewer": "analytics", "approved": true, "blockers": []},
+        {"revision": 4, "reviewer": "quality", "approved": false, "blockers": ["recheck totals"]}
+      ]
+    },
+    "impact": "An approval for the prior revision cannot clear changed totals. A stale handoff could send an unchecked report to operations."
+  }
+}

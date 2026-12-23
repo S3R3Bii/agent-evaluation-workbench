@@ -1,0 +1,46 @@
+{
+  "request_key": "request-12",
+  "case_id": "703df539-f4d8-5617-9a24-c5d1f041b271",
+  "condition": "arithmetic_assisted",
+  "wire_sha256": "99add5a68798949dfb6af0b0f21b2e085d1435f3134ca9458199293ef5c55ea8",
+  "kind": "contingency",
+  "label": "fail",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "All computed values match expected results for chi-square test with given data.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": false,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "All computed values match expected results for chi-square test with given data.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6871.316200005822
+}

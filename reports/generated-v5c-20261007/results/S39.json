@@ -1,0 +1,29 @@
+{
+  "answer": {
+    "mae": 0.5,
+    "r_squared": 0.0,
+    "rmse": 0.7071067811865476
+  },
+  "error": null,
+  "independent": {
+    "expected": null,
+    "findings": [],
+    "reason": "A requested metric is undefined for these observations",
+    "status": "unknown"
+  },
+  "parsed": {
+    "answer": {
+      "mae": 0.5,
+      "r_squared": 0.0,
+      "rmse": 0.7071067811865476
+    },
+    "reason": "Computed MAE, RMSE, and R-squared using the provided actual and predicted values. R-squared is 0.0 because the mean of actuals is 11, and predictions are 10.5, 10, 12, leading to no variance explained.",
+    "status": "answered"
+  },
+  "request": "S39",
+  "role": "solver",
+  "schema_valid": true,
+  "seed": 31031,
+  "split": "diagnostic",
+  "task": "T14"
+}

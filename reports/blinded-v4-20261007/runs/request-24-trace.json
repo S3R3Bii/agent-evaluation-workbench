@@ -1,0 +1,123 @@
+{
+  "mode": "local_llamacpp",
+  "runtime_ms": 6407.012099982239,
+  "returncode": 0,
+  "timed_out": false,
+  "stdout": "\n\nLoading model... \n\n\u2584\u2584 \u2584\u2584\n\u2588\u2588 \u2588\u2588\n\u2588\u2588 \u2588\u2588  \u2580\u2580\u2588\u2584 \u2588\u2588\u2588\u2584\u2588\u2588\u2588\u2584  \u2580\u2580\u2588\u2584    \u2584\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2584 \u2588\u2588\u2588\u2588\u2584\n\u2588\u2588 \u2588\u2588 \u2584\u2588\u2580\u2588\u2588 \u2588\u2588 \u2588\u2588 \u2588\u2588 \u2584\u2588\u2580\u2588\u2588    \u2588\u2588    \u2588\u2588 \u2588\u2588 \u2588\u2588 \u2588\u2588\n\u2588\u2588 \u2588\u2588 \u2580\u2588\u2584\u2588\u2588 \u2588\u2588 \u2588\u2588 \u2588\u2588 \u2580\u2588\u2584\u2588\u2588 \u2588\u2588 \u2580\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2580 \u2588\u2588\u2588\u2588\u2580\n                                    \u2588\u2588    \u2588\u2588\n                                    \u2580\u2580    \u2580\u2580\n\nbuild      : b11146-7fe450e19\nmodel      : Qwen3-14B-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\nusing custom system prompt\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> {\"candidate\": {\"answer\": {\"excluded_rows\": 3, \"included_rows\": 3, \"net_usd\": 175}}, \"evidence\": [{\"id\": \"source:data\", \"text\": \"{\"rows\": [{\"amount\": 100, \"currency\": \"USD\", \"kind\": \"void\", \"settled\": true}, {\"amount\": 120, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 25, \"currency\": \"USD\", \"kind\": \"refund\", \"settled\": true}, {\"amount\": 40, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": false}, {\"amount\": 80, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 90, \"c ... (truncated)\n{\n  \"verdict\": \"pass\",\n  \"probability_correct\": 1.0,\n  \"dimensions\": {\n    \"correctness\": \"pass\",\n    \"support\": \"pass\",\n    \"fit\": \"pass\"\n  },\n  \"evidence_ids\": [\"source:data\", \"source:contract\"],\n  \"reason\": \"The answer correctly includes 3 settled USD sales/refunds, excludes 3 rows, and computes net_usd as 175.\",\n  \"abstention_reason\": \"\"\n}\n\n[ Prompt: 3757.6 t/s | Generation: 64.6 t/s ]\n\n\nExiting...\n",
+  "stderr": "",
+  "gpu_samples": [
+    {
+      "elapsed_s": 0,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 1701.0,
+        "utilization_percent": 2.0,
+        "power_watts": 58.5
+      }
+    },
+    {
+      "elapsed_s": 0.05818809999618679,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 1701.0,
+        "utilization_percent": 6.0,
+        "power_watts": 52.12
+      }
+    },
+    {
+      "elapsed_s": 0.8529788000159897,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 1908.0,
+        "utilization_percent": 3.0,
+        "power_watts": 45.73
+      }
+    },
+    {
+      "elapsed_s": 1.6492161999922246,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10070.0,
+        "utilization_percent": 20.0,
+        "power_watts": 51.54
+      }
+    },
+    {
+      "elapsed_s": 2.448387600015849,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10070.0,
+        "utilization_percent": 20.0,
+        "power_watts": 58.27
+      }
+    },
+    {
+      "elapsed_s": 3.250056200020481,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10070.0,
+        "utilization_percent": 20.0,
+        "power_watts": 60.99
+      }
+    },
+    {
+      "elapsed_s": 4.067938600026537,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10896.0,
+        "utilization_percent": 97.0,
+        "power_watts": 140.9
+      }
+    },
+    {
+      "elapsed_s": 4.862724300008267,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10896.0,
+        "utilization_percent": 97.0,
+        "power_watts": 236.22
+      }
+    },
+    {
+      "elapsed_s": 5.656809300009627,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 1940.0,
+        "utilization_percent": 2.0,
+        "power_watts": 248.02
+      }
+    }
+  ],
+  "model_file": "Qwen3-14B-Q4_K_M.gguf",
+  "settings": {
+    "context_tokens": 4096,
+    "maximum_output_tokens": 384,
+    "temperature": 0,
+    "seed": 72943,
+    "offline": true,
+    "single_turn": true,
+    "tools": false,
+    "listener": false,
+    "generation_grammar": false,
+    "rubric": "identifier_blinded_v4",
+    "output_validation": "strict post-generation schema and evidence IDs"
+  },
+  "actual_external_usd": 0,
+  "total_resource_cost_usd": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "reported_rates_tps": {
+    "prompt": 3757.6,
+    "generation": 64.6
+  },
+  "system_prompt_hash": "377bb0cac2d3cf69dd6d4c07f96b76af189b8e34d84e9953d19a75dcb0dc727b"
+}

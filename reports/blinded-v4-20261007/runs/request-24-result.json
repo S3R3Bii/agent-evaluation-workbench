@@ -1,0 +1,44 @@
+{
+  "request_key": "request-24",
+  "case_id": "c1e1d5c6-a769-5245-9359-efd25b3aede6",
+  "condition": "reference_free",
+  "wire_sha256": "42c3755babb175b96a0e65420629a56d3c0caed248e2041bb5656105fb7b88fc",
+  "kind": "revenue",
+  "label": "pass",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "The answer correctly includes 3 settled USD sales/refunds, excludes 3 rows, and computes net_usd as 175.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "pass",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "The answer correctly includes 3 settled USD sales/refunds, excludes 3 rows, and computes net_usd as 175.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6930.013399978634
+}

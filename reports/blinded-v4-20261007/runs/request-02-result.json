@@ -1,0 +1,46 @@
+{
+  "request_key": "request-02",
+  "case_id": "3922a40e-a91c-59e1-bb47-9e92ee41bf93",
+  "condition": "arithmetic_assisted",
+  "wire_sha256": "db11978a4fe1a787b63d44bedfb4a78fef8ac4d0edf9357ab5a6438a15480c9d",
+  "kind": "brier",
+  "label": "fail",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "Brier score computed correctly as mean squared error, event rate and n match the data.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": false,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "Brier score computed correctly as mean squared error, event rate and n match the data.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 7019.67169996351
+}

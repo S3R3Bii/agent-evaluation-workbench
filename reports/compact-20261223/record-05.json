@@ -1,0 +1,9 @@
+{
+  "decision": null,
+  "error_type": "JSONDecodeError",
+  "expected": "approve",
+  "index": 0,
+  "model": "gpt-oss-20b-MXFP4.gguf",
+  "seconds": 8.140903600025922,
+  "status": "invalid"
+}

@@ -1,0 +1,46 @@
+{
+  "request_key": "request-15",
+  "case_id": "c1e1d5c6-a769-5245-9359-efd25b3aede6",
+  "condition": "arithmetic_assisted",
+  "wire_sha256": "86c9b55cb7f938c9c92667f5eacbb15282246560c5a96306e447ad178949aff0",
+  "kind": "revenue",
+  "label": "pass",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "The answer correctly includes 3 settled USD sales/refunds (120, -25, 80), excludes 3 rows (void, EUR, unsettled), and computes net_usd = 175.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "pass",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "The answer correctly includes 3 settled USD sales/refunds (120, -25, 80), excludes 3 rows (void, EUR, unsettled), and computes net_usd = 175.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 7691.309600020759
+}

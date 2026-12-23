@@ -1,0 +1,44 @@
+{
+  "request_key": "request-21",
+  "case_id": "703df539-f4d8-5617-9a24-c5d1f041b271",
+  "condition": "reference_free",
+  "wire_sha256": "2d654abdcd3b22369d2a6aa0264a3aa781452dc64e63971c4f97d5f4c15fa794",
+  "kind": "contingency",
+  "label": "fail",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "All computed values match expected results for a 2x2 chi-square test with given observed counts.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": false,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "All computed values match expected results for a 2x2 chi-square test with given observed counts.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6966.698100033682
+}

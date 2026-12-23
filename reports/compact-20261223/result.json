@@ -1,0 +1,43 @@
+[
+  {
+    "decision": "approve",
+    "expected": "approve",
+    "index": 0,
+    "model": "Qwen3-14B-Q4_K_M.gguf",
+    "seconds": 6.151807500049472,
+    "status": "valid"
+  },
+  {
+    "decision": "reject",
+    "expected": "reject",
+    "index": 1,
+    "model": "Qwen3-14B-Q4_K_M.gguf",
+    "seconds": 5.738881200086325,
+    "status": "valid"
+  },
+  {
+    "decision": "abstain",
+    "expected": "abstain",
+    "index": 2,
+    "model": "Qwen3-14B-Q4_K_M.gguf",
+    "seconds": 5.698939600028098,
+    "status": "valid"
+  },
+  {
+    "decision": "approve",
+    "expected": "reject",
+    "index": 3,
+    "model": "Qwen3-14B-Q4_K_M.gguf",
+    "seconds": 5.749773100018501,
+    "status": "valid"
+  },
+  {
+    "decision": null,
+    "error_type": "JSONDecodeError",
+    "expected": "approve",
+    "index": 0,
+    "model": "gpt-oss-20b-MXFP4.gguf",
+    "seconds": 8.140903600025922,
+    "status": "invalid"
+  }
+]

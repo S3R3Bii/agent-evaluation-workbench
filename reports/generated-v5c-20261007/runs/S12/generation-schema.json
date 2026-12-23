@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "answer": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mad": {
+              "type": "number"
+            },
+            "median": {
+              "type": "number"
+            },
+            "outlier_count": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "median",
+            "mad",
+            "outlier_count"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "answered",
+        "abstain"
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "answer",
+    "reason"
+  ],
+  "type": "object"
+}

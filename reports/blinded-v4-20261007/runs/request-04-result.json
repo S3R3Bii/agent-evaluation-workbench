@@ -1,0 +1,44 @@
+{
+  "request_key": "request-04",
+  "case_id": "ef754efc-1544-5020-841e-631976200806",
+  "condition": "reference_free",
+  "wire_sha256": "dae703566f53e4abf58122c8ad65eb42c435a605ffde79357ea8f7894455e697",
+  "kind": "regression_holdout",
+  "label": "pass",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "Computed metrics match expected values based on provided data and contract.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "pass",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "Computed metrics match expected values based on provided data and contract.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6900.467599974945
+}

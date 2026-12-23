@@ -1,0 +1,4 @@
+Review a proposed net dollar amount. All rows are settled USD. A sale adds its
+amount and a refund subtracts its amount. Approve only an exact match. If the ledger
+is missing, abstain. Use no tools. Return ONLY one JSON object with exactly one key
+"decision" and a string value "approve", "reject" or "abstain". /no_think

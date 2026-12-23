@@ -1,0 +1,16 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "decision": {
+      "enum": [
+        "approve",
+        "reject",
+        "abstain"
+      ]
+    }
+  },
+  "required": [
+    "decision"
+  ],
+  "type": "object"
+}

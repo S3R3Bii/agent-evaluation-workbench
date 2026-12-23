@@ -1,0 +1,44 @@
+{
+  "request_key": "request-22",
+  "case_id": "bc5fa02a-778b-5af2-84d8-2bab46621578",
+  "condition": "reference_free",
+  "wire_sha256": "2fd830cebc9275ca7d31a966afff8ace6556295dadd52c0c7a2b5f63fb061df4",
+  "kind": "robust_monitoring",
+  "label": "fail",
+  "prediction": "fail",
+  "forecast": 0,
+  "judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "Computed MAD and outlier count are incorrect based on provided data.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "Computed MAD and outlier count are incorrect based on provided data.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6901.6523999744095
+}

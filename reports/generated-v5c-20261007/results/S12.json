@@ -1,0 +1,21 @@
+{
+  "answer": null,
+  "error": "ValidationError: Abstention must have null answer",
+  "independent": {
+    "expected": {
+      "mad": 6.0,
+      "median": 12.5,
+      "outlier_count": 2
+    },
+    "findings": [],
+    "reason": "No valid structured answer was delivered",
+    "status": "unknown"
+  },
+  "parsed": null,
+  "request": "S12",
+  "role": "solver",
+  "schema_valid": false,
+  "seed": 31043,
+  "split": "heldout",
+  "task": "T09"
+}

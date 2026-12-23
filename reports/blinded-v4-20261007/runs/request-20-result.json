@@ -1,0 +1,44 @@
+{
+  "request_key": "request-20",
+  "case_id": "065997ef-3046-5e24-853a-453a0688e351",
+  "condition": "reference_free",
+  "wire_sha256": "631ef88ac21eb5e91fad86ed11aa82d03dffbc568933f2508d1677c4a0d47b66",
+  "kind": "retention",
+  "label": "pass",
+  "prediction": "fail",
+  "forecast": 0,
+  "judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "The retention rate is incorrectly calculated as 0.25. The correct value is 0.33333333.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": false,
+  "checker_disposition": "pass",
+  "raw_judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "The retention rate is incorrectly calculated as 0.25. The correct value is 0.33333333.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6853.936599974986
+}

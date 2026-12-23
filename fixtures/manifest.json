@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "created": "2026-10-07",
+  "design": "10 hand-authored numerical tasks, four development and six heldout; synthetic stress tests, not representative of agent deployment",
+  "development": [
+    "dev_plain",
+    "dev_mean",
+    "dev_cancel",
+    "dev_signed"
+  ],
+  "heldout": [
+    "hold_plain",
+    "hold_cancel",
+    "hold_decimal",
+    "hold_small",
+    "hold_signed",
+    "hold_repeat"
+  ],
+  "hashes": {
+    "dev_plain": "1b34b81cec82872c4d552acdae74914ff9103a5d6f1b8bba5734d8d6e4ed7bc8",
+    "dev_mean": "df518547b584e705cb77ae445495f296513a7aa4a2fd64ab133dd9287cd73f73",
+    "dev_cancel": "75c38871588d03104ccc29be6240e6c89b57b35dea0754ce4e9814bea5f71bd7",
+    "dev_signed": "9416fbcc542651dcfe6dd91c198ce19262c099819dddf57a30c8db804e7172f0",
+    "hold_plain": "63b750a0e411e7f697d60315cf33269e1dc326346e236750bb31edbebacbb8fa",
+    "hold_cancel": "d984b5fb55e59bbb9e01a58cd7c6a971508853fe685da3d961dbe8628b3d0980",
+    "hold_decimal": "04bc12bab4b6745cd4cb8893ca373af5f50d4d4f9effa303a434099b4b7884e9",
+    "hold_small": "55bd383d123519d548c82ca73cbe35938dd664fc18abd89d03da30516b68c23a",
+    "hold_signed": "689c52a4b862588d7d3d920dca14e1cd4d278c5e5f6412cade495ef34b038b2f",
+    "hold_repeat": "5c6741b5404ac01501aff1b7dee1d244e03e0b11cecbe8947d873dfab5bd793e"
+  }
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "NIST_RMF",
+    "authors": "NIST",
+    "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+    "date": "2023-01",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+    "scope": "Voluntary risk framework; sections 3 and 5, MEASURE. Motivates contextual gates and lifecycle review; supplies no universal numerical pass thresholds.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "NIST_GAI",
+    "authors": "NIST",
+    "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    "date": "2024-07",
+    "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+    "scope": "Risk profile addressing confabulation, privacy and information integrity. Not a certification or automated compliance test.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "ZHENG23",
+    "authors": "Zheng et al.",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "date": "2023",
+    "url": "https://papers.nips.cc/paper_files/paper/2023/hash/91f18a1287b398d378ef22505bf41832-Abstract-Datasets_and_Benchmarks.html",
+    "scope": "NeurIPS 2023 Datasets and Benchmarks. Human-preference evaluation, with position, verbosity and self-enhancement biases; agreement there does not validate our task or a local judge.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "ALCE23",
+    "authors": "Gao, Yen, Yu and Chen",
+    "title": "Enabling Large Language Models to Generate Text with Citations",
+    "date": "2023-12",
+    "url": "https://aclanthology.org/2023.emnlp-main.398/",
+    "scope": "EMNLP 2023, pp. 6465-6488; DOI 10.18653/v1/2023.emnlp-main.398. Distinguishes correctness and citation quality; our curated matching is narrower than ALCE entailment metrics.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "GUO17",
+    "authors": "Guo, Pleiss, Sun and Weinberger",
+    "title": "On Calibration of Modern Neural Networks",
+    "date": "2017",
+    "url": "https://proceedings.mlr.press/v70/guo17a.html",
+    "scope": "ICML 2017, PMLR 70:1321-1330. Calibration of classification probabilities; not validation of verbal LLM confidence. Calibration requires observed labels.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "HELM",
+    "authors": "Liang et al.",
+    "title": "Holistic Evaluation of Language Models",
+    "date": "2022-11-16 (initial preprint)",
+    "url": "https://arxiv.org/abs/2211.09110",
+    "scope": "Research framework for multi-metric language model evaluation. Official benchmark: https://crfm.stanford.edu/helm/latest/. No HELM dataset or score is claimed here.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "SKLEARN",
+    "authors": "scikit-learn maintainers",
+    "title": "Common pitfalls and recommended practices, section 11/12.2 Data leakage",
+    "date": "living documentation",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html",
+    "scope": "Train/test separation and fitting preprocessing only on training data. Exact entity overlap is only one leakage screen.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "W3C_PROV",
+    "authors": "W3C",
+    "title": "PROV-Overview",
+    "date": "2013-04-30",
+    "url": "https://www.w3.org/TR/prov-overview/",
+    "scope": "W3C Working Group Note describing the PROV family. Hashes and source records in this project are simple lineage records, not full PROV conformance.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "NIST_CI",
+    "authors": "NIST/SEMATECH",
+    "title": "e-Handbook of Statistical Methods: confidence intervals for a binomial proportion",
+    "date": "living handbook",
+    "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+    "scope": "Wilson-type interval for binomial outcomes. Convenience stress cases violate deployment representativeness; intervals here illustrate sample uncertainty.",
+    "accessed": "2026-10-07"
+  },
+  {
+    "id": "OLLAMA",
+    "authors": "Ollama",
+    "title": "Generate a chat message API",
+    "date": "living documentation",
+    "url": "https://docs.ollama.com/api/chat",
+    "scope": "Local adapter contract: JSON format, nonstreaming messages, token counts and duration. Optional adapter has not been live-validated in this environment.",
+    "accessed": "2026-10-07"
+  }
+]

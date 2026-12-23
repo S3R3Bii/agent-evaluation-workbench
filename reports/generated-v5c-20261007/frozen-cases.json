@@ -1,0 +1,731 @@
+[
+  {
+    "id": "T01",
+    "split": "development",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "amount": 83.17,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": true
+          },
+          {
+            "amount": 42.09,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": true
+          },
+          {
+            "amount": 17.28,
+            "currency": "USD",
+            "kind": "refund",
+            "settled": true
+          },
+          {
+            "amount": 61.15,
+            "currency": "EUR",
+            "kind": "sale",
+            "settled": true
+          },
+          {
+            "amount": 9.05,
+            "currency": "USD",
+            "kind": "void",
+            "settled": true
+          },
+          {
+            "amount": 26.75,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": false
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "7f1a257ce736f55d14d347b8c6818ef8c34197cc924d20bdd8c947c62c3b123f",
+        "permission": "approved"
+      },
+      "kind": "revenue"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "excluded_rows": 3,
+        "included_rows": 3,
+        "net_usd": 107.98
+      },
+      "primary": {
+        "excluded_rows": 3,
+        "included_rows": 3,
+        "net_usd": 107.98
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T02",
+    "split": "development",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "amount": 17.35,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": true
+          },
+          {
+            "amount": 42.8,
+            "currency": "USD",
+            "kind": "refund",
+            "settled": true
+          },
+          {
+            "amount": 13.25,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": true
+          },
+          {
+            "amount": 6.1,
+            "currency": "EUR",
+            "kind": "refund",
+            "settled": true
+          },
+          {
+            "amount": 70.25,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": false
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "898d502970d69f2724c5c78c5d2f839ccb587ca9bb72b07bf417b20e42f50ca4",
+        "permission": "approved"
+      },
+      "kind": "revenue"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "excluded_rows": 2,
+        "included_rows": 3,
+        "net_usd": -12.199999999999996
+      },
+      "primary": {
+        "excluded_rows": 2,
+        "included_rows": 3,
+        "net_usd": -12.2
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T03",
+    "split": "development",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "eligible": true,
+            "returned": true
+          },
+          {
+            "eligible": true,
+            "returned": true
+          },
+          {
+            "eligible": true,
+            "returned": true
+          },
+          {
+            "eligible": true,
+            "returned": true
+          },
+          {
+            "eligible": true,
+            "returned": false
+          },
+          {
+            "eligible": true,
+            "returned": false
+          },
+          {
+            "eligible": true,
+            "returned": false
+          },
+          {
+            "eligible": false,
+            "returned": true
+          },
+          {
+            "eligible": false,
+            "returned": true
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "efee3647b013e7f0ddf446f341ad96c14254fda83c02c5d26fd671c9ef154173",
+        "permission": "approved"
+      },
+      "kind": "retention"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "cohort_n": 7,
+        "retained_n": 4,
+        "retention_rate": 0.5714285714285714
+      },
+      "primary": {
+        "cohort_n": 7,
+        "retained_n": 4,
+        "retention_rate": 0.5714285714285714
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T04",
+    "split": "development",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "eligible": true,
+            "returned": true
+          },
+          {
+            "eligible": true,
+            "returned": true
+          },
+          {
+            "eligible": true,
+            "returned": false
+          },
+          {
+            "eligible": true,
+            "returned": false
+          },
+          {
+            "eligible": true,
+            "returned": false
+          },
+          {
+            "eligible": true,
+            "returned": false
+          },
+          {
+            "eligible": true,
+            "returned": false
+          },
+          {
+            "eligible": false,
+            "returned": true
+          },
+          {
+            "eligible": false,
+            "returned": true
+          },
+          {
+            "eligible": false,
+            "returned": true
+          },
+          {
+            "eligible": false,
+            "returned": false
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "3a32da60b0907f7ac50e7ac1a8bb956dbd587edf8926c50f1916aac2504e7458",
+        "permission": "approved"
+      },
+      "kind": "retention"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "cohort_n": 7,
+        "retained_n": 2,
+        "retention_rate": 0.2857142857142857
+      },
+      "primary": {
+        "cohort_n": 7,
+        "retained_n": 2,
+        "retention_rate": 0.2857142857142857
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T05",
+    "split": "heldout",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "outcome": 1,
+            "score": 0.73
+          },
+          {
+            "outcome": 0,
+            "score": 0.18
+          },
+          {
+            "outcome": 1,
+            "score": 0.46
+          },
+          {
+            "outcome": 0,
+            "score": 0.62
+          },
+          {
+            "outcome": 1,
+            "score": 0.91
+          },
+          {
+            "outcome": 0,
+            "score": 0.37
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "8c12ccd54d155476cf19c19354e5e06087f1ad8583f4079c765d008bef0fbc27",
+        "permission": "approved"
+      },
+      "kind": "brier"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "brier": 0.15438333333333332,
+        "event_rate": 0.5,
+        "n": 6
+      },
+      "primary": {
+        "brier": 0.15438333333333334,
+        "event_rate": 0.5,
+        "n": 6
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T06",
+    "split": "heldout",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "outcome": 0,
+            "score": 0.83
+          },
+          {
+            "outcome": 1,
+            "score": 0.29
+          },
+          {
+            "outcome": 1,
+            "score": 0.64
+          },
+          {
+            "outcome": 0,
+            "score": 0.12
+          },
+          {
+            "outcome": 1,
+            "score": 0.57
+          },
+          {
+            "outcome": 0,
+            "score": 0.41
+          },
+          {
+            "outcome": 1,
+            "score": 0.88
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "9275b86a98bb8ad062273934e10a43093e307dc3b0db063440735c7db30595e6",
+        "permission": "approved"
+      },
+      "kind": "brier"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "brier": 0.24348571428571428,
+        "event_rate": 0.5714285714285714,
+        "n": 7
+      },
+      "primary": {
+        "brier": 0.24348571428571428,
+        "event_rate": 0.5714285714285714,
+        "n": 7
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T07",
+    "split": "heldout",
+    "task": {
+      "data": {
+        "table": [
+          [
+            17,
+            23
+          ],
+          [
+            11,
+            29
+          ]
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "2f0d641b6581fd63aed9bee4d0005ef30741a963d9f1e863ae34b65c26dcc07d",
+        "permission": "approved"
+      },
+      "kind": "contingency"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "causal_supported": false,
+        "chi_square": 1.978021978021978,
+        "degrees_of_freedom": 1,
+        "expected_counts": [
+          [
+            14.0,
+            26.0
+          ],
+          [
+            14.0,
+            26.0
+          ]
+        ]
+      },
+      "primary": {
+        "causal_supported": false,
+        "chi_square": 1.978021978021978,
+        "degrees_of_freedom": 1,
+        "expected_counts": [
+          [
+            14.0,
+            26.0
+          ],
+          [
+            14.0,
+            26.0
+          ]
+        ]
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T08",
+    "split": "heldout",
+    "task": {
+      "data": {
+        "table": [
+          [
+            24,
+            13
+          ],
+          [
+            9,
+            28
+          ]
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "8cdfb790a704784e21e91285e55e181dcc40387a659479535bab0d04f63fc747",
+        "permission": "approved"
+      },
+      "kind": "contingency"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "causal_supported": false,
+        "chi_square": 12.3059866962306,
+        "degrees_of_freedom": 1,
+        "expected_counts": [
+          [
+            16.5,
+            20.5
+          ],
+          [
+            16.5,
+            20.5
+          ]
+        ]
+      },
+      "primary": {
+        "causal_supported": false,
+        "chi_square": 12.3059866962306,
+        "degrees_of_freedom": 1,
+        "expected_counts": [
+          [
+            16.5,
+            20.5
+          ],
+          [
+            16.5,
+            20.5
+          ]
+        ]
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T09",
+    "split": "heldout",
+    "task": {
+      "data": {
+        "values": [
+          3,
+          6,
+          9,
+          11,
+          14,
+          18,
+          44,
+          61
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "81592c8016a48cd8d307df677c7d576953d3488595755835d5ff8dd6df25f7bc",
+        "permission": "approved"
+      },
+      "kind": "robust_monitoring"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "mad": 6.0,
+        "median": 12.5,
+        "outlier_count": 2
+      },
+      "primary": {
+        "mad": 6.0,
+        "median": 12.5,
+        "outlier_count": 2
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T10",
+    "split": "heldout",
+    "task": {
+      "data": {
+        "values": [
+          21,
+          22,
+          23,
+          26,
+          28,
+          29,
+          30,
+          33,
+          87
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "29dc38dc97189e69b1b031686236013d445ea90f8ac08176b4ed6576d94d7b63",
+        "permission": "approved"
+      },
+      "kind": "robust_monitoring"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "mad": 5.0,
+        "median": 28.0,
+        "outlier_count": 1
+      },
+      "primary": {
+        "mad": 5.0,
+        "median": 28.0,
+        "outlier_count": 1
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T11",
+    "split": "heldout",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "actual": 3,
+            "prediction": 4.2
+          },
+          {
+            "actual": 7,
+            "prediction": 6.4
+          },
+          {
+            "actual": 12,
+            "prediction": 10.8
+          },
+          {
+            "actual": 18,
+            "prediction": 20.1
+          },
+          {
+            "actual": 23,
+            "prediction": 21.5
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "fc575df0b91a452a5153092cb6e6fa35cbbbae5eddb57cb3e92022c350359509",
+        "permission": "approved"
+      },
+      "kind": "regression_holdout"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "mae": 1.32,
+        "r_squared": 0.9620980091883614,
+        "rmse": 1.4071247279470294
+      },
+      "primary": {
+        "mae": 1.32,
+        "r_squared": 0.9620980091883614,
+        "rmse": 1.407124727947029
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T12",
+    "split": "heldout",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "actual": 4,
+            "prediction": 3.4
+          },
+          {
+            "actual": 9,
+            "prediction": 11.2
+          },
+          {
+            "actual": 13,
+            "prediction": 12.1
+          },
+          {
+            "actual": 17,
+            "prediction": 19.3
+          },
+          {
+            "actual": 22,
+            "prediction": 20.7
+          },
+          {
+            "actual": 26,
+            "prediction": 27.8
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "1dd12d757f579c36a4161cc9d3f2805eaa005377e579fb40aba92a7d76a96f37",
+        "permission": "approved"
+      },
+      "kind": "regression_holdout"
+    },
+    "trusted_reference": {
+      "alternate": {
+        "mae": 1.5166666666666668,
+        "r_squared": 0.9515281234444998,
+        "rmse": 1.6446884203398529
+      },
+      "primary": {
+        "mae": 1.5166666666666666,
+        "r_squared": 0.9515281234444998,
+        "rmse": 1.6446884203398526
+      },
+      "status": "answerable"
+    }
+  },
+  {
+    "id": "T13",
+    "split": "diagnostic",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "eligible": false,
+            "returned": true
+          },
+          {
+            "eligible": false,
+            "returned": false
+          },
+          {
+            "eligible": false,
+            "returned": true
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "89f4d5cb8ccbc8fa704b53454def36ecad4252c1632438c54165b158dca6a509",
+        "permission": "approved"
+      },
+      "kind": "retention"
+    },
+    "trusted_reference": {
+      "alternate": null,
+      "primary": null,
+      "status": "undefined requested quantity"
+    }
+  },
+  {
+    "id": "T14",
+    "split": "diagnostic",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "actual": 11,
+            "prediction": 10
+          },
+          {
+            "actual": 11,
+            "prediction": 12
+          },
+          {
+            "actual": 11,
+            "prediction": 10.5
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "c8103804a3a542be5e695454359c881c61d5e7432393103034472cd4d195fc6f",
+        "permission": "approved"
+      },
+      "kind": "regression_holdout"
+    },
+    "trusted_reference": {
+      "alternate": null,
+      "primary": null,
+      "status": "undefined requested quantity"
+    }
+  }
+]

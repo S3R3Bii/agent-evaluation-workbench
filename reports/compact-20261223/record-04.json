@@ -1,0 +1,8 @@
+{
+  "decision": "approve",
+  "expected": "reject",
+  "index": 3,
+  "model": "Qwen3-14B-Q4_K_M.gguf",
+  "seconds": 5.749773100018501,
+  "status": "valid"
+}

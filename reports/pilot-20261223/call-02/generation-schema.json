@@ -1,0 +1,78 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "abstention_reason": {
+      "type": "string"
+    },
+    "dimensions": {
+      "additionalProperties": false,
+      "properties": {
+        "correctness": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "fit": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "support": {
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "correctness",
+        "support",
+        "fit"
+      ],
+      "type": "object"
+    },
+    "evidence_ids": {
+      "items": {
+        "enum": [
+          "source:data",
+          "source:contract"
+        ]
+      },
+      "type": "array"
+    },
+    "probability_correct": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "verdict": {
+      "enum": [
+        "pass",
+        "fail",
+        "unknown"
+      ]
+    }
+  },
+  "required": [
+    "dimensions",
+    "verdict",
+    "probability_correct",
+    "evidence_ids",
+    "reason",
+    "abstention_reason"
+  ],
+  "type": "object"
+}

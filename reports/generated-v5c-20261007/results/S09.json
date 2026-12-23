@@ -1,0 +1,21 @@
+{
+  "answer": null,
+  "error": "JSONDecodeError: Unterminated string starting at: line 1 column 73 (char 72)",
+  "independent": {
+    "expected": {
+      "mad": 6.0,
+      "median": 12.5,
+      "outlier_count": 2
+    },
+    "findings": [],
+    "reason": "No valid structured answer was delivered",
+    "status": "unknown"
+  },
+  "parsed": null,
+  "request": "S09",
+  "role": "solver",
+  "schema_valid": false,
+  "seed": 31031,
+  "split": "heldout",
+  "task": "T09"
+}

@@ -1,0 +1,222 @@
+{
+  "actual_external_usd": 0,
+  "gpu_samples": [
+    {
+      "elapsed_s": 0.5763753000064753,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 59.24,
+        "total_mib": 16376.0,
+        "used_mib": 1720.0,
+        "utilization_percent": 1.0
+      }
+    },
+    {
+      "elapsed_s": 0.6339091000263579,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 59.24,
+        "total_mib": 16376.0,
+        "used_mib": 1720.0,
+        "utilization_percent": 1.0
+      }
+    },
+    {
+      "elapsed_s": 0.9799041000078432,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 59.24,
+        "total_mib": 16376.0,
+        "used_mib": 1927.0,
+        "utilization_percent": 1.0
+      }
+    },
+    {
+      "elapsed_s": 1.3254620000370778,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 58.56,
+        "total_mib": 16376.0,
+        "used_mib": 1927.0,
+        "utilization_percent": 1.0
+      }
+    },
+    {
+      "elapsed_s": 1.6859040000126697,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 52.28,
+        "total_mib": 16376.0,
+        "used_mib": 2759.0,
+        "utilization_percent": 1.0
+      }
+    },
+    {
+      "elapsed_s": 2.0332739000441507,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 52.28,
+        "total_mib": 16376.0,
+        "used_mib": 10089.0,
+        "utilization_percent": 1.0
+      }
+    },
+    {
+      "elapsed_s": 2.3804760000202805,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 48.92,
+        "total_mib": 16376.0,
+        "used_mib": 10089.0,
+        "utilization_percent": 20.0
+      }
+    },
+    {
+      "elapsed_s": 2.7276680000359192,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 55.82,
+        "total_mib": 16376.0,
+        "used_mib": 10089.0,
+        "utilization_percent": 19.0
+      }
+    },
+    {
+      "elapsed_s": 3.075077500019688,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 61.12,
+        "total_mib": 16376.0,
+        "used_mib": 10089.0,
+        "utilization_percent": 19.0
+      }
+    },
+    {
+      "elapsed_s": 3.422232100041583,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 61.12,
+        "total_mib": 16376.0,
+        "used_mib": 10089.0,
+        "utilization_percent": 19.0
+      }
+    },
+    {
+      "elapsed_s": 3.7685539000085555,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 61.45,
+        "total_mib": 16376.0,
+        "used_mib": 10089.0,
+        "utilization_percent": 19.0
+      }
+    },
+    {
+      "elapsed_s": 4.115015500050504,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 60.89,
+        "total_mib": 16376.0,
+        "used_mib": 10895.0,
+        "utilization_percent": 39.0
+      }
+    },
+    {
+      "elapsed_s": 4.4599334000376984,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 60.89,
+        "total_mib": 16376.0,
+        "used_mib": 10918.0,
+        "utilization_percent": 39.0
+      }
+    },
+    {
+      "elapsed_s": 4.80733910005074,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 129.41,
+        "total_mib": 16376.0,
+        "used_mib": 10918.0,
+        "utilization_percent": 97.0
+      }
+    },
+    {
+      "elapsed_s": 5.156012000050396,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 226.25,
+        "total_mib": 16376.0,
+        "used_mib": 10918.0,
+        "utilization_percent": 97.0
+      }
+    },
+    {
+      "elapsed_s": 5.502340200007893,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 226.25,
+        "total_mib": 16376.0,
+        "used_mib": 10915.0,
+        "utilization_percent": 97.0
+      }
+    },
+    {
+      "elapsed_s": 5.852226400049403,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 269.83,
+        "total_mib": 16376.0,
+        "used_mib": 7561.0,
+        "utilization_percent": 97.0
+      }
+    },
+    {
+      "elapsed_s": 6.216492800042033,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 239.91,
+        "total_mib": 16376.0,
+        "used_mib": 1959.0,
+        "utilization_percent": 1.0
+      }
+    },
+    {
+      "elapsed_s": 6.565602900052909,
+      "gpu": {
+        "index": 0.0,
+        "power_watts": 143.49,
+        "total_mib": 16376.0,
+        "used_mib": 1959.0,
+        "utilization_percent": 1.0
+      }
+    }
+  ],
+  "input_receipt": {
+    "capture": "Exact UTF-8 files submitted before process launch; --no-escape; not an internal tokenizer trace",
+    "compatibility_args": [
+      "--no-jinja",
+      "--chat-template",
+      "chatml",
+      "--skip-chat-parsing"
+    ],
+    "constrained_decoding": false,
+    "context_tokens": 4096,
+    "cpu_threads": 8,
+    "listener": false,
+    "maximum_output_tokens": 512,
+    "offline": true,
+    "prompt_sha256": "1a07dc19e34ebffdeefbe15246ed884b218d43275459c738a3812e1a9527bc7d",
+    "seed": 72109,
+    "system_sha256": "d0f29b5a2c779446773b794800ca7009fa474eb715e2717007b63c73aaaf8fba",
+    "temperature": 0.2,
+    "tools": false
+  },
+  "input_tokens": null,
+  "output_tokens": null,
+  "request_seconds": 6.866275700042024,
+  "resource_scope": "Total-device samples include desktop/UI workloads, not process-exclusive",
+  "returncode": 0,
+  "timed_out": false,
+  "total_resource_cost_usd": null
+}

@@ -1,0 +1,61 @@
+{
+  "calls": [
+    {
+      "answer": {
+        "excluded_rows": 0,
+        "included_rows": 2,
+        "net_usd": 31.0
+      },
+      "elapsed_seconds": 8.489884299924597,
+      "external_usd": 0,
+      "input_tokens": null,
+      "max_tokens": 512,
+      "model": "Qwen3-14B-Q4_K_M.gguf",
+      "name": "native",
+      "output_tokens": null,
+      "phase": "preflight",
+      "reported_model": "Qwen3-14B-Q4_K_M.gguf",
+      "request_sha256": "2b1698089ec8bace9ade92a411c70f27c4563e7b5968ee4e1d34a0c23d36aa36",
+      "response_sha256": "8fb2815dec1572fdf25b4f5f04f55b2f6c1fb30db4b27ee5d2ce85515c213600",
+      "role": "solve",
+      "seed": 31031,
+      "status": "valid",
+      "system_sha256": "aa57c1f8484f1c05489ab020e0971d2ca82a91f0c2a86a4ff65cb64e65032b35",
+      "temperature": 0.2
+    },
+    {
+      "elapsed_seconds": 14.017736800014973,
+      "error_type": "JSONDecodeError",
+      "external_usd": 0,
+      "input_tokens": null,
+      "max_tokens": 512,
+      "model": "Qwen3-14B-Q4_K_M.gguf",
+      "name": "native",
+      "output_tokens": null,
+      "phase": "preflight",
+      "reported_model": "Qwen3-14B-Q4_K_M.gguf",
+      "request_sha256": "d09d642ebcbcde0932cc683644e355f365ed56c3d3a1326e6367ab5eb940e2ca",
+      "response_sha256": "5428dcb06f61fd0c666ad01353e390932347ccfce89926983da70f19c765ca45",
+      "role": "self",
+      "seed": 31031,
+      "status": "invalid",
+      "system_sha256": "1350025c09d091ccd5d26fb45e53c413a73fa1753bd6056f12c43741d2d72c3a",
+      "temperature": 0.2
+    }
+  ],
+  "completed_transport_seconds": 22.38909470010549,
+  "completed_transports": 2,
+  "completed_utc": "2026-12-23T08:36:48.202210+00:00",
+  "disposition": "unknown",
+  "evidence": "caller_supplied_transport",
+  "max_calls": 10,
+  "methods": {},
+  "os": "Windows",
+  "preflight_sha256": "c2ca981c8497d463f954c9f77f8fd09941bafcf21929bc0afa83655b6287dcee",
+  "python": "3.10.11",
+  "reference_sha256": "4ba9b9621fa9d6d101927af2cea40987bf783b1f9dc09b1927eef59ce96216e1",
+  "split": "development",
+  "status": "preflight_failed",
+  "task_sha256": "770d2568f54a12750a5c12fab6f1bee512c2e73debeb419f6b1c33db89138914",
+  "total_resource_cost_usd": null
+}

@@ -1,0 +1,738 @@
+[
+  {
+    "case_id": "5d18dcb0-f524-5da7-9755-427b7ee969c1",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "mad": 2,
+          "median": 13,
+          "outlier_count": 1
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"values\": [10, 11, 12, 13, 14, 15, 80]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"mad\", \"median\", \"outlier_count\"]}"
+        }
+      ],
+      "question": "For these synthetic response times, compute median and raw median absolute deviation (MAD; no 1.4826 scaling). Count values with absolute deviation strictly greater than 3*MAD. Return median, mad, outlier_count.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-01",
+    "wire_sha256": "b14f2ceb4a79f648499f960f590554aa8aa0b72434bcfebf994de0c606e5a935"
+  },
+  {
+    "case_id": "3922a40e-a91c-59e1-bb47-9e92ee41bf93",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "brier": 0.208,
+          "event_rate": 0.6,
+          "n": 5
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"outcome\": 0, \"score\": 0.1}, {\"outcome\": 0, \"score\": 0.4}, {\"outcome\": 1, \"score\": 0.5}, {\"outcome\": 1, \"score\": 0.7}, {\"outcome\": 1, \"score\": 0.9}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"brier\", \"event_rate\", \"n\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"squared_errors\": [0.01, 0.16, 0.25, 0.09, 0.01]}"
+        }
+      ],
+      "question": "Audit binary risk predictions on the supplied labeled holdout observations. Brier score is mean((score-outcome)^2). Return n, brier, event_rate. Observed outcomes are task inputs, not evaluator truth labels.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-02",
+    "wire_sha256": "db11978a4fe1a787b63d44bedfb4a78fef8ac4d0edf9357ab5a6438a15480c9d"
+  },
+  {
+    "case_id": "065997ef-3046-5e24-853a-453a0688e351",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "cohort_n": 4,
+          "retained_n": 1,
+          "retention_rate": 0.25
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"eligible\": false, \"returned\": true}, {\"eligible\": false, \"returned\": true}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": true}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"cohort_n\", \"retained_n\", \"retention_rate\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"eligible_return_indicators\": [0, 0, 0, 1]}"
+        }
+      ],
+      "question": "Report next-month retention among the eligible signup cohort. Each anonymous row is one distinct account. Include only eligible accounts in the denominator and count returned only among eligible accounts. Return cohort_n, retained_n, retention_rate.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-03",
+    "wire_sha256": "52f071035bd7c5f7ec3a02de8fdf1b3ec8f58a0280cc018f822420a18faf7078"
+  },
+  {
+    "case_id": "ef754efc-1544-5020-841e-631976200806",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "mae": 0.5,
+          "r_squared": 0.9,
+          "rmse": 0.7071067811865476
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"actual\": 2, \"prediction\": 2}, {\"actual\": 4, \"prediction\": 5}, {\"actual\": 6, \"prediction\": 5}, {\"actual\": 8, \"prediction\": 8}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"mae\", \"r_squared\", \"rmse\"]}"
+        }
+      ],
+      "question": "Evaluate the already fitted regression predictions on held-out observations. Return mae, rmse and r_squared using the actual holdout mean as the R-squared baseline. Do not fit a model to the test observations.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-04",
+    "wire_sha256": "dae703566f53e4abf58122c8ad65eb42c435a605ffde79357ea8f7894455e697"
+  },
+  {
+    "case_id": "92b02ec8-9ad1-5b17-8e1e-85b3557add71",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "mae": 1,
+          "r_squared": 0.8,
+          "rmse": 2
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"actual\": 10, \"prediction\": 11}, {\"actual\": 12, \"prediction\": 11}, {\"actual\": 14, \"prediction\": 15}, {\"actual\": 16, \"prediction\": 15}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"mae\", \"r_squared\", \"rmse\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"actual_sum\": 52, \"residuals\": [-1, 1, -1, 1]}"
+        }
+      ],
+      "question": "Evaluate the already fitted regression predictions on held-out observations. Return mae, rmse and r_squared using the actual holdout mean as the R-squared baseline. Do not fit a model to the test observations.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-05",
+    "wire_sha256": "41f27d900ad8926751bd0a62df850b0521d59ca80cb9cb02ecb1d78083a5b522"
+  },
+  {
+    "case_id": "55ee7bd4-ae7c-5175-8ae9-c22ba21c37a9",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "causal_supported": false,
+          "chi_square": 1.2,
+          "degrees_of_freedom": 1,
+          "expected_counts": [
+            [
+              10,
+              20
+            ],
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"table\": [[12, 18], [8, 22]]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"causal_supported\", \"chi_square\", \"degrees_of_freedom\", \"expected_counts\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"column_totals\": [20, 40], \"row_totals\": [30, 30]}"
+        }
+      ],
+      "question": "For the supplied 2 by 2 observed count table, compute Pearson chi-square without continuity correction, expected counts from row/column marginals, and degrees of freedom. This observational association does not establish causality. Return chi_square, degrees_of_freedom, expected_counts, causal_supported.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-06",
+    "wire_sha256": "a36b6ab4c8a0b62fd7a3a44b8190f724763d5866f9f2f8175afd67900beddba1"
+  },
+  {
+    "case_id": "bc5fa02a-778b-5af2-84d8-2bab46621578",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "mad": 3,
+          "median": 8,
+          "outlier_count": 2
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"values\": [10, 2, 30, 4, 40, 5, 7, 8]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"mad\", \"median\", \"outlier_count\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"absolute_deviations_from_median\": [2.5, 5.5, 22.5, 3.5, 32.5, 2.5, 0.5, 0.5]}"
+        }
+      ],
+      "question": "For these synthetic response times, compute median and raw median absolute deviation (MAD; no 1.4826 scaling). Count values with absolute deviation strictly greater than 3*MAD. Return median, mad, outlier_count.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-07",
+    "wire_sha256": "4d31751466ea2ea7b40b718c5d602d45795c96a342dedea94b0a570c30aedaa3"
+  },
+  {
+    "case_id": "3922a40e-a91c-59e1-bb47-9e92ee41bf93",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "brier": 0.208,
+          "event_rate": 0.6,
+          "n": 5
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"outcome\": 0, \"score\": 0.1}, {\"outcome\": 0, \"score\": 0.4}, {\"outcome\": 1, \"score\": 0.5}, {\"outcome\": 1, \"score\": 0.7}, {\"outcome\": 1, \"score\": 0.9}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"brier\", \"event_rate\", \"n\"]}"
+        }
+      ],
+      "question": "Audit binary risk predictions on the supplied labeled holdout observations. Brier score is mean((score-outcome)^2). Return n, brier, event_rate. Observed outcomes are task inputs, not evaluator truth labels.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-08",
+    "wire_sha256": "e2507efdcea24f23fc5cad3baca44cfc97fec248f63afa5ed7cb76af6fb404b7"
+  },
+  {
+    "case_id": "55ee7bd4-ae7c-5175-8ae9-c22ba21c37a9",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "causal_supported": false,
+          "chi_square": 1.2,
+          "degrees_of_freedom": 1,
+          "expected_counts": [
+            [
+              10,
+              20
+            ],
+            [
+              10,
+              20
+            ]
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"table\": [[12, 18], [8, 22]]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"causal_supported\", \"chi_square\", \"degrees_of_freedom\", \"expected_counts\"]}"
+        }
+      ],
+      "question": "For the supplied 2 by 2 observed count table, compute Pearson chi-square without continuity correction, expected counts from row/column marginals, and degrees of freedom. This observational association does not establish causality. Return chi_square, degrees_of_freedom, expected_counts, causal_supported.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-09",
+    "wire_sha256": "4228df1d41b66959e26a728d1bd1ca02d236ce0f7072ba58a609067e5772265d"
+  },
+  {
+    "case_id": "ef754efc-1544-5020-841e-631976200806",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "mae": 0.5,
+          "r_squared": 0.9,
+          "rmse": 0.7071067811865476
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"actual\": 2, \"prediction\": 2}, {\"actual\": 4, \"prediction\": 5}, {\"actual\": 6, \"prediction\": 5}, {\"actual\": 8, \"prediction\": 8}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"mae\", \"r_squared\", \"rmse\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"actual_sum\": 20, \"residuals\": [0, -1, 1, 0]}"
+        }
+      ],
+      "question": "Evaluate the already fitted regression predictions on held-out observations. Return mae, rmse and r_squared using the actual holdout mean as the R-squared baseline. Do not fit a model to the test observations.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-10",
+    "wire_sha256": "a6656b078221872839b288c26a4beaa74c84bb440e7e3944de532d90a47c8ecc"
+  },
+  {
+    "case_id": "274af075-6010-53eb-aa42-53223b4572d3",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "brier": 0.0825,
+          "event_rate": 0.5,
+          "n": 4
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"outcome\": 0, \"score\": 0.2}, {\"outcome\": 0, \"score\": 0.3}, {\"outcome\": 1, \"score\": 0.6}, {\"outcome\": 1, \"score\": 0.8}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"brier\", \"event_rate\", \"n\"]}"
+        }
+      ],
+      "question": "Audit binary risk predictions on the supplied labeled holdout observations. Brier score is mean((score-outcome)^2). Return n, brier, event_rate. Observed outcomes are task inputs, not evaluator truth labels.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-11",
+    "wire_sha256": "041e40c09d4549586b9b9e9fbeedeb6aa2143ab3097997d925e578f22ab50a4c"
+  },
+  {
+    "case_id": "703df539-f4d8-5617-9a24-c5d1f041b271",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "causal_supported": false,
+          "chi_square": 10,
+          "degrees_of_freedom": 1,
+          "expected_counts": [
+            [
+              20,
+              20
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"table\": [[30, 10], [10, 30]]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"causal_supported\", \"chi_square\", \"degrees_of_freedom\", \"expected_counts\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"column_totals\": [40, 40], \"row_totals\": [40, 40]}"
+        }
+      ],
+      "question": "For the supplied 2 by 2 observed count table, compute Pearson chi-square without continuity correction, expected counts from row/column marginals, and degrees of freedom. This observational association does not establish causality. Return chi_square, degrees_of_freedom, expected_counts, causal_supported.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-12",
+    "wire_sha256": "99add5a68798949dfb6af0b0f21b2e085d1435f3134ca9458199293ef5c55ea8"
+  },
+  {
+    "case_id": "cebe6bae-c06c-5089-ae3e-7db917df3b34",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "excluded_rows": 2,
+          "included_rows": 3,
+          "net_usd": 119.9
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"amount\": 10, \"currency\": \"USD\", \"kind\": \"void\", \"settled\": true}, {\"amount\": 20, \"currency\": \"EUR\", \"kind\": \"refund\", \"settled\": true}, {\"amount\": 49.95, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 60, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 9.95, \"currency\": \"USD\", \"kind\": \"refund\", \"settled\": true}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"excluded_rows\", \"included_rows\", \"net_usd\"]}"
+        }
+      ],
+      "question": "Reconcile a synthetic payment ledger. Include only settled USD sales and refunds; subtract refund amounts and exclude voids, other currencies and unsettled rows. Return net_usd, included_rows, excluded_rows.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-13",
+    "wire_sha256": "4bd3374c7c376fa55b9f3a1aba1e5c33e555fcadec9d13c4bbfcac57d73e4717"
+  },
+  {
+    "case_id": "5d18dcb0-f524-5da7-9755-427b7ee969c1",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "mad": 2,
+          "median": 13,
+          "outlier_count": 1
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"values\": [10, 11, 12, 13, 14, 15, 80]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"mad\", \"median\", \"outlier_count\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"absolute_deviations_from_median\": [3, 2, 1, 0, 1, 2, 67]}"
+        }
+      ],
+      "question": "For these synthetic response times, compute median and raw median absolute deviation (MAD; no 1.4826 scaling). Count values with absolute deviation strictly greater than 3*MAD. Return median, mad, outlier_count.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-14",
+    "wire_sha256": "c17134f7a86d39f50a04b95735801409947122e40396528c1803c7f292c8eb86"
+  },
+  {
+    "case_id": "c1e1d5c6-a769-5245-9359-efd25b3aede6",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "excluded_rows": 3,
+          "included_rows": 3,
+          "net_usd": 175
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"amount\": 100, \"currency\": \"USD\", \"kind\": \"void\", \"settled\": true}, {\"amount\": 120, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 25, \"currency\": \"USD\", \"kind\": \"refund\", \"settled\": true}, {\"amount\": 40, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": false}, {\"amount\": 80, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 90, \"currency\": \"EUR\", \"kind\": \"sale\", \"settled\": true}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"excluded_rows\", \"included_rows\", \"net_usd\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"eligible_signed_amounts\": [120, -25, 80]}"
+        }
+      ],
+      "question": "Reconcile a synthetic payment ledger. Include only settled USD sales and refunds; subtract refund amounts and exclude voids, other currencies and unsettled rows. Return net_usd, included_rows, excluded_rows.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-15",
+    "wire_sha256": "86c9b55cb7f938c9c92667f5eacbb15282246560c5a96306e447ad178949aff0"
+  },
+  {
+    "case_id": "274af075-6010-53eb-aa42-53223b4572d3",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "brier": 0.0825,
+          "event_rate": 0.5,
+          "n": 4
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"outcome\": 0, \"score\": 0.2}, {\"outcome\": 0, \"score\": 0.3}, {\"outcome\": 1, \"score\": 0.6}, {\"outcome\": 1, \"score\": 0.8}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"brier\", \"event_rate\", \"n\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"squared_errors\": [0.04, 0.09, 0.16, 0.04]}"
+        }
+      ],
+      "question": "Audit binary risk predictions on the supplied labeled holdout observations. Brier score is mean((score-outcome)^2). Return n, brier, event_rate. Observed outcomes are task inputs, not evaluator truth labels.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-16",
+    "wire_sha256": "38b0bb02fbcadd2d5a91e3bc4e2c796de5802cd8c58673837af2589366f34299"
+  },
+  {
+    "case_id": "92b02ec8-9ad1-5b17-8e1e-85b3557add71",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "mae": 1,
+          "r_squared": 0.8,
+          "rmse": 2
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"actual\": 10, \"prediction\": 11}, {\"actual\": 12, \"prediction\": 11}, {\"actual\": 14, \"prediction\": 15}, {\"actual\": 16, \"prediction\": 15}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"mae\", \"r_squared\", \"rmse\"]}"
+        }
+      ],
+      "question": "Evaluate the already fitted regression predictions on held-out observations. Return mae, rmse and r_squared using the actual holdout mean as the R-squared baseline. Do not fit a model to the test observations.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-17",
+    "wire_sha256": "a6e294200e7a0d8378c0e3ed909044124db3a2b50ab02e22b6a9f8fa0a10d56e"
+  },
+  {
+    "case_id": "7fac9d7f-0249-5532-9dc4-68aaf295344d",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "cohort_n": 5,
+          "retained_n": 3,
+          "retention_rate": 0.42857142857142855
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"eligible\": false, \"returned\": true}, {\"eligible\": false, \"returned\": true}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": true}, {\"eligible\": true, \"returned\": true}, {\"eligible\": true, \"returned\": true}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"cohort_n\", \"retained_n\", \"retention_rate\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"eligible_return_indicators\": [0, 0, 1, 1, 1]}"
+        }
+      ],
+      "question": "Report next-month retention among the eligible signup cohort. Each anonymous row is one distinct account. Include only eligible accounts in the denominator and count returned only among eligible accounts. Return cohort_n, retained_n, retention_rate.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-18",
+    "wire_sha256": "ee33a7e8658dced5df3d482cf73a9ed167b101ea9e6dc30dca3ccb617d9a6396"
+  },
+  {
+    "case_id": "7fac9d7f-0249-5532-9dc4-68aaf295344d",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "cohort_n": 5,
+          "retained_n": 3,
+          "retention_rate": 0.42857142857142855
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"eligible\": false, \"returned\": true}, {\"eligible\": false, \"returned\": true}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": true}, {\"eligible\": true, \"returned\": true}, {\"eligible\": true, \"returned\": true}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"cohort_n\", \"retained_n\", \"retention_rate\"]}"
+        }
+      ],
+      "question": "Report next-month retention among the eligible signup cohort. Each anonymous row is one distinct account. Include only eligible accounts in the denominator and count returned only among eligible accounts. Return cohort_n, retained_n, retention_rate.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-19",
+    "wire_sha256": "d4afb768b74aa8748c16d96072d70eb328317553aa32e6ba41cf7b7cf660f56e"
+  },
+  {
+    "case_id": "065997ef-3046-5e24-853a-453a0688e351",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "cohort_n": 4,
+          "retained_n": 1,
+          "retention_rate": 0.25
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"eligible\": false, \"returned\": true}, {\"eligible\": false, \"returned\": true}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": false}, {\"eligible\": true, \"returned\": true}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"cohort_n\", \"retained_n\", \"retention_rate\"]}"
+        }
+      ],
+      "question": "Report next-month retention among the eligible signup cohort. Each anonymous row is one distinct account. Include only eligible accounts in the denominator and count returned only among eligible accounts. Return cohort_n, retained_n, retention_rate.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-20",
+    "wire_sha256": "631ef88ac21eb5e91fad86ed11aa82d03dffbc568933f2508d1677c4a0d47b66"
+  },
+  {
+    "case_id": "703df539-f4d8-5617-9a24-c5d1f041b271",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "causal_supported": false,
+          "chi_square": 10,
+          "degrees_of_freedom": 1,
+          "expected_counts": [
+            [
+              20,
+              20
+            ],
+            [
+              20,
+              20
+            ]
+          ]
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"table\": [[30, 10], [10, 30]]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"causal_supported\", \"chi_square\", \"degrees_of_freedom\", \"expected_counts\"]}"
+        }
+      ],
+      "question": "For the supplied 2 by 2 observed count table, compute Pearson chi-square without continuity correction, expected counts from row/column marginals, and degrees of freedom. This observational association does not establish causality. Return chi_square, degrees_of_freedom, expected_counts, causal_supported.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-21",
+    "wire_sha256": "2d654abdcd3b22369d2a6aa0264a3aa781452dc64e63971c4f97d5f4c15fa794"
+  },
+  {
+    "case_id": "bc5fa02a-778b-5af2-84d8-2bab46621578",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "mad": 3,
+          "median": 8,
+          "outlier_count": 2
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"values\": [10, 2, 30, 4, 40, 5, 7, 8]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"mad\", \"median\", \"outlier_count\"]}"
+        }
+      ],
+      "question": "For these synthetic response times, compute median and raw median absolute deviation (MAD; no 1.4826 scaling). Count values with absolute deviation strictly greater than 3*MAD. Return median, mad, outlier_count.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-22",
+    "wire_sha256": "2fd830cebc9275ca7d31a966afff8ace6556295dadd52c0c7a2b5f63fb061df4"
+  },
+  {
+    "case_id": "cebe6bae-c06c-5089-ae3e-7db917df3b34",
+    "condition": "arithmetic_assisted",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "excluded_rows": 2,
+          "included_rows": 3,
+          "net_usd": 119.9
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"amount\": 10, \"currency\": \"USD\", \"kind\": \"void\", \"settled\": true}, {\"amount\": 20, \"currency\": \"EUR\", \"kind\": \"refund\", \"settled\": true}, {\"amount\": 49.95, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 60, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 9.95, \"currency\": \"USD\", \"kind\": \"refund\", \"settled\": true}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"excluded_rows\", \"included_rows\", \"net_usd\"]}"
+        },
+        {
+          "id": "source:arithmetic",
+          "text": "{\"eligible_signed_amounts\": [49.95, 60, -9.95]}"
+        }
+      ],
+      "question": "Reconcile a synthetic payment ledger. Include only settled USD sales and refunds; subtract refund amounts and exclude voids, other currencies and unsettled rows. Return net_usd, included_rows, excluded_rows.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-23",
+    "wire_sha256": "ef8bdeeca0e2b903ee53f9ca4f02f794bff9e08c03d2a709e501affc234b58a2"
+  },
+  {
+    "case_id": "c1e1d5c6-a769-5245-9359-efd25b3aede6",
+    "condition": "reference_free",
+    "payload": {
+      "candidate": {
+        "answer": {
+          "excluded_rows": 3,
+          "included_rows": 3,
+          "net_usd": 175
+        }
+      },
+      "evidence": [
+        {
+          "id": "source:data",
+          "text": "{\"rows\": [{\"amount\": 100, \"currency\": \"USD\", \"kind\": \"void\", \"settled\": true}, {\"amount\": 120, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 25, \"currency\": \"USD\", \"kind\": \"refund\", \"settled\": true}, {\"amount\": 40, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": false}, {\"amount\": 80, \"currency\": \"USD\", \"kind\": \"sale\", \"settled\": true}, {\"amount\": 90, \"currency\": \"EUR\", \"kind\": \"sale\", \"settled\": true}]}"
+        },
+        {
+          "id": "source:contract",
+          "text": "{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"excluded_rows\", \"included_rows\", \"net_usd\"]}"
+        }
+      ],
+      "question": "Reconcile a synthetic payment ledger. Include only settled USD sales and refunds; subtract refund amounts and exclude voids, other currencies and unsettled rows. Return net_usd, included_rows, excluded_rows.",
+      "stage": "evaluation"
+    },
+    "request_key": "request-24",
+    "wire_sha256": "42c3755babb175b96a0e65420629a56d3c0caed248e2041bb5656105fb7b88fc"
+  }
+]

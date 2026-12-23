@@ -1,0 +1,52 @@
+{
+  "reconciliation": {
+    "candidate": {"expected_cents": 19500, "difference_cents": 0, "close_batch": true},
+    "corrected": {"expected_cents": 19000, "difference_cents": 500, "close_batch": false}
+  },
+  "inventory": {
+    "candidate": {"lead_units": 66, "order_units": 48},
+    "corrected": {"lead_units": 66, "order_units": 60}
+  },
+  "erp": {
+    "candidate": {"calls": 1, "transfer_id": null, "action": "retry", "extra_writes": 1},
+    "corrected": {"calls": 2, "transfer_id": "T-72", "action": "reuse", "extra_writes": 0}
+  },
+  "support": {
+    "candidate": {"matched_queues": ["billing"], "queue": "billing", "abstain": false},
+    "corrected": {"matched_queues": ["billing", "delivery"], "queue": null, "abstain": true}
+  },
+  "email": {
+    "candidate": {"tasks": [
+      {"task": "reconcile stock", "owner": "buyer", "due": "2026-12-17"},
+      {"task": "upload count", "owner": "clerk", "due": "2026-12-18"}
+    ]},
+    "corrected": {"tasks": [
+      {"task": "reconcile stock", "owner": "controller", "due": "2026-12-19"},
+      {"task": "upload count", "owner": "clerk", "due": "2026-12-18"}
+    ]}
+  },
+  "research": {
+    "candidate": {"source_id": "B2", "quote": "Returns must arrive within 21 days.", "days": 60},
+    "corrected": {"source_id": "B2", "quote": "Returns must arrive within 21 days.", "days": 21}
+  },
+  "spreadsheet": {
+    "candidate": {"detail_cells": ["B2", "B3", "B4", "B5"], "total_cents": 14100},
+    "corrected": {"detail_cells": ["B2", "B3", "B5"], "total_cents": 8100}
+  },
+  "sql": {
+    "candidate": {"customers": 4},
+    "corrected": {"customers": 2}
+  },
+  "bi": {
+    "candidate": {"conversion_bps": 3000, "target_met": true},
+    "corrected": {"conversion_bps": 1400, "target_met": false}
+  },
+  "debugging": {
+    "candidate": {"first_bad_count": 4, "operator": ">", "blocked": [false, false, false, true]},
+    "corrected": {"first_bad_count": 3, "operator": ">=", "blocked": [false, false, true, true]}
+  },
+  "handoff": {
+    "candidate": {"revision": 3, "ready": true, "blockers": [], "owner": "operations"},
+    "corrected": {"revision": 4, "ready": false, "blockers": ["recheck totals"], "owner": "quality"}
+  }
+}

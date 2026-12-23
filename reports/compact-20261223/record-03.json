@@ -1,0 +1,8 @@
+{
+  "decision": "abstain",
+  "expected": "abstain",
+  "index": 2,
+  "model": "Qwen3-14B-Q4_K_M.gguf",
+  "seconds": 5.698939600028098,
+  "status": "valid"
+}

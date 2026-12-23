@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "answer": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "brier": {
+              "type": "number"
+            },
+            "event_rate": {
+              "type": "number"
+            },
+            "n": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "n",
+            "brier",
+            "event_rate"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "answered",
+        "abstain"
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "answer",
+    "reason"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/aew/judgment.schema.json",
+  "title": "judgment",
+  "type": "object",
+  "properties": {
+    "verdict": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "fail",
+        "unknown"
+      ]
+    },
+    "probability_correct": {
+      "anyOf": [
+        {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "dimensions": {
+      "type": "object",
+      "properties": {
+        "correctness": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "support": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        },
+        "fit": {
+          "type": "string",
+          "enum": [
+            "pass",
+            "fail",
+            "unknown"
+          ]
+        }
+      },
+      "required": [
+        "correctness",
+        "support",
+        "fit"
+      ],
+      "additionalProperties": false
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "minItems": 0,
+      "maxItems": 10000
+    },
+    "reason": {
+      "type": "string",
+      "maxLength": 12000
+    },
+    "abstention_reason": {
+      "type": "string",
+      "maxLength": 12000
+    }
+  },
+  "required": [
+    "verdict",
+    "probability_correct",
+    "dimensions",
+    "evidence_ids",
+    "reason",
+    "abstention_reason"
+  ],
+  "additionalProperties": false
+}

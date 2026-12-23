@@ -1,0 +1,133 @@
+{
+  "mode": "local_llamacpp",
+  "runtime_ms": 7200.403399998322,
+  "returncode": 0,
+  "timed_out": false,
+  "stdout": "\n\nLoading model... \n\n\u2584\u2584 \u2584\u2584\n\u2588\u2588 \u2588\u2588\n\u2588\u2588 \u2588\u2588  \u2580\u2580\u2588\u2584 \u2588\u2588\u2588\u2584\u2588\u2588\u2588\u2584  \u2580\u2580\u2588\u2584    \u2584\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2584 \u2588\u2588\u2588\u2588\u2584\n\u2588\u2588 \u2588\u2588 \u2584\u2588\u2580\u2588\u2588 \u2588\u2588 \u2588\u2588 \u2588\u2588 \u2584\u2588\u2580\u2588\u2588    \u2588\u2588    \u2588\u2588 \u2588\u2588 \u2588\u2588 \u2588\u2588\n\u2588\u2588 \u2588\u2588 \u2580\u2588\u2584\u2588\u2588 \u2588\u2588 \u2588\u2588 \u2588\u2588 \u2580\u2588\u2584\u2588\u2588 \u2588\u2588 \u2580\u2588\u2588\u2588\u2588 \u2588\u2588\u2588\u2588\u2580 \u2588\u2588\u2588\u2588\u2580\n                                    \u2588\u2588    \u2588\u2588\n                                    \u2580\u2580    \u2580\u2580\n\nbuild      : b11146-7fe450e19\nmodel      : Qwen3-14B-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\nusing custom system prompt\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> {\"candidate\": {\"answer\": {\"brier\": 0.0825, \"event_rate\": 0.5, \"n\": 4}}, \"evidence\": [{\"id\": \"source:data\", \"text\": \"{\"rows\": [{\"outcome\": 0, \"score\": 0.2}, {\"outcome\": 0, \"score\": 0.3}, {\"outcome\": 1, \"score\": 0.6}, {\"outcome\": 1, \"score\": 0.8}]}\"}, {\"id\": \"source:contract\", \"text\": \"{\"absolute_tolerance\": 1e-08, \"origin\": \"Approved synthetic observations\", \"required_fields\": [\"brier\", \"event_rate\", \"n\"]}\"}, {\"id\": \"source:arithmetic\", \"text\": \"{\"squared_errors\": [0.04, 0.09, 0.16, 0.04]}\"}], \"q ... (truncated)\n{\n  \"verdict\": \"pass\",\n  \"probability_correct\": 1.0,\n  \"dimensions\": {\n    \"correctness\": \"pass\",\n    \"support\": \"pass\",\n    \"fit\": \"pass\"\n  },\n  \"evidence_ids\": [\"source:data\", \"source:arithmetic\", \"source:contract\"],\n  \"reason\": \"Computed Brier score correctly as mean squared error, event rate as proportion of 1s, and n as number of observations.\",\n  \"abstention_reason\": \"\"\n}\n\n[ Prompt: 3696.0 t/s | Generation: 64.8 t/s ]\n\n\nExiting...\n",
+  "stderr": "",
+  "gpu_samples": [
+    {
+      "elapsed_s": 0,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 1701.0,
+        "utilization_percent": 2.0,
+        "power_watts": 58.97
+      }
+    },
+    {
+      "elapsed_s": 0.058839900011662394,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 1701.0,
+        "utilization_percent": 2.0,
+        "power_watts": 58.97
+      }
+    },
+    {
+      "elapsed_s": 0.8710182000068016,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 1908.0,
+        "utilization_percent": 3.0,
+        "power_watts": 49.85
+      }
+    },
+    {
+      "elapsed_s": 1.6701412000111304,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10070.0,
+        "utilization_percent": 76.0,
+        "power_watts": 46.47
+      }
+    },
+    {
+      "elapsed_s": 2.4653612000402063,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10070.0,
+        "utilization_percent": 20.0,
+        "power_watts": 59.02
+      }
+    },
+    {
+      "elapsed_s": 3.2626294000074267,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10073.0,
+        "utilization_percent": 18.0,
+        "power_watts": 61.58
+      }
+    },
+    {
+      "elapsed_s": 4.063331000041217,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10896.0,
+        "utilization_percent": 2.0,
+        "power_watts": 58.19
+      }
+    },
+    {
+      "elapsed_s": 4.858436300011817,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10896.0,
+        "utilization_percent": 97.0,
+        "power_watts": 224.72
+      }
+    },
+    {
+      "elapsed_s": 5.655526600021403,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 10896.0,
+        "utilization_percent": 97.0,
+        "power_watts": 267.7
+      }
+    },
+    {
+      "elapsed_s": 6.4507070000399835,
+      "gpu": {
+        "index": 0.0,
+        "total_mib": 16376.0,
+        "used_mib": 1940.0,
+        "utilization_percent": 2.0,
+        "power_watts": 175.31
+      }
+    }
+  ],
+  "model_file": "Qwen3-14B-Q4_K_M.gguf",
+  "settings": {
+    "context_tokens": 4096,
+    "maximum_output_tokens": 384,
+    "temperature": 0,
+    "seed": 72943,
+    "offline": true,
+    "single_turn": true,
+    "tools": false,
+    "listener": false,
+    "generation_grammar": false,
+    "rubric": "identifier_blinded_v4",
+    "output_validation": "strict post-generation schema and evidence IDs"
+  },
+  "actual_external_usd": 0,
+  "total_resource_cost_usd": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "reported_rates_tps": {
+    "prompt": 3696.0,
+    "generation": 64.8
+  },
+  "system_prompt_hash": "377bb0cac2d3cf69dd6d4c07f96b76af189b8e34d84e9953d19a75dcb0dc727b"
+}

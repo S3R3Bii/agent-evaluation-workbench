@@ -1,0 +1,125 @@
+{
+  "case": {
+    "split": "development",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "amount": 283.47,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": true
+          },
+          {
+            "amount": 31.65,
+            "currency": "USD",
+            "kind": "refund",
+            "settled": true
+          },
+          {
+            "amount": 46.28,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": true
+          },
+          {
+            "amount": 12.79,
+            "currency": "USD",
+            "kind": "refund",
+            "settled": true
+          },
+          {
+            "amount": 18,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": false
+          },
+          {
+            "amount": 24,
+            "currency": "EUR",
+            "kind": "refund",
+            "settled": true
+          },
+          {
+            "amount": 9.94,
+            "currency": "USD",
+            "kind": "void",
+            "settled": true
+          },
+          {
+            "amount": 101.13,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": true
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "c0c757681f0aa380ec566be71b83213736b1700475b4c688592c5d809ace7453",
+        "permission": "approved"
+      },
+      "kind": "revenue"
+    }
+  },
+  "frozen_utc": "2026-12-23T08:36:25.672291+00:00",
+  "pins": {
+    "Qwen3-14B-Q4_K_M.gguf": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+    "gpt-oss-20b-MXFP4.gguf": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+    "llama-cli.exe": "3559db64ff7251d0b66d786aaa3e672d4887b1708c0996c47da92cb52ecc3870"
+  },
+  "policy": "Max 10 sequential calls, 45 s each, no retries. Stop comparison on preflight failure. Require both panel votes for consensus. Recompute correction independently.",
+  "preflight": {
+    "split": "development",
+    "task": {
+      "data": {
+        "rows": [
+          {
+            "amount": 35,
+            "currency": "USD",
+            "kind": "sale",
+            "settled": true
+          },
+          {
+            "amount": 2,
+            "currency": "USD",
+            "kind": "refund",
+            "settled": true
+          }
+        ]
+      },
+      "governance": {
+        "classification": "synthetic",
+        "data_sha256": "911f77e320af81bf0026b84a8a798662577ae6d9afec40db3256036a5152bd4c",
+        "permission": "approved"
+      },
+      "kind": "revenue"
+    }
+  },
+  "primary": "Qwen3-14B-Q4_K_M.gguf",
+  "purpose": "Development integration test only. One shared draft. No holdout access.",
+  "reviewer": "gpt-oss-20b-MXFP4.gguf",
+  "sampling": "T=0.2, seed 31031, context 4096, output cap 512, eight threads. Inherited V5c solver settings, no tuning.",
+  "source_sha256": {
+    "__init__.py": "d03eacad88bd7a33d49f0a635660e8241fa832e06a3d288fe742cf46833c1b42",
+    "__main__.py": "58894794d2302b311aa87399405d7c48c7f5bfa502e2f32ee69e5a3355ddb948",
+    "blinded_ds.py": "80ba853723c5939971c149a5cdf2b68ad489e2a057be0f2dcc0b96e5a05492f0",
+    "checks.py": "0df544e2828a4fd09d44027dea11ddf478a31b51e6e947d64a91f3d24d2987e8",
+    "demo.py": "e9355e07d181c76fa87162919ab6429328330e30ea8fa39cd42f2e4f883a93db",
+    "ds.py": "b7246265613f387f86c726aba5cd0d4c523f6886e7d169c916b5c1c12df00966",
+    "generated_study.py": "de42f4e810c562c14e2680a05e644c34cad315ae7eab251ea8e90f668e95b16f",
+    "generated_study_compatible.py": "937ba1150d2fcd853a1be41a6cf871fd2f6c4e064cf851e97ef31af774284ba8",
+    "generated_study_constrained.py": "c0c6cf41a21bbe89727ef0a8f08c4a216915b869a78b870ec01e71c57c59a2f1",
+    "judge.py": "2936db9a93dec11464258f54a51d36c23689dbfbe0a712b94636900cbcf1f5d7",
+    "native_judge.py": "1e3a1217b68753d2329cafa9cee7ec40396e636ec3b145e6b8da95aa2f3d35ed",
+    "orchestration.py": "c970d61a371cecd7df4ee6c6c300520b96bab2153f5293ae6a0c48779dd45ac6",
+    "providers.py": "b1ac720c21e217f5764e354c02fda017e6939729b0ccb126df480c7fb0ceb0e0",
+    "report.py": "9e56d7f812f8d1749e434cadbe7f94c9f0bac5db419441da1ddf3a11b6578d0e",
+    "rubrics.py": "bf5ca00535a314d7240503a470123b0ab34239e28531a2dfbcf0acc3aba14ba6",
+    "run_local_pilot.py": "b994495d96954df27a5eb85cb671bd6c600dcdb6dcb781e5361e15d8fc591e85",
+    "schema.py": "88c9fb8d5d8e56d45d1d3bf48a79e633a0db22626a3d2e9dc9a34d58da0c1799",
+    "statistics_lab.py": "6e32dd115d0f56fdc0099808d7b2e2ac7861bd6aaa9b35faefe5ef5faf9fdb26",
+    "workflows.py": "7665d0fe819a125dabbf234b445428af3ad24dab32b3cd373a28ead710b00499"
+  },
+  "transport": "llama.cpp b11146 offline. Qwen ChatML with role-specific schema. GPT-OSS default native template without grammar. Fresh process each call."
+}

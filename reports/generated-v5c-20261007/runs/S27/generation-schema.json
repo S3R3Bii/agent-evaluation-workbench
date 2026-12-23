@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "answer": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "mae": {
+              "type": "number"
+            },
+            "r_squared": {
+              "type": "number"
+            },
+            "rmse": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "mae",
+            "rmse",
+            "r_squared"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "answered",
+        "abstain"
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "answer",
+    "reason"
+  ],
+  "type": "object"
+}

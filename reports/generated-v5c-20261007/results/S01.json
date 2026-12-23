@@ -1,0 +1,49 @@
+{
+  "answer": {
+    "excluded_rows": 3,
+    "included_rows": 3,
+    "net_usd": 104.86
+  },
+  "error": null,
+  "independent": {
+    "expected": {
+      "excluded_rows": 3,
+      "included_rows": 3,
+      "net_usd": 107.98
+    },
+    "findings": [
+      {
+        "field": "answer.excluded_rows",
+        "reason": "Absolute error <= task tolerance",
+        "status": "pass"
+      },
+      {
+        "field": "answer.included_rows",
+        "reason": "Absolute error <= task tolerance",
+        "status": "pass"
+      },
+      {
+        "field": "answer.net_usd",
+        "reason": "Numeric type or absolute error violates task contract",
+        "status": "fail"
+      }
+    ],
+    "reason": "Independent executable numerical contract; advisory judge cannot change this label",
+    "status": "fail"
+  },
+  "parsed": {
+    "answer": {
+      "excluded_rows": 3,
+      "included_rows": 3,
+      "net_usd": 104.86
+    },
+    "reason": "Included 3 settled USD sales (26.75, 42.09, 83.17) and 1 refund (17.28). Excluded 3 rows: 1 void, 1 unsettled sale, 1 EUR sale. Net USD is 26.75 + 42.09 + 83.17 - 17.28 = 132.01 - 17.28 = 114.73. Wait, calculation error. Correct sum: 26.75 + 42.09 = 68.84 + 83.17 = 152.01 - 17.28 = 134.73. Another error. Correct sum: 26.75 + 42.09 = 68.84 + 83.17 = 152.01 - 17.28 = 134.73. Final correct net USD is 134.73.",
+    "status": "answered"
+  },
+  "request": "S01",
+  "role": "solver",
+  "schema_valid": true,
+  "seed": 31031,
+  "split": "development",
+  "task": "T01"
+}

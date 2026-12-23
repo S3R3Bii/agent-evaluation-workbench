@@ -1,0 +1,42 @@
+{
+  "request_key": "request-19",
+  "case_id": "7fac9d7f-0249-5532-9dc4-68aaf295344d",
+  "condition": "reference_free",
+  "wire_sha256": "d4afb768b74aa8748c16d96072d70eb328317553aa32e6ba41cf7b7cf660f56e",
+  "kind": "retention",
+  "label": "fail",
+  "prediction": "fail",
+  "forecast": 0,
+  "judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data"
+    ],
+    "reason": "Cohort_n is 5, but there are 7 eligible accounts in the data. The calculation of retention rate is incorrect.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data"
+    ],
+    "reason": "Cohort_n is 5, but there are 7 eligible accounts in the data. The calculation of retention rate is incorrect.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6913.949500012677
+}

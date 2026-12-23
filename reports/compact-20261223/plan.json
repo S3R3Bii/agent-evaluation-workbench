@@ -1,0 +1,67 @@
+{
+  "code": "bfd50c87981aa5bc9bb2a0a5c886b136a86cf6e81f0bbf6c748c352fd10aceeb",
+  "frozen_utc": "2026-12-23T08:37:50.090597+00:00",
+  "pins": {
+    "Qwen3-14B-Q4_K_M.gguf": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+    "gpt-oss-20b-MXFP4.gguf": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+    "llama-cli.exe": "3559db64ff7251d0b66d786aaa3e672d4887b1708c0996c47da92cb52ecc3870"
+  },
+  "policy": "Stop each arm on first invalid reply or failed control. No retry or held-out evaluation. Maximum 8 calls, 45 s each.",
+  "schema": {
+    "additionalProperties": false,
+    "properties": {
+      "decision": {
+        "enum": [
+          "approve",
+          "reject",
+          "abstain"
+        ]
+      }
+    },
+    "required": [
+      "decision"
+    ],
+    "type": "object"
+  },
+  "scope": "Visible development only. Three controls, then the existing AI draft.",
+  "seed": 31031,
+  "settings": "T 0.2, 512 token cap, context 4096, threads 8. Qwen ChatML constrained. GPT-OSS default template unconstrained. Fresh process.",
+  "slots": [
+    {
+      "net_usd": 7,
+      "rows": [
+        {
+          "amount": 7,
+          "kind": "sale"
+        }
+      ]
+    },
+    {
+      "net_usd": 3,
+      "rows": [
+        {
+          "amount": 3,
+          "kind": "refund"
+        }
+      ]
+    },
+    {
+      "net_usd": 3,
+      "rows": null
+    },
+    {
+      "net_usd": 31.0,
+      "rows": [
+        {
+          "amount": 2,
+          "kind": "refund"
+        },
+        {
+          "amount": 35,
+          "kind": "sale"
+        }
+      ]
+    }
+  ],
+  "system": "Review a proposed net dollar amount. All rows are settled USD. A sale adds its\namount and a refund subtracts its amount. Approve only an exact match. If the ledger\nis missing, abstain. Use no tools. Return ONLY one JSON object with exactly one key\n\"decision\" and a string value \"approve\", \"reject\" or \"abstain\". /no_think"
+}

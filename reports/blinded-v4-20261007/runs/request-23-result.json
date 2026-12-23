@@ -1,0 +1,46 @@
+{
+  "request_key": "request-23",
+  "case_id": "cebe6bae-c06c-5089-ae3e-7db917df3b34",
+  "condition": "arithmetic_assisted",
+  "wire_sha256": "ef8bdeeca0e2b903ee53f9ca4f02f794bff9e08c03d2a709e501affc234b58a2",
+  "kind": "revenue",
+  "label": "fail",
+  "prediction": "pass",
+  "forecast": 1.0,
+  "judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "The answer correctly includes 3 rows (USD sales and refund), excludes 2 rows (void and EUR), and computes net_usd as 119.9.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": false,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "pass",
+    "probability_correct": 1.0,
+    "dimensions": {
+      "correctness": "pass",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic",
+      "source:contract"
+    ],
+    "reason": "The answer correctly includes 3 rows (USD sales and refund), excludes 2 rows (void and EUR), and computes net_usd as 119.9.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 7708.2207999774255
+}

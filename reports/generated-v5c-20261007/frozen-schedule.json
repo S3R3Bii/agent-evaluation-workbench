@@ -1,0 +1,306 @@
+[
+  {
+    "request": "S01",
+    "role": "solver",
+    "seed": 31031,
+    "split": "development",
+    "task": "T01"
+  },
+  {
+    "request": "S02",
+    "role": "solver",
+    "seed": 31031,
+    "split": "development",
+    "task": "T03"
+  },
+  {
+    "request": "S03",
+    "role": "solver",
+    "seed": 31031,
+    "split": "heldout",
+    "task": "T07"
+  },
+  {
+    "request": "J04",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S03",
+    "split": "heldout",
+    "task": "T07"
+  },
+  {
+    "request": "J05",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S03",
+    "split": "heldout",
+    "task": "T07"
+  },
+  {
+    "request": "S06",
+    "role": "solver",
+    "seed": 31043,
+    "split": "heldout",
+    "task": "T07"
+  },
+  {
+    "request": "J07",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S06",
+    "split": "heldout",
+    "task": "T07"
+  },
+  {
+    "request": "J08",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S06",
+    "split": "heldout",
+    "task": "T07"
+  },
+  {
+    "request": "S09",
+    "role": "solver",
+    "seed": 31031,
+    "split": "heldout",
+    "task": "T09"
+  },
+  {
+    "request": "J10",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S09",
+    "split": "heldout",
+    "task": "T09"
+  },
+  {
+    "request": "J11",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S09",
+    "split": "heldout",
+    "task": "T09"
+  },
+  {
+    "request": "S12",
+    "role": "solver",
+    "seed": 31043,
+    "split": "heldout",
+    "task": "T09"
+  },
+  {
+    "request": "J13",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S12",
+    "split": "heldout",
+    "task": "T09"
+  },
+  {
+    "request": "J14",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S12",
+    "split": "heldout",
+    "task": "T09"
+  },
+  {
+    "request": "S15",
+    "role": "solver",
+    "seed": 31031,
+    "split": "heldout",
+    "task": "T10"
+  },
+  {
+    "request": "J16",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S15",
+    "split": "heldout",
+    "task": "T10"
+  },
+  {
+    "request": "J17",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S15",
+    "split": "heldout",
+    "task": "T10"
+  },
+  {
+    "request": "S18",
+    "role": "solver",
+    "seed": 31031,
+    "split": "heldout",
+    "task": "T06"
+  },
+  {
+    "request": "J19",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S18",
+    "split": "heldout",
+    "task": "T06"
+  },
+  {
+    "request": "J20",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S18",
+    "split": "heldout",
+    "task": "T06"
+  },
+  {
+    "request": "S21",
+    "role": "solver",
+    "seed": 31031,
+    "split": "heldout",
+    "task": "T08"
+  },
+  {
+    "request": "J22",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S21",
+    "split": "heldout",
+    "task": "T08"
+  },
+  {
+    "request": "J23",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S21",
+    "split": "heldout",
+    "task": "T08"
+  },
+  {
+    "request": "S24",
+    "role": "solver",
+    "seed": 31031,
+    "split": "heldout",
+    "task": "T12"
+  },
+  {
+    "request": "J25",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S24",
+    "split": "heldout",
+    "task": "T12"
+  },
+  {
+    "request": "J26",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S24",
+    "split": "heldout",
+    "task": "T12"
+  },
+  {
+    "request": "S27",
+    "role": "solver",
+    "seed": 31031,
+    "split": "heldout",
+    "task": "T11"
+  },
+  {
+    "request": "J28",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S27",
+    "split": "heldout",
+    "task": "T11"
+  },
+  {
+    "request": "J29",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S27",
+    "split": "heldout",
+    "task": "T11"
+  },
+  {
+    "request": "S30",
+    "role": "solver",
+    "seed": 31043,
+    "split": "heldout",
+    "task": "T11"
+  },
+  {
+    "request": "J31",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S30",
+    "split": "heldout",
+    "task": "T11"
+  },
+  {
+    "request": "J32",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S30",
+    "split": "heldout",
+    "task": "T11"
+  },
+  {
+    "request": "S33",
+    "role": "solver",
+    "seed": 31031,
+    "split": "heldout",
+    "task": "T05"
+  },
+  {
+    "request": "J34",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S33",
+    "split": "heldout",
+    "task": "T05"
+  },
+  {
+    "request": "J35",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S33",
+    "split": "heldout",
+    "task": "T05"
+  },
+  {
+    "request": "S36",
+    "role": "solver",
+    "seed": 31043,
+    "split": "heldout",
+    "task": "T05"
+  },
+  {
+    "request": "J37",
+    "role": "judge",
+    "seed": 72109,
+    "solver_request": "S36",
+    "split": "heldout",
+    "task": "T05"
+  },
+  {
+    "request": "J38",
+    "role": "judge",
+    "seed": 72121,
+    "solver_request": "S36",
+    "split": "heldout",
+    "task": "T05"
+  },
+  {
+    "request": "S39",
+    "role": "solver",
+    "seed": 31031,
+    "split": "diagnostic",
+    "task": "T14"
+  },
+  {
+    "request": "S40",
+    "role": "solver",
+    "seed": 31031,
+    "split": "diagnostic",
+    "task": "T13"
+  }
+]

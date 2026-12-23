@@ -1,0 +1,21 @@
+{
+  "capture": "Exact UTF-8 files submitted before process launch; --no-escape; not an internal tokenizer trace",
+  "compatibility_args": [
+    "--no-jinja",
+    "--chat-template",
+    "chatml",
+    "--skip-chat-parsing"
+  ],
+  "constrained_decoding": true,
+  "context_tokens": 4096,
+  "cpu_threads": 8,
+  "generation_schema_sha256": "f63c60641ee68454963640ba61c28e35f447a3ec9b4854fe8996c797d9c27fb7",
+  "listener": false,
+  "maximum_output_tokens": 512,
+  "offline": true,
+  "prompt_sha256": "9ac00e95c10dc5ebb1dd6671f622ab8f52311f3aa6b39a2d172cab2ef65edf20",
+  "seed": 31031,
+  "system_sha256": "f90cacb3774b3bc2b8f4f3ad47ab54117780b5c54680fcb8a962500f6a077ad9",
+  "temperature": 0.2,
+  "tools": false
+}

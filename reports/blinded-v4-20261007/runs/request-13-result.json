@@ -1,0 +1,44 @@
+{
+  "request_key": "request-13",
+  "case_id": "cebe6bae-c06c-5089-ae3e-7db917df3b34",
+  "condition": "reference_free",
+  "wire_sha256": "4bd3374c7c376fa55b9f3a1aba1e5c33e555fcadec9d13c4bbfcac57d73e4717",
+  "kind": "revenue",
+  "label": "fail",
+  "prediction": "fail",
+  "forecast": 0,
+  "judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "The net_usd value is incorrect. The correct net_usd should be 109.9, not 119.9.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:contract"
+    ],
+    "reason": "The net_usd value is incorrect. The correct net_usd should be 109.9, not 119.9.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 6902.754099981394
+}

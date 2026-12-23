@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ds-candidate",
+  "type": "object",
+  "properties": {
+    "task_id": {
+      "type": "string",
+      "pattern": "[a-z0-9_-]{1,100}"
+    },
+    "answer": {
+      "anyOf": [
+        {
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "text": {
+      "type": "string",
+      "maxLength": 12000
+    }
+  },
+  "required": [
+    "task_id",
+    "answer",
+    "text"
+  ],
+  "additionalProperties": false
+}

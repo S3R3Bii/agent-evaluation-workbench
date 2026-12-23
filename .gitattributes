@@ -1,0 +1,4 @@
+# Frozen evidence and source manifests hash exact bytes; disable line-ending conversion.
+* -text
+*.pdf binary
+*.png binary

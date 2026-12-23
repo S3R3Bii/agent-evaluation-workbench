@@ -1,0 +1,5 @@
+{
+  "status": "invalid",
+  "original_sha256": "83e141372608574483c3c24e955582d2bdb78bfa96d8b73399668d51fab12990",
+  "reason": "Non-final transcript retained locally"
+}

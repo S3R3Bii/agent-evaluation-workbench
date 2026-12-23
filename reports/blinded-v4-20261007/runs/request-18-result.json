@@ -1,0 +1,44 @@
+{
+  "request_key": "request-18",
+  "case_id": "7fac9d7f-0249-5532-9dc4-68aaf295344d",
+  "condition": "arithmetic_assisted",
+  "wire_sha256": "ee33a7e8658dced5df3d482cf73a9ed167b101ea9e6dc30dca3ccb617d9a6396",
+  "kind": "retention",
+  "label": "fail",
+  "prediction": "fail",
+  "forecast": 0,
+  "judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic"
+    ],
+    "reason": "The retention rate is incorrectly calculated. The cohort_n should be 5, retained_n should be 3, but the retention_rate should be 0.6, not 0.42857142857142855.",
+    "abstention_reason": ""
+  },
+  "status": "completed",
+  "match": true,
+  "checker_disposition": "fail",
+  "raw_judgment": {
+    "verdict": "fail",
+    "probability_correct": 0,
+    "dimensions": {
+      "correctness": "fail",
+      "support": "pass",
+      "fit": "pass"
+    },
+    "evidence_ids": [
+      "source:data",
+      "source:arithmetic"
+    ],
+    "reason": "The retention rate is incorrectly calculated. The cohort_n should be 5, retained_n should be 3, but the retention_rate should be 0.6, not 0.42857142857142855.",
+    "abstention_reason": ""
+  },
+  "runtime_ms": 7704.260199971031
+}

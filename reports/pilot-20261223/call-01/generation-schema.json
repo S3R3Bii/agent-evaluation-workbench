@@ -1,0 +1,47 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "answer": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "additionalProperties": false,
+          "properties": {
+            "excluded_rows": {
+              "type": "number"
+            },
+            "included_rows": {
+              "type": "number"
+            },
+            "net_usd": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "net_usd",
+            "included_rows",
+            "excluded_rows"
+          ],
+          "type": "object"
+        }
+      ]
+    },
+    "reason": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "answered",
+        "abstain"
+      ]
+    }
+  },
+  "required": [
+    "status",
+    "answer",
+    "reason"
+  ],
+  "type": "object"
+}

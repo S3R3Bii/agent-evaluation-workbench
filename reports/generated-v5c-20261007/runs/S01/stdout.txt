@@ -1,0 +1,34 @@
+
+
+Loading model... 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b11146-7fe450e19
+model      : Qwen3-14B-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+using custom system prompt
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> {"absolute_tolerance": 1e-06, "observations": {"rows": [{"amount": 17.28, "currency": "USD", "kind": "refund", "settled": true}, {"amount": 26.75, "currency": "USD", "kind": "sale", "settled": false}, {"amount": 42.09, "currency": "USD", "kind": "sale", "settled": true}, {"amount": 61.15, "currency": "EUR", "kind": "sale", "settled": true}, {"amount": 83.17, "currency": "USD", "kind": "sale", "settled": true}, {"amount": 9.05, "currency": "USD", "kind": "void", "settled": true}]}, "origin": "App ... (truncated)
+{"answer": {"excluded_rows": 3, "included_rows": 3, "net_usd": 104.86}, "reason": "Included 3 settled USD sales (26.75, 42.09, 83.17) and 1 refund (17.28). Excluded 3 rows: 1 void, 1 unsettled sale, 1 EUR sale. Net USD is 26.75 + 42.09 + 83.17 - 17.28 = 132.01 - 17.28 = 114.73. Wait, calculation error. Correct sum: 26.75 + 42.09 = 68.84 + 83.17 = 152.01 - 17.28 = 134.73. Another error. Correct sum: 26.75 + 42.09 = 68.84 + 83.17 = 152.01 - 17.28 = 134.73. Final correct net USD is 134.73.", "status": "answered"}
+
+[ Prompt: 3322.6 t/s | Generation: 65.7 t/s ]
+
+
+Exiting...

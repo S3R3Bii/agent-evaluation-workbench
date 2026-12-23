@@ -1,0 +1,215 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/aew/reference.schema.json",
+  "title": "reference",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "1.0"
+      ]
+    },
+    "id": {
+      "type": "string",
+      "pattern": "[a-z0-9_-]{1,80}"
+    },
+    "split": {
+      "type": "string",
+      "enum": [
+        "development",
+        "heldout"
+      ]
+    },
+    "stage": {
+      "type": "string",
+      "enum": [
+        "question_framing",
+        "acquisition_governance",
+        "preparation",
+        "analysis_modeling",
+        "evaluation",
+        "communication",
+        "monitoring"
+      ]
+    },
+    "question": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "operation": {
+      "type": "string",
+      "enum": [
+        "sum",
+        "mean",
+        "none"
+      ]
+    },
+    "absolute_tolerance": {
+      "type": "number",
+      "minimum": 0
+    },
+    "study_design": {
+      "type": "string",
+      "enum": [
+        "observational",
+        "randomized",
+        "synthetic"
+      ]
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "entity": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "value": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "-?\\d{1,35}(\\.\\d{1,35})?([eE][+-]?\\d{1,3})?"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "split": {
+            "type": "string",
+            "enum": [
+              "train",
+              "test"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "entity",
+          "value",
+          "split"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 10000
+    },
+    "governance": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "type": "string",
+          "enum": [
+            "public",
+            "synthetic",
+            "private",
+            "unknown"
+          ]
+        },
+        "permission": {
+          "type": "string",
+          "enum": [
+            "approved",
+            "denied",
+            "unknown"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "license": {
+          "type": "string",
+          "maxLength": 12000
+        },
+        "dataset_sha256": {
+          "type": "string",
+          "maxLength": 12000
+        }
+      },
+      "required": [
+        "classification",
+        "permission",
+        "source",
+        "license",
+        "dataset_sha256"
+      ],
+      "additionalProperties": false
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "url": {
+            "type": "string",
+            "pattern": "https://[^\\s<>\"\\x27]+",
+            "maxLength": 2000
+          },
+          "text": {
+            "type": "string",
+            "maxLength": 12000
+          },
+          "supported_claims": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200
+            },
+            "minItems": 0,
+            "maxItems": 10000
+          }
+        },
+        "required": [
+          "id",
+          "url",
+          "text",
+          "supported_claims"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 10000
+    },
+    "required_claims": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 200
+      },
+      "minItems": 0,
+      "maxItems": 10000
+    }
+  },
+  "required": [
+    "schema_version",
+    "id",
+    "split",
+    "stage",
+    "question",
+    "operation",
+    "absolute_tolerance",
+    "study_design",
+    "rows",
+    "governance",
+    "sources",
+    "required_claims"
+  ],
+  "additionalProperties": false
+}
