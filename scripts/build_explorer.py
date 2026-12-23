@@ -5,17 +5,21 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from aew import development, orchestration, replay, workflows
+from aew import development, orchestration, replay, workflows, paired_view, release_replay
 
 
 def snapshot():
-    methods = orchestration.demo()["methods"]
+    demo = orchestration.demo()
+    methods = demo["methods"]
     for method in methods.values():
+        method["steps"] = [{k: demo["calls"][i].get(k) for k in ("role", "verdict", "answer")}
+                           for i in method["calls"]]
         # Mock execution latency would be meaningless next to live timings.
         del method["transport_seconds"]
     dev = development.replay()
     del dev["gpt_raw_available"]
-    return dict(v4=replay.v4(), v5=replay.v5c(), dev=dev, methods=methods, exercises=workflows.demo())
+    return dict(v4=replay.v4(), v5=replay.v5c(), dev=dev, methods=methods,
+                exercises=workflows.demo(), paired=paired_view.snapshot(), routing=release_replay.audit())
 
 
 def build():
