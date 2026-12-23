@@ -59,6 +59,8 @@ The [arithmetic-assisted reviewer](../reports/blinded-v4-20261007/runs/request-2
 
 Across 12 controlled examples, the unassisted reviewer agreed with the specified labels on nine and falsely approved two. With arithmetic assistance it agreed on seven and falsely approved four. This small comparison leaves open how often either pattern occurs elsewhere.
 
+Would requiring two approvals have helped? On those same cases, [both reviews approved two wrong answers](decision-replay.md). Recomputing the submitted fields would have caught both. That replay also shows the cost of a strict review requirement. Both reviews rejected a correct answer that the calculation accepted.
+
 **Try this on your own workflow.** Find the field that drives a decision. Change it while leaving the explanation intact. If that bad value can still reach the next step, add an independent check there first.
 
 [See the 90-second walkthrough script](demo-script.md) · [Explore eleven other workflow exercises](workflows.md)

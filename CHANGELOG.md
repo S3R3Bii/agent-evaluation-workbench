@@ -1,6 +1,14 @@
 # Release history
 
-## 0.3.0 · 23 December 2026 · local candidate
+## 0.4.0 · 23 December 2026 · private release
+
+- Preserved both two-model control failures. The original stopped at C13 without a usable final. A fresh, constrained run stopped at C14 after a wrong approval. Neither run started evaluation.
+- Traced seven hypothetical release rules to the same 24 V4 requests, including two shared false approvals. Added CSVs, a second executed notebook and a three-page supplement.
+- Added control and policy views plus an interactive eight-strategy diagram. The latter uses scripted outcomes.
+- Added `python scripts/reproduce.py` to verify the package and rebuild the reader and tables in memory. Preserved sequential numerical behavior across Python runtimes.
+- Kept prior reports, unsuccessful runs and the original private snapshot available. No hosted provider study or public site deployment was made.
+
+## 0.3.0 · 23 December 2026 · first private snapshot at `bfc1140`
 
 - Restored the paused October evidence and separated invalid responses from abstentions.
 - Added an offline dashboard, executable notebook, paired statistical methods, eleven synthetic workflows and eight scripted review strategies.

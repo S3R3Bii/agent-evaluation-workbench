@@ -1,95 +1,99 @@
 # Agent Evaluation Workbench
 
-**Would you let an AI reviewer approve a financial report?** In a local test, Qwen wrote that a $35 sale minus a $2 refund left $33. It put **$31** in the field a reporting system would read. In a separate, fresh session, the same model approved that field.
+**Can you trust AI to check another AI’s work?** A local Qwen model explained that a $35 sale minus a $2 refund left $33. It wrote **$31** in the field an automation would read. In a separate development test, a fresh Qwen session approved that field.
 
-A practical safeguard follows. Recompute decision-critical fields from a trusted record. Hold mismatches and refer missing evidence to a person. Use the reviewer to help locate problems.
+For a reporting team, the practical safeguard is to recalculate critical fields from trusted records before updating a report. Block a mismatch. Send missing evidence or an unreadable required review to a person.
 
-[Research report](reports/research-20261223.pdf) · [Executed notebook](notebooks/review_lab.ipynb) · [Tutorial](docs/tutorial.md) · [Study design](docs/study-design.md) · [Audit](docs/audit.md)
+[Read the three-page brief](reports/controls-20261223.pdf) · [Full research report](reports/research-20261223.pdf) · [Try the tutorial](docs/tutorial.md) · [Inspect the notebook](notebooks/paired_study.ipynb)
 
-![Controlled reviewer results and the $31 development example](screenshots/overview.png)
+![Two review conditions and a recorded refund error](screenshots/overview.png)
 
-## Run in under a minute without inference
+## Try it offline
 
-Download and extract the full folder. Open [dashboard/index.html](dashboard/index.html) locally in a browser with JavaScript enabled. All data are embedded. Use the case explorer to compare what the reviewer said with the input, the submitted field and the checked answer. A GitHub file preview displays source.
+Download or clone this private repository and keep its directory structure intact. No API key, account with a model provider, server or Python installation is needed to view the dashboard.
 
-For programmatic replay, run from the extracted repository root in Python **3.10.11**. No package installation, server, account, API key or model is needed. Keep the data directories beside the code. This is a source-tree application.
+1. Open [dashboard/index.html](dashboard/index.html) from the extracted folder in a browser with JavaScript enabled. The GitHub file viewer shows source.
+2. Choose **Release rules**, select **Both must agree** and open R06 or R07. Both Qwen reviews approved the wrong field. Switch to **Programmed check** to see what would be held.
+3. Choose **Two models** to inspect a stopped development check. In **Workflow lab**, switch the scripted strategy from consensus to correction.
+
+For code, run the commands below in the extracted repository root. Standard-library Python is sufficient for the replay and tests. Python 3.10.11 was the original study environment.
 
 ```sh
+python scripts/reproduce.py
 python -m unittest discover -s tests -v
-python -m aew.replay
-python -m aew.development
-python -m aew.workflows
-python -m aew.orchestration
 ```
 
-The first command tests software. The next two recompute saved studies. The last two run authored exercises and scripted routing decisions. The numerical demo now performs the original sequential addition explicitly. [Python 3.12 changed floating-point summation](https://docs.python.org/3.12/library/functions.html#sum). Replacing this deliberately simple baseline with the newer built-in would change the example.
+The replay checks the file manifest, rebuilds both CSV tables and compares the interactive reader to a fresh reconstruction. Use `python scripts/reproduce.py --json` for machine-readable results. The commands perform no inference. A failed study can be reproduced successfully.
 
-## What the data support
+## What the evidence supports
 
-| Evidence | Result | Interpretation |
+| Study | Observed result | Scope |
 |---|---|---|
-| V4, 12 controlled submissions, six correct and six incorrect | Independent AI review agreed on 9/12, with two false approvals. Arithmetic-assisted review agreed on 7/12, with four. Each rejected one correct submission. | Same Qwen model and same submissions. The difference is descriptive. |
-| Programmed checks on V4 | 12/12 matched specified answers | Finite numerical contracts with a second calculation by the same implementer. |
-| V5c, 12 generated submissions on eight tasks | 10 valid but wrong, two invalid. **All 24 reviews were invalid.** | Reviewer accuracy and calibration are unavailable. |
-| December development tests | Incomplete self-review stopped the first run. A shorter review approved the actual $31 draft. GPT-OSS failed an earlier format control. | One exposed example. No paired cross-model claim. |
+| [October V4](notebooks/review_lab.ipynb) | Independent Qwen review matched 9/12 labels and falsely approved two wrong answers. With arithmetic hints it matched 7/12 and falsely approved four. Each rejected one correct answer. | Twelve controlled submissions, six correct and six wrong. The programmed checks matched all twelve specified answers. |
+| [October V5c](reports/generated-v5c-20261007/results) | Ten solver outputs were valid but incorrect. Two were invalid. **All 24 reviewer responses were invalid.** | Eight tasks and twelve solver draws. Reviewer accuracy and calibration are unavailable. |
+| [December refund example](docs/tutorial.md) | Qwen approved its incorrect $31 field in a fresh session. An earlier self-review failed to parse. | One visible development example. No transaction took place. |
+| [December two-model controls](reports/controls-20261223.csv) | First run stopped at C13 without a valid final vote. With constrained JSON, GPT-OSS approved 40 for the sole value 7. Qwen rejected the same proposal. | The amendment stopped at C14. Neither run reached evaluation. No held-out model ranking is available. |
 
-The [corrected historical report](reports/erratum-v4-20261007/corrected-final-report.pdf) is retained alongside the new report. Older V3 results were affected by label-correlated identifiers and assisted access to checker verdicts. No production impact, cost savings, general accuracy or scientific novelty has been established.
+### What would two approvals change?
 
-## How a decision moves through the system
+Replaying seven policies on the October records shows why agreement alone can fail. Requiring agreement would release five correct submissions and **two wrong ones**, block three and refer two disagreements. Adding an independent programmed check to unassisted review would block both wrong approvals while still withholding one correct submission. The rule alone matched every specified answer on these small numerical tasks.
+
+![Seven retrospective rules and the cases behind their counts](screenshots/rules.png)
+
+These are hypothetical release decisions on recorded reviews. The [case-level CSV](reports/decision-audit-20261223.csv) links each row to its two requests. [Methods and sensitivity](docs/decision-replay.md) describe the denominators. The [eight-strategy simulation](docs/adapters.md) uses scripted responses. The separate [prospective two-model design](docs/paired-study-plan.md) and [amendment](docs/paired-amendment.md) preserved their failed controls. None of these studies establishes general model performance, deployment impact or financial savings.
+
+## How the workbench separates a vote from a check
 
 ```mermaid
 flowchart LR
-  T[Trusted synthetic records] --> P{Permission and integrity}
-  P -->|Pass| B[Allowlisted observations]
-  B --> S[Solver]
-  S --> D[Structured draft]
-  D --> J[Advisory reviewer]
-  D --> C[Independent validator]
-  T --> C
-  J --> M[Compare verdicts]
-  C --> M
-  M --> A[Evidence and error analysis]
-  C --> G{Required gates}
-  P -->|Fail or unknown| H[Hold or escalate]
-  G -->|Fail or unknown| H
-  G -->|Pass| E[Eligible for policy review]
+    R[Trusted synthetic records] --> P{Permission and integrity}
+    P -->|Pass| I[Allowed observations]
+    P -->|Fail or unknown| H[Hold or escalate]
+    I --> A[Agent draft]
+    I --> C[Independent calculation]
+    A --> C
+    A --> J[Advisory review]
+    I --> J
+    C --> G{Required checks}
+    J --> G
+    G -->|Fail or unknown| H
+    G -->|Pass| E[Eligible for policy review]
+    C --> T[Offline scoring]
+    J --> T
+    L[Separate reference labels] --> T
 ```
 
-Only the trusted validator receives the reference. The model cannot override a failed check. Nothing posts a transaction, executes a submitted program or modifies a business system. The historical single-submission CLI can optionally supply checker findings to an explicitly assisted judge. Keep that mode out of blinded comparisons.
+The reviewer never receives the answer key in a blinded comparison. Assisted V4 reviewers received arithmetic intermediates. No AI approval overrides a failed mandatory check. The workbench never executes submitted code, posts transactions or writes to a business system.
 
-### Try the original refund example
+### Run the original refund case
 
 ```sh
 python scripts/evaluate_blinded_case.py --case reports/blinded-v4-20261007/fixtures/R02.json --out refund-check.json
 ```
 
-An exit code of **2** is expected. Two sales total $109.95. Subtracting the $9.95 refund gives $100.00. Adding it produces the submitted $119.90. Use a new output name for a rerun. Exit codes 0, 2, 3 and 4 mean pass, fail, unknown and invalid input respectively.
+Exit code **2** is expected. Two sales total $109.95. Subtracting the $9.95 refund gives $100.00. Adding it produced the authored $119.90 submission. Choose an unused output name on each run. Exit codes 0, 2, 3 and 4 mean pass, fail, unknown and invalid input respectively.
 
-### Change a decision
+### Try an inventory handoff
 
 ```python
 from aew.workflows import evaluate, prompt
+
 print(prompt("erp"))
-answer = {"calls": 1, "transfer_id": None, "action": "retry", "extra_writes": 1}
-print(evaluate("erp", answer)["gates"])
+proposal = {"calls": 1, "transfer_id": None, "action": "retry", "extra_writes": 1}
+print(evaluate("erp", proposal)["gates"])
 ```
 
-A transfer receipt already exists. A retry risks duplicate inventory movement. [Explore all eleven workflows](docs/workflows.md) or inspect the [input records](fixtures/workflows/tasks.json) separately from the [authored examples](fixtures/workflows/examples.json).
+A receipt already confirms the stock transfer. A retry risks a duplicate movement. Inspect the [eleven workflow contracts](docs/workflows.md), [synthetic inputs](fixtures/workflows/tasks.json) and [authored answers](fixtures/workflows/examples.json) separately.
 
 ## Engineering and research guide
 
-| Area | Start here |
+| Goal | Starting point |
 |---|---|
-| Blinded numerical checks and separate references | [Typed contracts](aew/blinded_ds.py), [alternate arithmetic](scripts/make_blinded_cases.py), [governance checks](aew/checks.py) |
-| Eight routing strategies | [Orchestration](aew/orchestration.py), [comparison rules](docs/adapters.md), [tests](tests/test_orchestration.py) |
-| Provider boundaries | [Codecs](aew/providers.py) for OpenAI, Claude, Grok, Gemini, Ollama and native local inference. Cloud calls require a separately supplied, authorized transport. |
-| Statistical methods | [Paired comparisons](aew/statistics_lab.py), [sample-size calculations](docs/study-design.md), [data dictionary](docs/data-dictionary.md) |
-| Reader resources | [Walkthrough](docs/demo-script.md), [portfolio card](docs/portfolio-card.json), [release history](CHANGELOG.md), [rights](LICENSE) |
+| Trace decisions and failures | [Historical evidence audit](docs/audit.md) · [October corrected report](reports/erratum-v4-20261007/corrected-final-report.pdf) · [Research references](docs/sources.json) |
+| Inspect deterministic validation | [Original metrics](docs/metrics.csv) · [Typed calculations](aew/blinded_ds.py) · [Governance gates](aew/checks.py) · [Business rules](aew/workflows.py) |
+| Compare methods | [Policy replay](aew/release_replay.py) · [Eight-strategy simulator](aew/orchestration.py) · [Prospective scorer](aew/paired_study.py) · [Response validation](aew/paired_direct.py) |
+| Inspect provider interfaces | [OpenAI, Claude, Grok, Gemini, Ollama and local codecs](aew/providers.py) · [Transport boundaries](docs/adapters.md). Cloud inference requires a separately authorized transport. |
+| Evaluate uncertainty | [Paired and clustered methods](aew/statistics_lab.py) · [Sample-size planning](docs/study-design.md) · [Data dictionary](docs/data-dictionary.md) |
+| Present the findings | [Article](docs/tutorial.md) · [90-second script](docs/demo-script.md) · [Portfolio card](docs/portfolio-card.json) · [Portfolio entry](docs/portfolio-entry.md) |
 
-## Rebuild and verify
-
-Run `python scripts/build_explorer.py` to regenerate the interactive file. The optional report builder uses ReportLab 4.4.9 and `python scripts/build_research_report.py`. The executed notebook used Matplotlib 3.10.9, ipykernel 6.29.5, nbclient 0.11.0 and nbformat 5.11.1. Open it with a Python 3.10 kernel from the root or notebooks directory. [Reproduction notes](docs/audit.md) describe exact evidence, settings, checks and exclusions.
-
-The release archive includes `SHA256SUMS`. From its root run `python scripts/verify_distribution.py` before rebuilding. The manifest detects changes relative to the packaged snapshot. Keep an independent copy of its digest when relying on it for integrity.
-
-**Private release.** The sanitized 0.3.0 snapshot is preserved at commit `bfc1140`. The original local history, raw non-final transcripts and workstation-specific files stay outside this repository. Use only synthetic data for the exercises. See the [release boundary](docs/release.md) and [prospective two-model plan](docs/paired-study-plan.md).
+See the [reproduction guide](docs/reproduction.md) for dependency versions, environment checks and report builds. [Release history](CHANGELOG.md), [private distribution boundary](docs/release.md) and [rights](LICENSE) describe the reviewed subset. The original local Git history and quarantined transcripts remain separate.

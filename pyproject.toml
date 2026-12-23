@@ -1,6 +1,6 @@
 [project]
 name = "agent-evaluation-workbench"
-version = "0.3.0"
+version = "0.4.0"
 description = "Local independent evaluation gates and advisory agent judging"
 requires-python = ">=3.10"
 dependencies = []

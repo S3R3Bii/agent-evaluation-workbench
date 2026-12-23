@@ -47,3 +47,9 @@ nbformat.validate(notebook)
 ```
 
 A future evaluation needs independently curated tasks, a separate ground truth, adequate independent sample size and explicit access to every provider. The exposed records in this distribution are teaching material and regression inputs only.
+
+## December follow-up · 0.4.0
+
+The earlier sections document the 0.3.0 snapshot. A later [two-model plan](paired-study-plan.md) was committed before sampling. The first attempt stopped at control 13. A single [format amendment](paired-amendment.md) was frozen before the next sample. It stopped at control 14. No evaluation example reached a model in either run. The [supplement](../reports/controls-20261223.pdf) and [notebook](../notebooks/paired_study.ipynb) distinguish those development failures from the new, retrospective [V4 policy analysis](decision-replay.md).
+
+The two study folders include hashes of source files, private traces, model identities and the inference binary. The local audit checked the typed final fields against the retained traces. Recipients can reproduce the saved results and verify the projected evidence. They cannot infer raw trace authenticity from a checksum alone. The complete project history never entered the private release branch. Use the [current reproduction instructions](reproduction.md).

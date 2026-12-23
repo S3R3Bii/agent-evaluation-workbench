@@ -4,10 +4,11 @@ The owner approved a **private repository** for the sanitized snapshot and verif
 
 ## Included
 
-- Offline Python code, schemas, software tests, synthetic fixtures and an executed notebook.
+- Offline Python code, schemas, software tests, synthetic fixtures and two executed notebooks.
 - Selected historical records sufficient for the V4 and V5c replays. The corrected October report is authoritative for R10. The new report covers the later failures.
 - The two December development studies, including the unsuccessful gate. One GPT-OSS non-final transcript stays local. Its omission record retains a SHA-256 and invalid status.
-- The standalone dashboard, screenshots, teaching materials, study design and portfolio metadata.
+- The two stopped control sequences. Each final field is either a validated typed answer or an explicit failure. Full raw console traces stay local. The two visible plans are retired from future sampling.
+- Reproducible CSVs, the three-page control supplement, the standalone dashboard, screenshots, teaching materials, study design and portfolio metadata.
 
 ## Excluded
 
@@ -19,4 +20,4 @@ A file manifest covers the reviewed snapshot. It is not a signature. Test-only e
 
 Keep this repository private. The canonical branch contains deliberately excluded local materials and has no remote. Only reviewed exports may enter this independent Git history. An owner decision is required for public sharing.
 
-The project retains rights by default. No open-source license was selected on the owner’s behalf. Resolve intended licensing before public distribution. The portfolio card follows the existing project fields and omits a destination. The proposed focus parameter loaded the general portfolio with no matching project view during inspection. A working target and owner-approved site integration are still needed.
+The project retains rights by default. No open-source license was selected on the owner’s behalf. Resolve intended licensing before public distribution. The portfolio card follows the existing project fields and omits a destination. The proposed focus parameter loaded the general portfolio with no matching project view during inspection. The Skills section contained a separate reference to the paused October snapshot. The [replacement entry](portfolio-entry.md) is prepared for future review. A working focus target and owner-approved site integration are still needed.
