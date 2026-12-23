@@ -1,6 +1,6 @@
 # Release boundary
 
-This is a **local review candidate**. No external repository, website update, account setup or model service is required to read it.
+The owner approved a **private repository** for the sanitized snapshot and verified follow-up revisions. The initial private commit was `bfc11404368fa5f942a8a66b905dbc28dbd12026`. A clean GitHub clone passed 184 software tests and all 473 manifest checks at that revision. No website update, provider account or model service is required to read the project.
 
 ## Included
 
@@ -15,8 +15,8 @@ Original Git history, workstation-specific launch paths, local instructions, pro
 
 A file manifest covers the reviewed snapshot. It is not a signature. Test-only email addresses use reserved example domains. The privacy regression tests also contain deliberately synthetic patterns.
 
-## Owner decision before publication
+## Scope of sharing
 
-The proposed dedicated GitHub name returned no repository in the authenticated lookup on 23 December 2026. Recheck availability and obtain owner approval before creation or push. Keep the repository private unless the owner explicitly selects public visibility. Never attach the canonical branch with its local-only history to the proposed remote. Use a clean, reviewed export for any approved initial publication.
+Keep this repository private. The canonical branch contains deliberately excluded local materials and has no remote. Only reviewed exports may enter this independent Git history. An owner decision is required for public sharing.
 
 The project retains rights by default. No open-source license was selected on the owner’s behalf. Resolve intended licensing before public distribution. The portfolio card follows the existing project fields and omits a destination. The proposed focus parameter loaded the general portfolio with no matching project view during inspection. A working target and owner-approved site integration are still needed.

@@ -92,4 +92,4 @@ Run `python scripts/build_explorer.py` to regenerate the interactive file. The o
 
 The release archive includes `SHA256SUMS`. From its root run `python scripts/verify_distribution.py` before rebuilding. The manifest detects changes relative to the packaged snapshot. Keep an independent copy of its digest when relying on it for integrity.
 
-**Local release candidate.** No repository, download service or portfolio deployment is implied. Only synthetic data are suitable for the included exercises. Review [publication boundaries](docs/release.md) before sharing.
+**Private release.** The sanitized 0.3.0 snapshot is preserved at commit `bfc1140`. The original local history, raw non-final transcripts and workstation-specific files stay outside this repository. Use only synthetic data for the exercises. See the [release boundary](docs/release.md) and [prospective two-model plan](docs/paired-study-plan.md).
