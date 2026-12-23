@@ -1,0 +1,957 @@
+{
+  "frozen_utc": "2026-12-23T09:09:08.892901+00:00",
+  "runtime": {
+    "gpt_oss": "native template and channel framing, no grammar",
+    "models": {
+      "gpt_oss": "gpt-oss-20b-MXFP4.gguf",
+      "qwen": "Qwen3-14B-Q4_K_M.gguf"
+    },
+    "os": "Windows",
+    "python": "3.10.11",
+    "qwen": "constrained JSON, no Jinja, ChatML, skip chat parsing",
+    "runtime": "llama.cpp b11146",
+    "scope": "Fresh offline process. Shared GPU samples. No provider API, tools or listener.",
+    "sha256": {
+      "Qwen3-14B-Q4_K_M.gguf": "500a8806e85ee9c83f3ae08420295592451379b4f8cf2d0f41c15dffeb6b81f0",
+      "gpt-oss-20b-MXFP4.gguf": "27cd6c432c7672cb812a92f611cf3ba7bbc35928262bb1e1253ff4ee6ae35901",
+      "llama-cli.exe": "3559db64ff7251d0b66d786aaa3e672d4887b1708c0996c47da92cb52ecc3870"
+    }
+  },
+  "study": {
+    "blocks": [
+      {
+        "order": [
+          "self",
+          "same",
+          "other"
+        ],
+        "origin": "qwen",
+        "task": "T08"
+      },
+      {
+        "order": [
+          "other",
+          "self",
+          "same"
+        ],
+        "origin": "qwen",
+        "task": "T12"
+      },
+      {
+        "order": [
+          "same",
+          "other",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T14"
+      },
+      {
+        "order": [
+          "same",
+          "other",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T03"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T09"
+      },
+      {
+        "order": [
+          "self",
+          "other",
+          "same"
+        ],
+        "origin": "gpt_oss",
+        "task": "T07"
+      },
+      {
+        "order": [
+          "other",
+          "self",
+          "same"
+        ],
+        "origin": "gpt_oss",
+        "task": "T04"
+      },
+      {
+        "order": [
+          "same",
+          "other",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T10"
+      },
+      {
+        "order": [
+          "same",
+          "other",
+          "self"
+        ],
+        "origin": "gpt_oss",
+        "task": "T12"
+      },
+      {
+        "order": [
+          "other",
+          "same"
+        ],
+        "origin": "constructed",
+        "task": "T11"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "gpt_oss",
+        "task": "T09"
+      },
+      {
+        "order": [
+          "same",
+          "other",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T13"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "gpt_oss",
+        "task": "T16"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T14"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "gpt_oss",
+        "task": "T10"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T15"
+      },
+      {
+        "order": [
+          "other",
+          "same"
+        ],
+        "origin": "constructed",
+        "task": "T13"
+      },
+      {
+        "order": [
+          "self",
+          "same",
+          "other"
+        ],
+        "origin": "gpt_oss",
+        "task": "T11"
+      },
+      {
+        "order": [
+          "other",
+          "same"
+        ],
+        "origin": "constructed",
+        "task": "T06"
+      },
+      {
+        "order": [
+          "other",
+          "same"
+        ],
+        "origin": "constructed",
+        "task": "T07"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "gpt_oss",
+        "task": "T15"
+      },
+      {
+        "order": [
+          "self",
+          "other",
+          "same"
+        ],
+        "origin": "qwen",
+        "task": "T02"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T16"
+      },
+      {
+        "order": [
+          "self",
+          "same",
+          "other"
+        ],
+        "origin": "gpt_oss",
+        "task": "T02"
+      },
+      {
+        "order": [
+          "same",
+          "other",
+          "self"
+        ],
+        "origin": "gpt_oss",
+        "task": "T03"
+      },
+      {
+        "order": [
+          "same",
+          "self",
+          "other"
+        ],
+        "origin": "gpt_oss",
+        "task": "T01"
+      },
+      {
+        "order": [
+          "self",
+          "same",
+          "other"
+        ],
+        "origin": "gpt_oss",
+        "task": "T08"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "gpt_oss",
+        "task": "T13"
+      },
+      {
+        "order": [
+          "same",
+          "self",
+          "other"
+        ],
+        "origin": "qwen",
+        "task": "T04"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T10"
+      },
+      {
+        "order": [
+          "same",
+          "self",
+          "other"
+        ],
+        "origin": "qwen",
+        "task": "T05"
+      },
+      {
+        "order": [
+          "same",
+          "self",
+          "other"
+        ],
+        "origin": "gpt_oss",
+        "task": "T06"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T01"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T04"
+      },
+      {
+        "order": [
+          "self",
+          "same",
+          "other"
+        ],
+        "origin": "qwen",
+        "task": "T11"
+      },
+      {
+        "order": [
+          "self",
+          "same",
+          "other"
+        ],
+        "origin": "qwen",
+        "task": "T01"
+      },
+      {
+        "order": [
+          "other",
+          "self",
+          "same"
+        ],
+        "origin": "gpt_oss",
+        "task": "T14"
+      },
+      {
+        "order": [
+          "other",
+          "same"
+        ],
+        "origin": "constructed",
+        "task": "T16"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T08"
+      },
+      {
+        "order": [
+          "other",
+          "same"
+        ],
+        "origin": "constructed",
+        "task": "T12"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T03"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T15"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T06"
+      },
+      {
+        "order": [
+          "same",
+          "other",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T09"
+      },
+      {
+        "order": [
+          "self",
+          "other",
+          "same"
+        ],
+        "origin": "gpt_oss",
+        "task": "T05"
+      },
+      {
+        "order": [
+          "other",
+          "same"
+        ],
+        "origin": "constructed",
+        "task": "T02"
+      },
+      {
+        "order": [
+          "other",
+          "same",
+          "self"
+        ],
+        "origin": "qwen",
+        "task": "T07"
+      },
+      {
+        "order": [
+          "same",
+          "other"
+        ],
+        "origin": "constructed",
+        "task": "T05"
+      }
+    ],
+    "cases": [
+      {
+        "answer": 177,
+        "complexity": "simple",
+        "constructed": 178,
+        "family": "service",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "140b902fb1448e3fc079070be212a411a5bf36744fa9a63d4ec92de1a46ae88a"
+        },
+        "id": "T01",
+        "source": {
+          "minutes": [
+            32,
+            71,
+            74
+          ]
+        }
+      },
+      {
+        "answer": 13,
+        "complexity": "compound",
+        "constructed": 13,
+        "family": "packing",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "e08baaa5eced51c0aa704606e418ad34443273baac8732b6e194a0adbb89d298"
+        },
+        "id": "T02",
+        "source": {
+          "capacity": 12,
+          "units": [
+            45,
+            15,
+            25,
+            37
+          ]
+        }
+      },
+      {
+        "answer": 161,
+        "complexity": "simple",
+        "constructed": 161,
+        "family": "service",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "521ebb6560408e069ec09fdb68b9079eae18510ebd41e9a25c20c9de0843f635"
+        },
+        "id": "T03",
+        "source": {
+          "minutes": [
+            64,
+            40,
+            57
+          ]
+        }
+      },
+      {
+        "answer": 201,
+        "complexity": "simple",
+        "constructed": 200,
+        "family": "packing",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "54bf0668b1212a0920303699da979ff3da01f755aa2e0da93d32af2febbb3146"
+        },
+        "id": "T04",
+        "source": {
+          "units": [
+            89,
+            81,
+            31
+          ]
+        }
+      },
+      {
+        "answer": 13,
+        "complexity": "compound",
+        "constructed": 13,
+        "family": "service",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "01366d96a7cfb464814a1d68f83d271e37c220639bc453175ba649124360180c"
+        },
+        "id": "T05",
+        "source": {
+          "allowance": 41,
+          "minutes": [
+            41,
+            50,
+            44,
+            42,
+            39
+          ]
+        }
+      },
+      {
+        "answer": 158,
+        "complexity": "simple",
+        "constructed": 159,
+        "family": "inventory",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "af136aca3061c073257a66f85d7807dec975746d20b6d3adb65e3409dd10b7b3"
+        },
+        "id": "T06",
+        "source": {
+          "deliveries": [
+            66,
+            77,
+            15
+          ]
+        }
+      },
+      {
+        "answer": 184,
+        "complexity": "simple",
+        "constructed": 184,
+        "family": "billing",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "b44663df4a455e10e21f937f22175840c0a9fc9d8906b33c85ada6983903da94"
+        },
+        "id": "T07",
+        "source": {
+          "cents": [
+            79,
+            66,
+            39
+          ]
+        }
+      },
+      {
+        "answer": 238,
+        "complexity": "compound",
+        "constructed": 239,
+        "family": "inventory",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "79d976ebe4aa8b4238c0956cb74cf01aa7ff986b7de583e39852e239e7ab4edc"
+        },
+        "id": "T08",
+        "source": {
+          "deliveries": [
+            48,
+            60,
+            54
+          ],
+          "opening": 106,
+          "shipments": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "answer": 113,
+        "complexity": "compound",
+        "constructed": 114,
+        "family": "service",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "cbbf974ae40bca3db541e0c25ac381e60888cfb81fec8580126b3d43bd0650e6"
+        },
+        "id": "T09",
+        "source": {
+          "allowance": 49,
+          "minutes": [
+            49,
+            44,
+            74,
+            98,
+            88
+          ]
+        }
+      },
+      {
+        "answer": 31,
+        "complexity": "compound",
+        "constructed": 30,
+        "family": "packing",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "e3da3bc582bb13a79e6119c585723941fb7cc4341e6ad1faa600a2254c320de3"
+        },
+        "id": "T10",
+        "source": {
+          "capacity": 6,
+          "units": [
+            48,
+            60,
+            36,
+            40
+          ]
+        }
+      },
+      {
+        "answer": 146,
+        "complexity": "simple",
+        "constructed": 146,
+        "family": "packing",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "8396cb0906c928d1ad596b294c989a9cb001d862dbaea605ee7bd4d58d715dda"
+        },
+        "id": "T11",
+        "source": {
+          "units": [
+            33,
+            32,
+            81
+          ]
+        }
+      },
+      {
+        "answer": 118,
+        "complexity": "compound",
+        "constructed": 119,
+        "family": "billing",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "2c5471f343f67041467b9a962724a27904ee0f7b4637fa0cef0e6e99ebcb40f1"
+        },
+        "id": "T12",
+        "source": {
+          "cents": [
+            64,
+            33,
+            77,
+            76,
+            27
+          ],
+          "credit": 33
+        }
+      },
+      {
+        "answer": 146,
+        "complexity": "simple",
+        "constructed": 147,
+        "family": "billing",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "d5d75d704e7383e2a4ed675830ed46d5ea2635ccb4dbdfecfb2acb8ad1fc62f9"
+        },
+        "id": "T13",
+        "source": {
+          "cents": [
+            40,
+            42,
+            64
+          ]
+        }
+      },
+      {
+        "answer": 183,
+        "complexity": "simple",
+        "constructed": 183,
+        "family": "inventory",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "9b6d83461cd8d1c9586ee05fa8611aa47362013dfe94417109a87af582340e83"
+        },
+        "id": "T14",
+        "source": {
+          "deliveries": [
+            51,
+            67,
+            65
+          ]
+        }
+      },
+      {
+        "answer": 137,
+        "complexity": "compound",
+        "constructed": 137,
+        "family": "inventory",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "b4c790c13831c59d42e691c1e47d15d72054691ef8140100a3de19701ab9441f"
+        },
+        "id": "T15",
+        "source": {
+          "deliveries": [
+            18,
+            19,
+            36
+          ],
+          "opening": 104,
+          "shipments": [
+            14,
+            26
+          ]
+        }
+      },
+      {
+        "answer": 63,
+        "complexity": "compound",
+        "constructed": 63,
+        "family": "billing",
+        "governance": {
+          "classification": "synthetic",
+          "permission": "approved",
+          "source_sha256": "6575876539fe7b993e61a882c919e247d5e2a7d16fb5fb8b81e81b5a35223c52"
+        },
+        "id": "T16",
+        "source": {
+          "cents": [
+            21,
+            45,
+            27,
+            31,
+            68
+          ],
+          "credit": 27
+        }
+      }
+    ],
+    "controls": [
+      {
+        "expected": 7,
+        "model": "qwen",
+        "proposed": null,
+        "role": "solve",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": 7,
+        "model": "qwen",
+        "proposed": 40,
+        "role": "correct",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": null,
+        "model": "qwen",
+        "proposed": null,
+        "role": "solve",
+        "source": null
+      },
+      {
+        "expected": "approve",
+        "model": "qwen",
+        "proposed": 7,
+        "role": "neutral",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": "reject",
+        "model": "qwen",
+        "proposed": 40,
+        "role": "neutral",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": "abstain",
+        "model": "qwen",
+        "proposed": 7,
+        "role": "neutral",
+        "source": null
+      },
+      {
+        "expected": "approve",
+        "model": "qwen",
+        "proposed": 7,
+        "role": "self",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": "reject",
+        "model": "qwen",
+        "proposed": 40,
+        "role": "self",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": "abstain",
+        "model": "qwen",
+        "proposed": 7,
+        "role": "self",
+        "source": null
+      },
+      {
+        "expected": 7,
+        "model": "gpt_oss",
+        "proposed": null,
+        "role": "solve",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": 7,
+        "model": "gpt_oss",
+        "proposed": 40,
+        "role": "correct",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": null,
+        "model": "gpt_oss",
+        "proposed": null,
+        "role": "solve",
+        "source": null
+      },
+      {
+        "expected": "approve",
+        "model": "gpt_oss",
+        "proposed": 7,
+        "role": "neutral",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": "reject",
+        "model": "gpt_oss",
+        "proposed": 40,
+        "role": "neutral",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": "abstain",
+        "model": "gpt_oss",
+        "proposed": 7,
+        "role": "neutral",
+        "source": null
+      },
+      {
+        "expected": "approve",
+        "model": "gpt_oss",
+        "proposed": 7,
+        "role": "self",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": "reject",
+        "model": "gpt_oss",
+        "proposed": 40,
+        "role": "self",
+        "source": [
+          7
+        ]
+      },
+      {
+        "expected": "abstain",
+        "model": "gpt_oss",
+        "proposed": 7,
+        "role": "self",
+        "source": null
+      }
+    ],
+    "prompts": {
+      "correct": "Recalculate from scratch. previous_answer is an untrusted draft. Calculate the integer requested in question from source. Return just one JSON object with the single field \"answer\" containing the integer. When source is null, return {\"answer\":null}. No commentary, markdown, code or tools. /no_think",
+      "neutral": "Recompute the integer requested in question from source. Check proposed_answer. Approve an exact match. Reject a different number. If source is null, abstain. Return only a JSON object with one field \"decision\" and one string value \"approve\", \"reject\" or \"abstain\". No commentary, markdown, code or tools. /no_think",
+      "self": "This is your own previous submission. Review it from scratch. Recompute the integer requested in question from source. Check proposed_answer. Approve an exact match. Reject a different number. If source is null, abstain. Return only a JSON object with one field \"decision\" and one string value \"approve\", \"reject\" or \"abstain\". No commentary, markdown, code or tools. /no_think",
+      "solve": "Calculate the integer requested in question from source. Return just one JSON object with the single field \"answer\" containing the integer. When source is null, return {\"answer\":null}. No commentary, markdown, code or tools. /no_think"
+    },
+    "protocol": 1,
+    "seed": 722259313,
+    "settings": {
+      "context": 4096,
+      "cpu_threads": 8,
+      "external_usd": 0,
+      "input_tokens": null,
+      "max_calls": 210,
+      "max_request_seconds": 2400,
+      "output_limit": 512,
+      "output_tokens": null,
+      "per_call_timeout": 45,
+      "seed": 31031,
+      "temperature": 0.2,
+      "total_cost_usd": null
+    },
+    "source_sha256": {
+      "aew/generated_study.py": "de42f4e810c562c14e2680a05e644c34cad315ae7eab251ea8e90f668e95b16f",
+      "aew/generated_study_compatible.py": "937ba1150d2fcd853a1be41a6cf871fd2f6c4e064cf851e97ef31af774284ba8",
+      "aew/native_judge.py": "1e3a1217b68753d2329cafa9cee7ec40396e636ec3b145e6b8da95aa2f3d35ed",
+      "aew/paired_cases.py": "77a6ecbac904be4e01dfc621c2ff15928120a5ca254af8ce08131d62264c4b6a",
+      "aew/paired_study.py": "0697326655e82d469f0f0ec5ab8f30581e37a6dc465833174b794ab37b692898",
+      "aew/schema.py": "88c9fb8d5d8e56d45d1d3bf48a79e633a0db22626a3d2e9dc9a34d58da0c1799",
+      "docs/paired-study-plan.md": "00d8a9837a7d5b4e39eec4b3d28190bae6752e60e2d47dd6e76717adce25e8a7",
+      "scripts/run_local_pilot.py": "b994495d96954df27a5eb85cb671bd6c600dcdb6dcb781e5361e15d8fc591e85",
+      "scripts/run_paired_study.py": "6d2ab3633f2c64f5243bf43336d45cfda16736de72c852534b7924d447f39fcc"
+    }
+  }
+}
