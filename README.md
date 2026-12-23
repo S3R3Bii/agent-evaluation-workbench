@@ -22,7 +22,7 @@ python -m aew.workflows
 python -m aew.orchestration
 ```
 
-The first command tests software. The next two recompute saved studies. The last two run authored exercises and scripted routing decisions. Python 3.12 changed the behavior of a historical built-in sum example. Use the pinned runtime for reproducing the full suite.
+The first command tests software. The next two recompute saved studies. The last two run authored exercises and scripted routing decisions. The numerical demo now performs the original sequential addition explicitly. [Python 3.12 changed floating-point summation](https://docs.python.org/3.12/library/functions.html#sum). Replacing this deliberately simple baseline with the newer built-in would change the example.
 
 ## What the data support
 

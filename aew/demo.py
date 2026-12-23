@@ -6,7 +6,19 @@ from .schema import ROOT,load,save,digest,checked
 from .checks import evaluate,calibration,wilson,REQUIRED
 from .judge import MockJudge,attach_judge
 
-CONFIGS={'naive_sum':sum,'stable_fsum':math.fsum}
+
+def naive_sum(values):
+    """Reproduce the sequential floating-point baseline across Python versions."""
+    # The built-in sum changed in 3.12. The order of rounding is the treatment here.
+    total = 0.0
+    for value in values:
+        total += value
+    return total
+
+
+CONFIGS = {"naive_sum": naive_sum, "stable_fsum": math.fsum}
+
+
 def candidate(ref,config):
     start=time.perf_counter(); numbers=[float(x['value']) for x in ref['rows'] if x['value'] is not None]
     answers=[]
