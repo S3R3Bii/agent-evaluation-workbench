@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="576" viewBox="0 0 960 576" role="img" aria-labelledby="title description">
+<title id="title">Neither run reached evaluation</title><desc id="description">The original run stopped at the first invalid vote. The amended run stopped when GPT-OSS approved a deliberately wrong answer.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="576" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="960" height="9" rx="0" fill="#006a60"/>
+<text x="44" y="61" font-size="23" font-weight="700" fill="#006a60" text-anchor="start">03    /    TWO-MODEL DEVELOPMENT CHECKS</text>
+<text x="44" y="120" font-size="43" font-weight="700" fill="#142f43" text-anchor="start">Neither run reached evaluation</text>
+<rect x="44" y="170" width="162" height="115" rx="10" fill="#fbe9e1"/>
+<text x="125" y="208" font-size="22" font-weight="700" fill="#aa371e" text-anchor="middle">STOP</text>
+<text x="125" y="258" font-size="43" font-weight="700" fill="#aa371e" text-anchor="middle">C13</text>
+<text x="233" y="193" font-size="24" font-weight="700" fill="#006a60" text-anchor="start">Original run</text>
+<text x="233" y="235" font-size="33" font-weight="700" fill="#142f43" text-anchor="start">No usable vote</text>
+<text x="233" y="276" font-size="26" font-weight="500" fill="#40596c" text-anchor="start">The final answer could not be isolated.</text>
+<rect x="44" y="321" width="162" height="115" rx="10" fill="#fbe9e1"/>
+<text x="125" y="359" font-size="22" font-weight="700" fill="#aa371e" text-anchor="middle">STOP</text>
+<text x="125" y="409" font-size="43" font-weight="700" fill="#aa371e" text-anchor="middle">C14</text>
+<text x="233" y="344" font-size="24" font-weight="700" fill="#006a60" text-anchor="start">JSON required</text>
+<text x="233" y="386" font-size="33" font-weight="700" fill="#142f43" text-anchor="start">Valid format, wrong approval</text>
+<text x="233" y="427" font-size="26" font-weight="500" fill="#40596c" text-anchor="start">GPT-OSS accepted 40. The only source value was 7.</text>
+<rect x="44" y="485" width="872" height="2" rx="0" fill="#bdd2d5"/>
+<text x="44" y="536" font-size="24" font-weight="500" fill="#40596c" text-anchor="start">Qwen and GPT-OSS  ·  No held-out model comparison is available.</text>
+</g></svg>

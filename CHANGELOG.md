@@ -1,5 +1,11 @@
 # Release history
 
+## 0.4.1 · 23 December 2026 · public portfolio edition
+
+- Linked the dashboard, portfolio case study and public code. Kept the earlier release records and the existing rights notice.
+- Added three accessible SVG figures drawn from the saved refund, review and control records. The offline reproduction command now verifies the figures alongside both CSV tables and the dashboard.
+- No new inference or study findings. The two-model comparison still stops at its prerequisite checks.
+
 ## 0.4.0 · 23 December 2026 · private release
 
 - Preserved both two-model control failures. The original stopped at C13 without a usable final. A fresh, constrained run stopped at C14 after a wrong approval. Neither run started evaluation.

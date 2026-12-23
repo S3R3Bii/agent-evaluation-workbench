@@ -11,7 +11,7 @@ python scripts/reproduce.py
 python -m unittest discover -s tests -v
 ```
 
-The verification command checks the packaged SHA-256 manifest, both CSV tables, the embedded reader, study design digests and saved comparison inputs. It makes zero inference requests. A missing manifest causes a failure by default. `--source-only` is for a development checkout that deliberately has no distribution manifest. `--json` prints the results for another program. File hashes detect changes against a trusted manifest. Preserve an independent copy of the release checksum.
+The verification command checks the packaged SHA-256 manifest, both CSV tables, the three SVG figures, the embedded reader, study design digests and saved comparison inputs. It makes zero inference requests. A missing manifest causes a failure by default. `--source-only` is for a development checkout that deliberately has no distribution manifest. `--json` prints the results for another program. File hashes detect changes against a trusted manifest. Preserve an independent copy of the release checksum.
 
 ## Inspect the parts
 
@@ -69,12 +69,13 @@ for name in ("review_lab", "paired_study"):
 
 ### Rebuild the reader and reports
 
-Use a disposable copy for builds. The reader and main research PDF builders write to their usual packaged destinations. The control supplement requires an unused output path.
+Use a disposable copy for builds. The reader, portfolio figure and main research PDF builders write to their usual packaged destinations. The control supplement requires an unused output path.
 
 ```sh
 python scripts/build_explorer.py
+python scripts/build_portfolio_figures.py
 python scripts/build_research_report.py
 python scripts/build_control_report.py --out controls-copy.pdf
 ```
 
-The corrected October report is an archived source. Its bytes are retained unchanged. The private distribution omits non-final model transcripts, raw machine logs and local-only material. A recipient can verify checksums, typed final messages and recorded failure states, but cannot independently reparse a quarantined transcript.
+The corrected October report is an archived source. Its bytes are retained unchanged. The reviewed distribution omits non-final model transcripts, raw machine logs and local-only material. A recipient can verify checksums, typed final messages and recorded failure states, but cannot independently reparse a quarantined transcript.

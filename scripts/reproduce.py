@@ -17,6 +17,7 @@ from aew.release_replay import write_csv
 from aew.replay import ARMS, require
 from scripts.build_explorer import build, snapshot
 from scripts.verify_distribution import check
+from scripts.build_portfolio_figures import figures
 
 
 def exports(data):
@@ -88,6 +89,8 @@ def verify(*, source_only=False):
     data = snapshot()
     for name, raw in exports(data).items():
         require((ROOT/"reports"/name).read_bytes() == raw, name)
+    for name, raw in figures(data).items():
+        require((ROOT/"figures"/name).read_bytes() == raw, name)
     require((ROOT/"dashboard"/"index.html").read_bytes() == build().encode(), "reader")
     return {**summary(data), "manifest_entries": listed,
             "manifest_sha256": None if source_only else sha256((ROOT/"SHA256SUMS").read_bytes()).hexdigest()}
@@ -105,9 +108,9 @@ def main():
         return
     print(f"Agent Evaluation Workbench {result['version']} | Offline replay")
     if args.source_only:
-        print("Source replay only. Checked two CSV tables and dashboard. No manifest check.")
+        print("Source replay only. Checked two CSV tables, three figures and the dashboard. No manifest check.")
     else:
-        print(f"Verified {result['manifest_entries']} files, two CSV tables and the dashboard.")
+        print(f"Verified {result['manifest_entries']} files, two CSV tables, three figures and the dashboard.")
     for a, arm in result["v4"]["reviews"].items():
         print(f"V4 {a} | {arm['matches']}/{arm['n']} matches, {arm['false_approvals']} false approvals")
     print(f"V5c | {result['v5c']['invalid_reviews']} invalid reviews. Accuracy unavailable.")

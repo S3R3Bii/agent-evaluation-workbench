@@ -1,13 +1,26 @@
 {
   "id": "agent-evaluation",
-  "title": "Can AI catch another agent’s errors?",
-  "category": "AI evaluation and applied research",
+  "title": "Can You Trust AI to Check Another AI’s Work?",
+  "category": "AI Engineering & Applied Research",
   "description": "A model approved a $31 field even though a $35 sale minus a $2 refund leaves $33. Trace the error and try independent checks before a report is updated.",
   "evidence": [
     "Two Qwen review conditions approved the same two wrong submissions among 12 controlled examples.",
     "A separate study produced 24 invalid reviews. Both later two-model runs stopped during development, leaving no held-out model ranking.",
     "Explore seven release rules, eight simulated strategies and 11 synthetic business examples without an API key."
   ],
-  "tools": ["Python", "SQLite", "llama.cpp", "Qwen3", "GPT-OSS", "Jupyter", "JavaScript"],
-  "status": "Reproducible local research · synthetic data"
+  "tools": [
+    "Python",
+    "SQLite",
+    "llama.cpp",
+    "Qwen3",
+    "GPT-OSS",
+    "Jupyter",
+    "JavaScript"
+  ],
+  "status": "Reproducible local research · synthetic data",
+  "featured": true,
+  "portfolio": "https://james-jean-data-science.s3r3bii.chatgpt.site/?focus=agent-evaluation",
+  "dashboard": "https://james-jean-data-science.s3r3bii.chatgpt.site/assets/agent-evaluation/index.html",
+  "repository": "https://github.com/S3R3Bii/agent-evaluation-workbench",
+  "report": "https://github.com/S3R3Bii/agent-evaluation-workbench/blob/main/docs/decision-replay.md"
 }

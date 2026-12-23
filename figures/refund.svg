@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="576" viewBox="0 0 960 576" role="img" aria-labelledby="title description">
+<title id="title">The reviewer approved a wrong total</title><desc id="description">The draft contained $31. A separate Qwen session approved it. Recalculation from the two synthetic records gives $33.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="576" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="960" height="9" rx="0" fill="#006a60"/>
+<text x="44" y="61" font-size="23" font-weight="700" fill="#006a60" text-anchor="start">01    /    REFUND RECONCILIATION</text>
+<text x="44" y="120" font-size="43" font-weight="700" fill="#142f43" text-anchor="start">The reviewer approved a wrong total</text>
+<text x="44" y="188" font-size="35" font-weight="500" fill="#40596c" text-anchor="start">$35 sale  −  $2 refund  =  $33</text>
+<rect x="44" y="231" width="424" height="214" rx="12" fill="#fbe9e1"/>
+<rect x="492" y="231" width="424" height="214" rx="12" fill="#e3f4ef"/>
+<text x="74" y="279" font-size="29" font-weight="700" fill="#aa371e" text-anchor="start">Submitted field</text>
+<text x="522" y="279" font-size="29" font-weight="700" fill="#006a60" text-anchor="start">Recalculated total</text>
+<text x="70" y="365" font-size="80" font-weight="700" fill="#aa371e" text-anchor="start">$31</text>
+<text x="518" y="365" font-size="80" font-weight="700" fill="#006a60" text-anchor="start">$33</text>
+<text x="74" y="415" font-size="27" font-weight="500" fill="#142f43" text-anchor="start">Qwen approved</text>
+<text x="522" y="415" font-size="27" font-weight="500" fill="#142f43" text-anchor="start">Check caught the error</text>
+<rect x="44" y="485" width="872" height="2" rx="0" fill="#bdd2d5"/>
+<text x="44" y="536" font-size="24" font-weight="500" fill="#40596c" text-anchor="start">One development example  ·  Synthetic records  ·  Amounts in USD</text>
+</g></svg>

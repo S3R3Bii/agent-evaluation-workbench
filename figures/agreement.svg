@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="576" viewBox="0 0 960 576" role="img" aria-labelledby="title description">
+<title id="title">Both reviews missed the same errors</title><desc id="description">Only the six wrong submissions from the twelve-case study are shown. A pass means a false approval. The programmed check caught all six.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="576" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="960" height="9" rx="0" fill="#006a60"/>
+<text x="44" y="61" font-size="23" font-weight="700" fill="#006a60" text-anchor="start">02    /    SAME MODEL, TWO REVIEW CONDITIONS</text>
+<text x="44" y="120" font-size="43" font-weight="700" fill="#142f43" text-anchor="start">Both reviews missed the same errors</text>
+<text x="44" y="179" font-size="26" font-weight="500" fill="#40596c" text-anchor="start">Wrong answers</text>
+<text x="364" y="179" font-size="25" font-weight="700" fill="#40596c" text-anchor="middle">R02</text>
+<text x="463" y="179" font-size="25" font-weight="700" fill="#40596c" text-anchor="middle">R03</text>
+<text x="562" y="179" font-size="25" font-weight="700" fill="#40596c" text-anchor="middle">R06</text>
+<text x="661" y="179" font-size="25" font-weight="700" fill="#40596c" text-anchor="middle">R07</text>
+<text x="760" y="179" font-size="25" font-weight="700" fill="#40596c" text-anchor="middle">R10</text>
+<text x="859" y="179" font-size="25" font-weight="700" fill="#40596c" text-anchor="middle">R11</text>
+<text x="44" y="245" font-size="26" font-weight="600" fill="#142f43" text-anchor="start">Qwen alone</text>
+<rect x="320" y="199" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="364" y="243" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="419" y="199" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="463" y="243" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="518" y="199" width="88" height="70" rx="7" fill="#fbe9e1"/>
+<text x="562" y="243" font-size="24" font-weight="700" fill="#aa371e" text-anchor="middle">Pass</text>
+<rect x="617" y="199" width="88" height="70" rx="7" fill="#fbe9e1"/>
+<text x="661" y="243" font-size="24" font-weight="700" fill="#aa371e" text-anchor="middle">Pass</text>
+<rect x="716" y="199" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="760" y="243" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="815" y="199" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="859" y="243" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<text x="44" y="333" font-size="26" font-weight="600" fill="#142f43" text-anchor="start">Qwen + hints</text>
+<rect x="320" y="287" width="88" height="70" rx="7" fill="#fbe9e1"/>
+<text x="364" y="331" font-size="24" font-weight="700" fill="#aa371e" text-anchor="middle">Pass</text>
+<rect x="419" y="287" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="463" y="331" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="518" y="287" width="88" height="70" rx="7" fill="#fbe9e1"/>
+<text x="562" y="331" font-size="24" font-weight="700" fill="#aa371e" text-anchor="middle">Pass</text>
+<rect x="617" y="287" width="88" height="70" rx="7" fill="#fbe9e1"/>
+<text x="661" y="331" font-size="24" font-weight="700" fill="#aa371e" text-anchor="middle">Pass</text>
+<rect x="716" y="287" width="88" height="70" rx="7" fill="#fbe9e1"/>
+<text x="760" y="331" font-size="24" font-weight="700" fill="#aa371e" text-anchor="middle">Pass</text>
+<rect x="815" y="287" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="859" y="331" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<text x="44" y="421" font-size="26" font-weight="600" fill="#142f43" text-anchor="start">Programmed check</text>
+<rect x="320" y="375" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="364" y="419" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="419" y="375" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="463" y="419" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="518" y="375" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="562" y="419" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="617" y="375" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="661" y="419" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="716" y="375" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="760" y="419" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="815" y="375" width="88" height="70" rx="7" fill="#e3f4ef"/>
+<text x="859" y="419" font-size="24" font-weight="700" fill="#006a60" text-anchor="middle">Hold</text>
+<rect x="44" y="485" width="872" height="2" rx="0" fill="#bdd2d5"/>
+<text x="44" y="536" font-size="24" font-weight="500" fill="#40596c" text-anchor="start">Only wrong submissions shown  ·  Both reviews passed R06 and R07.</text>
+</g></svg>

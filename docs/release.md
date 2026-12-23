@@ -1,6 +1,6 @@
 # Release boundary
 
-The owner approved a **private repository** for the sanitized snapshot and verified follow-up revisions. The initial private commit was `bfc11404368fa5f942a8a66b905dbc28dbd12026`. A clean GitHub clone passed 184 software tests and all 473 manifest checks at that revision. No website update, provider account or model service is required to read the project.
+The public repository contains a reviewed subset of the Agent Evaluation Workbench. Its first two releases were prepared privately. The release branch starts with commit bfc11404368fa5f942a8a66b905dbc28dbd12026 and has no shared history with the full research workspace. Only reviewed exports belong on this branch.
 
 ## Included
 
@@ -8,7 +8,7 @@ The owner approved a **private repository** for the sanitized snapshot and verif
 - Selected historical records sufficient for the V4 and V5c replays. The corrected October report is authoritative for R10. The new report covers the later failures.
 - The two December development studies, including the unsuccessful gate. One GPT-OSS non-final transcript stays local. Its omission record retains a SHA-256 and invalid status.
 - The two stopped control sequences. Each final field is either a validated typed answer or an explicit failure. Full raw console traces stay local. The two visible plans are retired from future sampling.
-- Reproducible CSVs, the three-page control supplement, the standalone dashboard, screenshots, teaching materials, study design and portfolio metadata.
+- Reproducible CSVs, the three-page control supplement, the standalone dashboard, screenshots, three replayable SVG figures, teaching materials, study design and portfolio metadata.
 
 ## Excluded
 
@@ -16,8 +16,8 @@ Original Git history, workstation-specific launch paths, local instructions, pro
 
 A file manifest covers the reviewed snapshot. It is not a signature. Test-only email addresses use reserved example domains. The privacy regression tests also contain deliberately synthetic patterns.
 
-## Scope of sharing
+## Access and rights
 
-Keep this repository private. The canonical branch contains deliberately excluded local materials and has no remote. Only reviewed exports may enter this independent Git history. An owner decision is required for public sharing.
+[Explore the live dashboard](https://james-jean-data-science.s3r3bii.chatgpt.site/assets/agent-evaluation/index.html) · [View the portfolio case study](https://james-jean-data-science.s3r3bii.chatgpt.site/?focus=agent-evaluation)
 
-The project retains rights by default. No open-source license was selected on the owner’s behalf. Resolve intended licensing before public distribution. The portfolio card follows the existing project fields and omits a destination. The proposed focus parameter loaded the general portfolio with no matching project view during inspection. The Skills section contained a separate reference to the paused October snapshot. The [replacement entry](portfolio-entry.md) is prepared for future review. A working focus target and owner-approved site integration are still needed.
+Anyone can inspect the published evidence. The [rights notice](../LICENSE) remains in effect. This release does not add an open-source license or change data dedications. Model artifacts are outside the release. The [reproduction guide](reproduction.md) describes which checks work offline and which raw evidence remains unavailable.

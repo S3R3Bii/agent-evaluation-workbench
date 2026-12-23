@@ -1,6 +1,10 @@
 # Agent Evaluation Workbench
 
-**Can you trust AI to check another AI’s work?** A local Qwen model explained that a $35 sale minus a $2 refund left $33. It wrote **$31** in the field an automation would read. In a separate development test, a fresh Qwen session approved that field.
+## Can You Trust AI to Check Another AI’s Work?
+
+[Explore the live dashboard](https://james-jean-data-science.s3r3bii.chatgpt.site/assets/agent-evaluation/index.html) · [View the portfolio case study](https://james-jean-data-science.s3r3bii.chatgpt.site/?focus=agent-evaluation)
+
+A local Qwen model explained that a $35 sale minus a $2 refund left $33. It wrote **$31** in the field an automation would read. In a separate development test, a fresh Qwen session approved that field.
 
 For a reporting team, the practical safeguard is to recalculate critical fields from trusted records before updating a report. Block a mismatch. Send missing evidence or an unreadable required review to a person.
 
@@ -10,7 +14,7 @@ For a reporting team, the practical safeguard is to recalculate critical fields 
 
 ## Try it offline
 
-Download or clone this private repository and keep its directory structure intact. No API key, account with a model provider, server or Python installation is needed to view the dashboard.
+Download the [latest release](https://github.com/S3R3Bii/agent-evaluation-workbench/releases/latest) or clone the repository and keep its directory structure intact. No API key, account with a model provider, server or Python installation is needed to view the dashboard.
 
 1. Open [dashboard/index.html](dashboard/index.html) from the extracted folder in a browser with JavaScript enabled. The GitHub file viewer shows source.
 2. Choose **Release rules**, select **Both must agree** and open R06 or R07. Both Qwen reviews approved the wrong field. Switch to **Programmed check** to see what would be held.
@@ -23,7 +27,7 @@ python scripts/reproduce.py
 python -m unittest discover -s tests -v
 ```
 
-The replay checks the file manifest, rebuilds both CSV tables and compares the interactive reader to a fresh reconstruction. Use `python scripts/reproduce.py --json` for machine-readable results. The commands perform no inference. A failed study can be reproduced successfully.
+The replay checks the file manifest, rebuilds both CSV tables and all three portfolio figures, then compares the interactive reader to a fresh reconstruction. Use `python scripts/reproduce.py --json` for machine-readable results. The commands perform no inference. A failed study can be reproduced successfully.
 
 ## What the evidence supports
 
@@ -38,7 +42,9 @@ The replay checks the file manifest, rebuilds both CSV tables and compares the i
 
 Replaying seven policies on the October records shows why agreement alone can fail. Requiring agreement would release five correct submissions and **two wrong ones**, block three and refer two disagreements. Adding an independent programmed check to unassisted review would block both wrong approvals while still withholding one correct submission. The rule alone matched every specified answer on these small numerical tasks.
 
-![Seven retrospective rules and the cases behind their counts](screenshots/rules.png)
+![Six incorrect submissions. The two Qwen conditions both passed R06 and R07. Programmed checks held all six.](figures/agreement.svg)
+
+[See the seven-rule dashboard view](screenshots/rules.png)
 
 These are hypothetical release decisions on recorded reviews. The [case-level CSV](reports/decision-audit-20261223.csv) links each row to its two requests. [Methods and sensitivity](docs/decision-replay.md) describe the denominators. The [eight-strategy simulation](docs/adapters.md) uses scripted responses. The separate [prospective two-model design](docs/paired-study-plan.md) and [amendment](docs/paired-amendment.md) preserved their failed controls. None of these studies establishes general model performance, deployment impact or financial savings.
 
@@ -96,4 +102,4 @@ A receipt already confirms the stock transfer. A retry risks a duplicate movemen
 | Evaluate uncertainty | [Paired and clustered methods](aew/statistics_lab.py) · [Sample-size planning](docs/study-design.md) · [Data dictionary](docs/data-dictionary.md) |
 | Present the findings | [Article](docs/tutorial.md) · [90-second script](docs/demo-script.md) · [Portfolio card](docs/portfolio-card.json) · [Portfolio entry](docs/portfolio-entry.md) |
 
-See the [reproduction guide](docs/reproduction.md) for dependency versions, environment checks and report builds. [Release history](CHANGELOG.md), [private distribution boundary](docs/release.md) and [rights](LICENSE) describe the reviewed subset. The original local Git history and quarantined transcripts remain separate.
+See the [reproduction guide](docs/reproduction.md) for dependency versions, environment checks and report builds. [Release history](CHANGELOG.md), [distribution boundary](docs/release.md) and [rights](LICENSE) describe the reviewed subset. The original local Git history and quarantined transcripts remain separate.
