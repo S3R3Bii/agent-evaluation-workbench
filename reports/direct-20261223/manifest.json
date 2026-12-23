@@ -1,0 +1,9 @@
+{
+  "attempts": 14,
+  "calls.jsonl": "63b35ca4d90d54cf21cffb2b24e898d6347068617c9033e40f95ede3f6e097ec",
+  "ended_utc": "2026-12-23T09:16:07.489355+00:00",
+  "measured_seconds": 89.37126000015996,
+  "plan.json": "c4c66df91f034a54e0a13e7fd762c47eaecdfa28120622770df0f5eb713b4c2f",
+  "status": "failed_control",
+  "wall_seconds": 96.20299999997951
+}
